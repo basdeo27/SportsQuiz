@@ -16,7 +16,7 @@ const daily = { mode: 'daily', date: '2026-10-25', score: 784, hintsUsed: 3, tot
 
 test('daily text includes the challenge date and a spoiler-free hint strip', () => {
   const text = buildShareText({ ...daily, answer: 'Tom Brady', sessionId: 'private-session', displayName: 'Private Person' });
-  assert.equal(text, 'Fun Sports Quiz · Daily challenge\n2026-10-25\nSolved · 🟨🟨🟩⬜⬜\nScore: 784\nHints: 3/5 · Time: 1:24\nhttps://funsportsquiz.com');
+  assert.equal(text, 'funsportsquiz.com · Daily challenge\n2026-10-25\nSolved · 🟨🟨🟩⬜⬜\nScore: 784\nHints: 3/5 · Time: 1:24\nhttps://funsportsquiz.com');
   assert.doesNotMatch(text, /Brady|private-session|Private Person/);
 });
 
@@ -48,6 +48,7 @@ test('elapsed time stays unambiguous for zero, minutes and hours', () => {
 
 test('visual and accessible preview contain the same final metrics and safe content', () => {
   const svg = buildShareSvg(daily);
+  assert.match(svg, /funsportsquiz<tspan fill="#ff7b6b">\.com<\/tspan>/);
   for (const value of ['784', '3/5', '1:24', '2026-10-25']) assert.ok(svg.includes(value));
   assert.doesNotMatch(buildShareSvg({ ...daily, date: '<script>alert(1)</script>' }), /<script>/);
   const html = renderToStaticMarkup(createElement(ResultShare, { result: daily }));

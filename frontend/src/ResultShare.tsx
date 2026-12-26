@@ -46,7 +46,7 @@ export function resultSummary(result: ShareResult) {
 export function buildShareText(result: ShareResult): string {
   const summary = resultSummary(result);
   const strip = summary.cells.map(cell => cell === "solved" ? "🟩" : cell === "revealed" ? "🟨" : "⬜").join("");
-  return [`Fun Sports Quiz · ${summary.title}`, summary.date, `${summary.status}${strip ? ` · ${strip}` : ""}`,
+  return [`funsportsquiz.com · ${summary.title}`, summary.date, `${summary.status}${strip ? ` · ${strip}` : ""}`,
     `Score: ${summary.score}`, `Hints: ${summary.hints} · Time: ${summary.time}`, SITE].join("\n");
 }
 
@@ -61,7 +61,7 @@ export function buildShareSvg(result: ShareResult): string {
   <rect width="720" height="440" rx="24" fill="#151c26"/>
   <path d="M24 0H696Q720 0 720 24V7H0V24Q0 0 24 0" fill="#ff7b6b"/>
   <g font-family="Arial, Helvetica, sans-serif" fill="#f3f5f7">
-  <text x="48" y="53" font-size="22" font-weight="700" letter-spacing="2">FUN SPORTS QUIZ</text>
+  <text x="48" y="53" font-size="22" font-weight="700" letter-spacing="-0.8">funsportsquiz<tspan fill="#ff7b6b">.com</tspan></text>
   <text x="672" y="53" font-size="22" text-anchor="end" fill="#a5b1c3">${xml(s.date)}</text>
   <text x="48" y="102" font-size="26" font-weight="700">${xml(result.mode === "daily" ? "Daily challenge" : s.title)}</text>
   <text x="48" y="143" font-size="22" fill="${result.gaveUp ? "#ff7b6b" : "#7ed6ad"}">${xml(s.status)}</text>
@@ -122,8 +122,8 @@ export function ResultShare({ result }: { result: ShareResult }) {
     setSharing(true);
     try {
       if (file && navigator.canShare?.({ files: [file] }))
-        await navigator.share({ files: [file], title: "Fun Sports Quiz", text });
-      else await navigator.share({ title: "Fun Sports Quiz", text });
+        await navigator.share({ files: [file], title: "funsportsquiz.com", text });
+      else await navigator.share({ title: "funsportsquiz.com", text });
       setNotice("Share sheet closed.");
     } catch (error) {
       if (!(error instanceof Error && error.name === "AbortError")) {

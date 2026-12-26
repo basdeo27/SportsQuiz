@@ -1,8 +1,8 @@
 .ops { width: min(1120px, 94%); margin: auto; padding: 24px 0 64px; display: grid; gap: 18px; grid-template-columns: minmax(0,1fr); }
 .ops header, .ops-title { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
 .ops header { border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 16px; }
-.ops header a { font: 32px "Bebas Neue", sans-serif; color: var(--text); text-decoration: none; }
-.ops header span, .ops a { color: var(--accent); }
+.ops header .brand { color: var(--text); text-decoration: none; }
+.ops a { color: var(--accent); }
 .ops small, .ops p { color: var(--muted); font-size: 13px; line-height: 1.6; }
 .ops small { font-weight: 600; text-transform: uppercase; letter-spacing: .08em; font-size: 11px; }
 .ops section { background: var(--surface); border-radius: var(--radius); border: 1px solid var(--line); padding: clamp(14px,2vw,24px); min-width: 0; }

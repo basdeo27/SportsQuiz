@@ -9,7 +9,7 @@ if (!rootElement) {
 
 const root = createRoot(rootElement);
 if (location.pathname.replace(/\/$/, "") === "/admin") {
-  document.title = "Site overview · Sports Quiz";
+  document.title = "Site overview · funsportsquiz.com";
   import("./Admin").then(({ Admin }) => root.render(<Admin />))
     .catch(() => { rootElement.textContent = "Dashboard could not load. Refresh to try again."; });
 } else {

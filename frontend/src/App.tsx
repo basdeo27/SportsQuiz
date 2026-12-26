@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState, useCallback } from "react";
 import { PasswordRecovery } from "./PasswordRecovery";
+import { SiteBrand } from "./SiteBrand";
 import { QuizImage } from "./QuizImage";
 import { apiFetch } from "./api";
 import { ResultShare } from "./ResultShare";
@@ -1081,7 +1082,7 @@ export default function App() {
     <div className={`app app--${screen}`}>
       <a className="skip-link" href="#main-content">Skip to content</a>
       <header className="app__header">
-        <button className="brand" onClick={goHome} aria-label="funsportsquiz.com home">funsportsquiz<span>.com</span></button>
+        <SiteBrand onHome={goHome} />
         {screen !== "quiz" && screen !== "daily" && (screen !== "home" || leaderboardEnabled) && <nav className="app__nav" aria-label="Main navigation">
           <button aria-current={screen === "home" ? "page" : undefined} onClick={goHome}>Play</button>
           {leaderboardEnabled && <button aria-current={screen === "daily-leaderboard" ? "page" : undefined}

@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Area, AreaChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import { apiFetch } from "./api";
+import { SiteBrand } from "./SiteBrand";
 import "./admin.css";
 
 type Counts = Record<string, number>;
@@ -43,7 +44,7 @@ export function Admin() {
   }, [range, revision]);
 
   return <main className="ops">
-    <header><a href="/">SPORTS <span>QUIZ</span></a><small>ADMINISTRATION</small></header>
+    <header><SiteBrand /><small>ADMINISTRATION</small></header>
     <div className="ops-title"><h1>Site overview</h1>
       <div>{["24h", "7d", "30d"].map(r => <button key={r} aria-pressed={r === range}
         onClick={() => setRange(r)}>{r}</button>)}
