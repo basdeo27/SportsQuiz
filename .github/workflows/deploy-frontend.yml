@@ -27,7 +27,7 @@ jobs:
       CLOUDFRONT_DISTRIBUTION_ID: ${{ vars.CLOUDFRONT_DISTRIBUTION_ID || secrets.CLOUDFRONT_DISTRIBUTION_ID }}
       SITE_URL: ${{ vars.FRONTEND_URL || 'https://funsportsquiz.com' }}
       BACKEND_URL: ${{ secrets.VITE_API_BASE_URL || vars.BACKEND_URL }}
-      VITE_API_BASE_URL: ${{ secrets.VITE_API_BASE_URL || vars.BACKEND_URL }}
+      VITE_API_BASE_URL: ""  # Keep session cookies on the site origin.
       RELEASE_COMMIT: ${{ github.sha }}
     steps:
       - uses: actions/checkout@v4
