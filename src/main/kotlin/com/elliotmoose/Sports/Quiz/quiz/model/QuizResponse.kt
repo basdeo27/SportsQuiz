@@ -2,7 +2,8 @@ package com.elliotmoose.Sports.Quiz.quiz.model
 
 data class QuizResponse(
     val quizId: String,
-    val questions: List<QuizQuestion>
+    val questions: List<QuizQuestion>,
+    val year: Int? = null
 ) {
     companion object {
         fun from(quiz: Quiz): QuizResponse {
@@ -15,7 +16,7 @@ data class QuizResponse(
                     hints = it.hints
                 )
             }
-            return QuizResponse(quiz.id, questions)
+            return QuizResponse(quiz.id, questions, quiz.year)
         }
     }
 }

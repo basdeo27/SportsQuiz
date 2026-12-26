@@ -1,0 +1,6374 @@
+[
+  {
+    "id": "4397183",
+    "name": "Aaron Wiggins",
+    "team": "Atlanta Hawks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397183.png",
+    "answers": [
+      "Aaron Wiggins",
+      "Wiggins"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-atlanta-hawks"
+  },
+  {
+    "id": "4873201",
+    "name": "Asa Newell",
+    "team": "Atlanta Hawks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4873201.png",
+    "answers": [
+      "Asa Newell",
+      "Newell"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-atlanta-hawks"
+  },
+  {
+    "id": "2490149",
+    "name": "CJ McCollum",
+    "team": "Atlanta Hawks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2490149.png",
+    "answers": [
+      "CJ McCollum",
+      "McCollum"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-atlanta-hawks"
+  },
+  {
+    "id": "4280151",
+    "name": "Corey Kispert",
+    "team": "Atlanta Hawks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4280151.png",
+    "answers": [
+      "Corey Kispert",
+      "Kispert"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-atlanta-hawks"
+  },
+  {
+    "id": "2578185",
+    "name": "Dorian Finney-Smith",
+    "team": "Atlanta Hawks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2578185.png",
+    "answers": [
+      "Dorian Finney-Smith",
+      "Finney-Smith"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-atlanta-hawks"
+  },
+  {
+    "id": "4869342",
+    "name": "Dyson Daniels",
+    "team": "Atlanta Hawks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4869342.png",
+    "answers": [
+      "Dyson Daniels",
+      "Daniels"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-atlanta-hawks"
+  },
+  {
+    "id": "nba-1643539",
+    "name": "Henri Veesaar",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643539.png",
+    "answers": [
+      "Henri Veesaar",
+      "Veesaar"
+    ],
+    "isAllStar": false,
+    "team": "Atlanta Hawks",
+    "teamId": "nba-atlanta-hawks"
+  },
+  {
+    "id": "4701230",
+    "name": "Jalen Johnson",
+    "team": "Atlanta Hawks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4701230.png",
+    "answers": [
+      "Jalen Johnson",
+      "Johnson"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-atlanta-hawks"
+  },
+  {
+    "id": "4431714",
+    "name": "Jalen Wilson",
+    "team": "Atlanta Hawks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4431714.png",
+    "answers": [
+      "Jalen Wilson",
+      "Wilson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-atlanta-hawks"
+  },
+  {
+    "id": "3146557",
+    "name": "Jock Landale",
+    "team": "Atlanta Hawks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3146557.png",
+    "answers": [
+      "Jock Landale",
+      "Landale"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-atlanta-hawks"
+  },
+  {
+    "id": "nba-1643412",
+    "name": "Kingston Flemings",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643412.png",
+    "answers": [
+      "Kingston Flemings",
+      "Flemings"
+    ],
+    "isAllStar": false,
+    "team": "Atlanta Hawks",
+    "teamId": "nba-atlanta-hawks"
+  },
+  {
+    "id": "4397020",
+    "name": "Luguentz Dort",
+    "team": "Atlanta Hawks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397020.png",
+    "answers": [
+      "Luguentz Dort",
+      "Dort"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-atlanta-hawks"
+  },
+  {
+    "id": "4712863",
+    "name": "Mouhamed Gueye",
+    "team": "Atlanta Hawks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4712863.png",
+    "answers": [
+      "Mouhamed Gueye",
+      "Gueye"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-atlanta-hawks"
+  },
+  {
+    "id": "4278039",
+    "name": "Nickeil Alexander-Walker",
+    "team": "Atlanta Hawks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4278039.png",
+    "answers": [
+      "Nickeil Alexander-Walker",
+      "Alexander-Walker"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-atlanta-hawks"
+  },
+  {
+    "id": "4431680",
+    "name": "Onyeka Okongwu",
+    "team": "Atlanta Hawks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4431680.png",
+    "answers": [
+      "Onyeka Okongwu",
+      "Okongwu"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-atlanta-hawks"
+  },
+  {
+    "id": "nba-1643572",
+    "name": "Rafael Castro",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643572.png",
+    "answers": [
+      "Rafael Castro",
+      "Castro"
+    ],
+    "isAllStar": false,
+    "team": "Atlanta Hawks",
+    "teamId": "nba-atlanta-hawks"
+  },
+  {
+    "id": "4431941",
+    "name": "RayJ Dennis",
+    "team": "Atlanta Hawks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4431941.png",
+    "answers": [
+      "RayJ Dennis",
+      "Dennis"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-atlanta-hawks"
+  },
+  {
+    "id": "nba-1643544",
+    "name": "Zuby Ejiofor",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643544.png",
+    "answers": [
+      "Zuby Ejiofor",
+      "Ejiofor"
+    ],
+    "isAllStar": false,
+    "team": "Atlanta Hawks",
+    "teamId": "nba-atlanta-hawks"
+  },
+  {
+    "id": "4702745",
+    "name": "Amari Williams",
+    "team": "Boston Celtics",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4702745.png",
+    "answers": [
+      "Amari Williams",
+      "Williams"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-boston-celtics"
+  },
+  {
+    "id": "4593841",
+    "name": "Baylor Scheierman",
+    "team": "Boston Celtics",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4593841.png",
+    "answers": [
+      "Baylor Scheierman",
+      "Scheierman"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-boston-celtics"
+  },
+  {
+    "id": "nba-1643416",
+    "name": "Chris Cenac Jr.",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643416.png",
+    "answers": [
+      "Chris Cenac Jr.",
+      "Chris Cenac",
+      "Cenac"
+    ],
+    "isAllStar": false,
+    "team": "Boston Celtics",
+    "teamId": "nba-boston-celtics"
+  },
+  {
+    "id": "3078576",
+    "name": "Derrick White",
+    "team": "Boston Celtics",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3078576.png",
+    "answers": [
+      "Derrick White",
+      "White"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-boston-celtics"
+  },
+  {
+    "id": "4433188",
+    "name": "Devin Carter",
+    "team": "Boston Celtics",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433188.png",
+    "answers": [
+      "Devin Carter",
+      "Carter"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-boston-celtics"
+  },
+  {
+    "id": "nba-1641759",
+    "name": "Dillon Mitchell",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641759.png",
+    "answers": [
+      "Dillon Mitchell",
+      "Mitchell"
+    ],
+    "isAllStar": false,
+    "team": "Boston Celtics",
+    "teamId": "nba-boston-celtics"
+  },
+  {
+    "id": "5175647",
+    "name": "Hugo Gonzalez",
+    "team": "Boston Celtics",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5175647.png",
+    "answers": [
+      "Hugo Gonzalez",
+      "Gonzalez",
+      "Hugo González"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-boston-celtics"
+  },
+  {
+    "id": "4065648",
+    "name": "Jayson Tatum",
+    "team": "Boston Celtics",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4065648.png",
+    "answers": [
+      "Jayson Tatum",
+      "Tatum"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-boston-celtics"
+  },
+  {
+    "id": "4683689",
+    "name": "Jordan Walsh",
+    "team": "Boston Celtics",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4683689.png",
+    "answers": [
+      "Jordan Walsh",
+      "Walsh"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-boston-celtics"
+  },
+  {
+    "id": "4277951",
+    "name": "Luka Garza",
+    "team": "Boston Celtics",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4277951.png",
+    "answers": [
+      "Luka Garza",
+      "Garza"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-boston-celtics"
+  },
+  {
+    "id": "3195",
+    "name": "Mike Conley",
+    "team": "Boston Celtics",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3195.png",
+    "answers": [
+      "Mike Conley",
+      "Conley"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-boston-celtics"
+  },
+  {
+    "id": "4351852",
+    "name": "Mitchell Robinson",
+    "team": "Boston Celtics",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4351852.png",
+    "answers": [
+      "Mitchell Robinson",
+      "Robinson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-boston-celtics"
+  },
+  {
+    "id": "4397424",
+    "name": "Neemias Queta",
+    "team": "Boston Celtics",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397424.png",
+    "answers": [
+      "Neemias Queta",
+      "Queta"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-boston-celtics"
+  },
+  {
+    "id": "4251",
+    "name": "Paul George",
+    "team": "Boston Celtics",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4251.png",
+    "answers": [
+      "Paul George",
+      "George"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-boston-celtics"
+  },
+  {
+    "id": "4066354",
+    "name": "Payton Pritchard",
+    "team": "Boston Celtics",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4066354.png",
+    "answers": [
+      "Payton Pritchard",
+      "Pritchard"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-boston-celtics"
+  },
+  {
+    "id": "4397251",
+    "name": "Ron Harper Jr.",
+    "team": "Boston Celtics",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397251.png",
+    "answers": [
+      "Ron Harper Jr.",
+      "Harper"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-boston-celtics"
+  },
+  {
+    "id": "4065804",
+    "name": "Sam Hauser",
+    "team": "Boston Celtics",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4065804.png",
+    "answers": [
+      "Sam Hauser",
+      "Hauser"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-boston-celtics"
+  },
+  {
+    "id": "5242502",
+    "name": "Ben Saraf",
+    "team": "Brooklyn Nets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5242502.png",
+    "answers": [
+      "Ben Saraf",
+      "Saraf"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-brooklyn-nets"
+  },
+  {
+    "id": "5174655",
+    "name": "Chaney Johnson",
+    "team": "Brooklyn Nets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5174655.png",
+    "answers": [
+      "Chaney Johnson",
+      "Johnson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-brooklyn-nets"
+  },
+  {
+    "id": "5107173",
+    "name": "Danny Wolf",
+    "team": "Brooklyn Nets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5107173.png",
+    "answers": [
+      "Danny Wolf",
+      "Wolf"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-brooklyn-nets"
+  },
+  {
+    "id": "4432194",
+    "name": "Day'Ron Sharpe",
+    "team": "Brooklyn Nets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432194.png",
+    "answers": [
+      "Day'Ron Sharpe",
+      "Sharpe"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-brooklyn-nets"
+  },
+  {
+    "id": "5037873",
+    "name": "Drake Powell",
+    "team": "Brooklyn Nets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5037873.png",
+    "answers": [
+      "Drake Powell",
+      "Powell"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-brooklyn-nets"
+  },
+  {
+    "id": "5175643",
+    "name": "Egor Demin",
+    "team": "Brooklyn Nets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5175643.png",
+    "answers": [
+      "Egor Demin",
+      "Demin",
+      "Egor Dëmin"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-brooklyn-nets"
+  },
+  {
+    "id": "nba-1641761",
+    "name": "Grant Nelson",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641761.png",
+    "answers": [
+      "Grant Nelson",
+      "Nelson"
+    ],
+    "isAllStar": false,
+    "team": "Brooklyn Nets",
+    "teamId": "nba-brooklyn-nets"
+  },
+  {
+    "id": "4277956",
+    "name": "Jordan Poole",
+    "team": "Brooklyn Nets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4277956.png",
+    "answers": [
+      "Jordan Poole",
+      "Poole"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-brooklyn-nets"
+  },
+  {
+    "id": "4687718",
+    "name": "Josh Minott",
+    "team": "Brooklyn Nets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4687718.png",
+    "answers": [
+      "Josh Minott",
+      "Minott"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-brooklyn-nets"
+  },
+  {
+    "id": "nba-1643538",
+    "name": "Joshua Jefferson",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643538.png",
+    "answers": [
+      "Joshua Jefferson",
+      "Jefferson"
+    ],
+    "isAllStar": false,
+    "team": "Brooklyn Nets",
+    "teamId": "nba-brooklyn-nets"
+  },
+  {
+    "id": "3064514",
+    "name": "Julius Randle",
+    "team": "Brooklyn Nets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3064514.png",
+    "answers": [
+      "Julius Randle",
+      "Randle"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-brooklyn-nets"
+  },
+  {
+    "id": "4702177",
+    "name": "Keon Ellis",
+    "team": "Brooklyn Nets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4702177.png",
+    "answers": [
+      "Keon Ellis",
+      "Ellis"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-brooklyn-nets"
+  },
+  {
+    "id": "nba-1643414",
+    "name": "Mikel Brown Jr.",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643414.png",
+    "answers": [
+      "Mikel Brown Jr.",
+      "Mikel Brown",
+      "Brown"
+    ],
+    "isAllStar": false,
+    "team": "Brooklyn Nets",
+    "teamId": "nba-brooklyn-nets"
+  },
+  {
+    "id": "3150844",
+    "name": "Moritz Wagner",
+    "team": "Brooklyn Nets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3150844.png",
+    "answers": [
+      "Moritz Wagner",
+      "Wagner"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-brooklyn-nets"
+  },
+  {
+    "id": "4712896",
+    "name": "Noah Clowney",
+    "team": "Brooklyn Nets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4712896.png",
+    "answers": [
+      "Noah Clowney",
+      "Clowney"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-brooklyn-nets"
+  },
+  {
+    "id": "5279130",
+    "name": "Nolan Traore",
+    "team": "Brooklyn Nets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5279130.png",
+    "answers": [
+      "Nolan Traore",
+      "Traore",
+      "Nolan Traoré"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-brooklyn-nets"
+  },
+  {
+    "id": "4397688",
+    "name": "Trey Murphy III",
+    "team": "Brooklyn Nets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397688.png",
+    "answers": [
+      "Trey Murphy III",
+      "Murphy"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-brooklyn-nets"
+  },
+  {
+    "id": "nba-1643548",
+    "name": "Tyler Bilodeau",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643548.png",
+    "answers": [
+      "Tyler Bilodeau",
+      "Bilodeau"
+    ],
+    "isAllStar": false,
+    "team": "Brooklyn Nets",
+    "teamId": "nba-brooklyn-nets"
+  },
+  {
+    "id": "4433287",
+    "name": "Brandon Miller",
+    "team": "Charlotte Hornets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433287.png",
+    "answers": [
+      "Brandon Miller",
+      "Miller"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-charlotte-hornets"
+  },
+  {
+    "id": "nba-1643515",
+    "name": "Christian Anderson",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643515.png",
+    "answers": [
+      "Christian Anderson",
+      "Christian Anderson Jr.",
+      "Anderson"
+    ],
+    "isAllStar": false,
+    "team": "Charlotte Hornets",
+    "teamId": "nba-charlotte-hornets"
+  },
+  {
+    "id": "4395651",
+    "name": "Coby White",
+    "team": "Charlotte Hornets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4395651.png",
+    "answers": [
+      "Coby White",
+      "White"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-charlotte-hornets"
+  },
+  {
+    "id": "3032979",
+    "name": "Dennis Schroder",
+    "team": "Charlotte Hornets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3032979.png",
+    "answers": [
+      "Dennis Schroder",
+      "Schroder",
+      "Dennis Schröder"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-charlotte-hornets"
+  },
+  {
+    "id": "4066218",
+    "name": "Grant Williams",
+    "team": "Charlotte Hornets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4066218.png",
+    "answers": [
+      "Grant Williams",
+      "Williams"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-charlotte-hornets"
+  },
+  {
+    "id": "3135045",
+    "name": "Grayson Allen",
+    "team": "Charlotte Hornets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3135045.png",
+    "answers": [
+      "Grayson Allen",
+      "Allen"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-charlotte-hornets"
+  },
+  {
+    "id": "nba-1643419",
+    "name": "Hannes Steinbach",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643419.png",
+    "answers": [
+      "Hannes Steinbach",
+      "Steinbach"
+    ],
+    "isAllStar": false,
+    "team": "Charlotte Hornets",
+    "teamId": "nba-charlotte-hornets"
+  },
+  {
+    "id": "5061575",
+    "name": "Kon Knueppel",
+    "team": "Charlotte Hornets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5061575.png",
+    "answers": [
+      "Kon Knueppel",
+      "Knueppel"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-charlotte-hornets"
+  },
+  {
+    "id": "nba-1643573",
+    "name": "Kylan Boswell",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643573.png",
+    "answers": [
+      "Kylan Boswell",
+      "Boswell"
+    ],
+    "isAllStar": false,
+    "team": "Charlotte Hornets",
+    "teamId": "nba-charlotte-hornets"
+  },
+  {
+    "id": "5239590",
+    "name": "Liam McNeeley",
+    "team": "Charlotte Hornets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5239590.png",
+    "answers": [
+      "Liam McNeeley",
+      "McNeeley"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-charlotte-hornets"
+  },
+  {
+    "id": "nba-1642369",
+    "name": "Michael Ajayi",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642369.png",
+    "answers": [
+      "Michael Ajayi",
+      "Ajayi"
+    ],
+    "isAllStar": false,
+    "team": "Charlotte Hornets",
+    "teamId": "nba-charlotte-hornets"
+  },
+  {
+    "id": "4433249",
+    "name": "Moussa Diabate",
+    "team": "Charlotte Hornets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433249.png",
+    "answers": [
+      "Moussa Diabate",
+      "Diabate",
+      "Moussa Diabaté"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-charlotte-hornets"
+  },
+  {
+    "id": "4396971",
+    "name": "Naz Reid",
+    "team": "Charlotte Hornets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4396971.png",
+    "answers": [
+      "Naz Reid",
+      "Reid"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-charlotte-hornets"
+  },
+  {
+    "id": "4701225",
+    "name": "PJ Hall",
+    "team": "Charlotte Hornets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4701225.png",
+    "answers": [
+      "PJ Hall",
+      "Hall"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-charlotte-hornets"
+  },
+  {
+    "id": "2583632",
+    "name": "Royce O'Neale",
+    "team": "Charlotte Hornets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2583632.png",
+    "answers": [
+      "Royce O'Neale",
+      "O'Neale"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-charlotte-hornets"
+  },
+  {
+    "id": "4576060",
+    "name": "Ryan Kalkbrenner",
+    "team": "Charlotte Hornets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4576060.png",
+    "answers": [
+      "Ryan Kalkbrenner",
+      "Kalkbrenner"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-charlotte-hornets"
+  },
+  {
+    "id": "4602025",
+    "name": "Sion James",
+    "team": "Charlotte Hornets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4602025.png",
+    "answers": [
+      "Sion James",
+      "James"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-charlotte-hornets"
+  },
+  {
+    "id": "5211176",
+    "name": "Tidjane Salaun",
+    "team": "Charlotte Hornets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5211176.png",
+    "answers": [
+      "Tidjane Salaun",
+      "Salaun",
+      "Tidjane Salaün"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-charlotte-hornets"
+  },
+  {
+    "id": "2990984",
+    "name": "Buddy Hield",
+    "team": "Chicago Bulls",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2990984.png",
+    "answers": [
+      "Buddy Hield",
+      "Hield"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-chicago-bulls"
+  },
+  {
+    "id": "nba-1643410",
+    "name": "Caleb Wilson",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643410.png",
+    "answers": [
+      "Caleb Wilson",
+      "Wilson"
+    ],
+    "isAllStar": false,
+    "team": "Chicago Bulls",
+    "teamId": "nba-chicago-bulls"
+  },
+  {
+    "id": "nba-1643517",
+    "name": "Dailyn Swain",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643517.png",
+    "answers": [
+      "Dailyn Swain",
+      "Swain"
+    ],
+    "isAllStar": false,
+    "team": "Chicago Bulls",
+    "teamId": "nba-chicago-bulls"
+  },
+  {
+    "id": "nba-1641809",
+    "name": "Drew Peterson",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641809.png",
+    "answers": [
+      "Drew Peterson",
+      "Peterson"
+    ],
+    "isAllStar": false,
+    "team": "Chicago Bulls",
+    "teamId": "nba-chicago-bulls"
+  },
+  {
+    "id": "4432822",
+    "name": "Isaac Okoro",
+    "team": "Chicago Bulls",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432822.png",
+    "answers": [
+      "Isaac Okoro",
+      "Okoro"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-chicago-bulls"
+  },
+  {
+    "id": "4397189",
+    "name": "Jalen Smith",
+    "team": "Chicago Bulls",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397189.png",
+    "answers": [
+      "Jalen Smith",
+      "Smith"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-chicago-bulls"
+  },
+  {
+    "id": "nba-1643637",
+    "name": "Jaylin Sellers",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643637.png",
+    "answers": [
+      "Jaylin Sellers",
+      "Sellers"
+    ],
+    "isAllStar": false,
+    "team": "Chicago Bulls",
+    "teamId": "nba-chicago-bulls"
+  },
+  {
+    "id": "4683750",
+    "name": "Jordan Hawkins",
+    "team": "Chicago Bulls",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4683750.png",
+    "answers": [
+      "Jordan Hawkins",
+      "Hawkins"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-chicago-bulls"
+  },
+  {
+    "id": "4871145",
+    "name": "Josh Giddey",
+    "team": "Chicago Bulls",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4871145.png",
+    "answers": [
+      "Josh Giddey",
+      "Giddey"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-chicago-bulls"
+  },
+  {
+    "id": "5044385",
+    "name": "Leonard Miller",
+    "team": "Chicago Bulls",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5044385.png",
+    "answers": [
+      "Leonard Miller",
+      "Miller"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-chicago-bulls"
+  },
+  {
+    "id": "4711294",
+    "name": "Matas Buzelis",
+    "team": "Chicago Bulls",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4711294.png",
+    "answers": [
+      "Matas Buzelis",
+      "Buzelis"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-chicago-bulls"
+  },
+  {
+    "id": "4278067",
+    "name": "Nic Claxton",
+    "team": "Chicago Bulls",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4278067.png",
+    "answers": [
+      "Nic Claxton",
+      "Claxton"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-chicago-bulls"
+  },
+  {
+    "id": "5242496",
+    "name": "Noa Essengue",
+    "team": "Chicago Bulls",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5242496.png",
+    "answers": [
+      "Noa Essengue",
+      "Essengue"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-chicago-bulls"
+  },
+  {
+    "id": "2595516",
+    "name": "Norman Powell",
+    "team": "Chicago Bulls",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2595516.png",
+    "answers": [
+      "Norman Powell",
+      "Powell"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-chicago-bulls"
+  },
+  {
+    "id": "4431687",
+    "name": "Patrick Williams",
+    "team": "Chicago Bulls",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4431687.png",
+    "answers": [
+      "Patrick Williams",
+      "Williams"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-chicago-bulls"
+  },
+  {
+    "id": "nba-1643591",
+    "name": "Tobe Awaka",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643591.png",
+    "answers": [
+      "Tobe Awaka",
+      "Awaka"
+    ],
+    "isAllStar": false,
+    "team": "Chicago Bulls",
+    "teamId": "nba-chicago-bulls"
+  },
+  {
+    "id": "4395626",
+    "name": "Tre Jones",
+    "team": "Chicago Bulls",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4395626.png",
+    "answers": [
+      "Tre Jones",
+      "Jones"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-chicago-bulls"
+  },
+  {
+    "id": "4066650",
+    "name": "Zach Collins",
+    "team": "Chicago Bulls",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4066650.png",
+    "answers": [
+      "Zach Collins",
+      "Collins"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-chicago-bulls"
+  },
+  {
+    "id": "4701233",
+    "name": "Craig Porter Jr.",
+    "team": "Cleveland Cavaliers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4701233.png",
+    "answers": [
+      "Craig Porter Jr.",
+      "Porter"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-cleveland-cavaliers"
+  },
+  {
+    "id": "3908809",
+    "name": "Donovan Mitchell",
+    "team": "Cleveland Cavaliers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3908809.png",
+    "answers": [
+      "Donovan Mitchell",
+      "Mitchell"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-cleveland-cavaliers"
+  },
+  {
+    "id": "nba-1643640",
+    "name": "Ernest Udeh Jr.",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643640.png",
+    "answers": [
+      "Ernest Udeh Jr.",
+      "Ernest Udeh",
+      "Udeh"
+    ],
+    "isAllStar": false,
+    "team": "Cleveland Cavaliers",
+    "teamId": "nba-cleveland-cavaliers"
+  },
+  {
+    "id": "4432158",
+    "name": "Evan Mobley",
+    "team": "Cleveland Cavaliers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432158.png",
+    "answers": [
+      "Evan Mobley",
+      "Mobley"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-cleveland-cavaliers"
+  },
+  {
+    "id": "3992",
+    "name": "James Harden",
+    "team": "Cleveland Cavaliers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3992.png",
+    "answers": [
+      "James Harden",
+      "Harden"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-cleveland-cavaliers"
+  },
+  {
+    "id": "4066328",
+    "name": "Jarrett Allen",
+    "team": "Cleveland Cavaliers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4066328.png",
+    "answers": [
+      "Jarrett Allen",
+      "Allen"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-cleveland-cavaliers"
+  },
+  {
+    "id": "4683747",
+    "name": "Jaylon Tyson",
+    "team": "Cleveland Cavaliers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4683747.png",
+    "answers": [
+      "Jaylon Tyson",
+      "Tyson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-cleveland-cavaliers"
+  },
+  {
+    "id": "nba-1631215",
+    "name": "Khalifa Diop",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631215.png",
+    "answers": [
+      "Khalifa Diop",
+      "Diop"
+    ],
+    "isAllStar": false,
+    "team": "Cleveland Cavaliers",
+    "teamId": "nba-cleveland-cavaliers"
+  },
+  {
+    "id": "nba-1626209",
+    "name": "Mario Hezonja",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626209.png",
+    "answers": [
+      "Mario Hezonja",
+      "Hezonja"
+    ],
+    "isAllStar": false,
+    "team": "Cleveland Cavaliers",
+    "teamId": "nba-cleveland-cavaliers"
+  },
+  {
+    "id": "nba-1643509",
+    "name": "Meleek Thomas",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643509.png",
+    "answers": [
+      "Meleek Thomas",
+      "Thomas"
+    ],
+    "isAllStar": false,
+    "team": "Cleveland Cavaliers",
+    "teamId": "nba-cleveland-cavaliers"
+  },
+  {
+    "id": "5106268",
+    "name": "Nae'Qwan Tomlin",
+    "team": "Cleveland Cavaliers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5106268.png",
+    "answers": [
+      "Nae'Qwan Tomlin",
+      "Tomlin"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-cleveland-cavaliers"
+  },
+  {
+    "id": "nba-1641807",
+    "name": "Norchad Omier",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641807.png",
+    "answers": [
+      "Norchad Omier",
+      "Omier"
+    ],
+    "isAllStar": false,
+    "team": "Cleveland Cavaliers",
+    "teamId": "nba-cleveland-cavaliers"
+  },
+  {
+    "id": "4576087",
+    "name": "Peyton Watson",
+    "team": "Cleveland Cavaliers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4576087.png",
+    "answers": [
+      "Peyton Watson",
+      "Watson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-cleveland-cavaliers"
+  },
+  {
+    "id": "4066757",
+    "name": "Sam Merrill",
+    "team": "Cleveland Cavaliers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4066757.png",
+    "answers": [
+      "Sam Merrill",
+      "Merrill"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-cleveland-cavaliers"
+  },
+  {
+    "id": "3934723",
+    "name": "Thomas Bryant",
+    "team": "Cleveland Cavaliers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3934723.png",
+    "answers": [
+      "Thomas Bryant",
+      "Bryant"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-cleveland-cavaliers"
+  },
+  {
+    "id": "5023693",
+    "name": "Tyrese Proctor",
+    "team": "Cleveland Cavaliers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5023693.png",
+    "answers": [
+      "Tyrese Proctor",
+      "Proctor"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-cleveland-cavaliers"
+  },
+  {
+    "id": "nba-1643113",
+    "name": "Zack Austin",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643113.png",
+    "answers": [
+      "Zack Austin",
+      "Austin"
+    ],
+    "isAllStar": false,
+    "team": "Cleveland Cavaliers",
+    "teamId": "nba-cleveland-cavaliers"
+  },
+  {
+    "id": "3138160",
+    "name": "Caleb Martin",
+    "team": "Dallas Mavericks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3138160.png",
+    "answers": [
+      "Caleb Martin",
+      "Martin"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-dallas-mavericks"
+  },
+  {
+    "id": "5041939",
+    "name": "Cooper Flagg",
+    "team": "Dallas Mavericks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5041939.png",
+    "answers": [
+      "Cooper Flagg",
+      "Flagg"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-dallas-mavericks"
+  },
+  {
+    "id": "4278049",
+    "name": "Daniel Gafford",
+    "team": "Dallas Mavericks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4278049.png",
+    "answers": [
+      "Daniel Gafford",
+      "Gafford"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-dallas-mavericks"
+  },
+  {
+    "id": "4683688",
+    "name": "Dereck Lively II",
+    "team": "Dallas Mavericks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4683688.png",
+    "answers": [
+      "Dereck Lively II",
+      "Lively"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-dallas-mavericks"
+  },
+  {
+    "id": "5105806",
+    "name": "Jett Howard",
+    "team": "Dallas Mavericks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5105806.png",
+    "answers": [
+      "Jett Howard",
+      "Howard"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-dallas-mavericks"
+  },
+  {
+    "id": "6442",
+    "name": "Kyrie Irving",
+    "team": "Dallas Mavericks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/6442.png",
+    "answers": [
+      "Kyrie Irving",
+      "Irving"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-dallas-mavericks"
+  },
+  {
+    "id": "4432107",
+    "name": "Marcus Sasser",
+    "team": "Dallas Mavericks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432107.png",
+    "answers": [
+      "Marcus Sasser",
+      "Sasser"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-dallas-mavericks"
+  },
+  {
+    "id": "4432582",
+    "name": "Max Christie",
+    "team": "Dallas Mavericks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432582.png",
+    "answers": [
+      "Max Christie",
+      "Christie"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-dallas-mavericks"
+  },
+  {
+    "id": "nba-1643516",
+    "name": "Morez Johnson Jr.",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643516.png",
+    "answers": [
+      "Morez Johnson Jr.",
+      "Morez Johnson",
+      "Johnson"
+    ],
+    "isAllStar": false,
+    "team": "Dallas Mavericks",
+    "teamId": "nba-dallas-mavericks"
+  },
+  {
+    "id": "4701208",
+    "name": "Moussa Cisse",
+    "team": "Dallas Mavericks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4701208.png",
+    "answers": [
+      "Moussa Cisse",
+      "Cisse",
+      "Moussa Cissé"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-dallas-mavericks"
+  },
+  {
+    "id": "4278594",
+    "name": "Naji Marshall",
+    "team": "Dallas Mavericks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4278594.png",
+    "answers": [
+      "Naji Marshall",
+      "Marshall"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-dallas-mavericks"
+  },
+  {
+    "id": "4278078",
+    "name": "P.J. Washington",
+    "team": "Dallas Mavericks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4278078.png",
+    "answers": [
+      "P.J. Washington",
+      "Washington",
+      "P. J. Washington"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-dallas-mavericks"
+  },
+  {
+    "id": "4593125",
+    "name": "Santi Aldama",
+    "team": "Dallas Mavericks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4593125.png",
+    "answers": [
+      "Santi Aldama",
+      "Aldama"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-dallas-mavericks"
+  },
+  {
+    "id": "nba-1643547",
+    "name": "Sergio de Larrea",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643547.png",
+    "answers": [
+      "Sergio de Larrea",
+      "Larrea",
+      "de Larrea"
+    ],
+    "isAllStar": false,
+    "team": "Dallas Mavericks",
+    "teamId": "nba-dallas-mavericks"
+  },
+  {
+    "id": "nba-1641844",
+    "name": "Tarik Biberović",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641844.png",
+    "answers": [
+      "Tarik Biberović",
+      "Biberović",
+      "Tarik Biberovic",
+      "Biberovic"
+    ],
+    "isAllStar": false,
+    "team": "Dallas Mavericks",
+    "teamId": "nba-dallas-mavericks"
+  },
+  {
+    "id": "nba-1643588",
+    "name": "Tobi Lawal",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643588.png",
+    "answers": [
+      "Tobi Lawal",
+      "Lawal"
+    ],
+    "isAllStar": false,
+    "team": "Dallas Mavericks",
+    "teamId": "nba-dallas-mavericks"
+  },
+  {
+    "id": "4896372",
+    "name": "Walter Clayton Jr.",
+    "team": "Dallas Mavericks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4896372.png",
+    "answers": [
+      "Walter Clayton Jr.",
+      "Clayton"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-dallas-mavericks"
+  },
+  {
+    "id": "5211175",
+    "name": "Zaccharie Risacher",
+    "team": "Dallas Mavericks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5211175.png",
+    "answers": [
+      "Zaccharie Risacher",
+      "Risacher"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-dallas-mavericks"
+  },
+  {
+    "id": "nba-1643813",
+    "name": "Alpha Diallo",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643813.png",
+    "answers": [
+      "Alpha Diallo",
+      "Diallo"
+    ],
+    "isAllStar": false,
+    "team": "Denver Nuggets",
+    "teamId": "nba-denver-nuggets"
+  },
+  {
+    "id": "nba-1643624",
+    "name": "Bryce Hopkins",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643624.png",
+    "answers": [
+      "Bryce Hopkins",
+      "Hopkins"
+    ],
+    "isAllStar": false,
+    "team": "Denver Nuggets",
+    "teamId": "nba-denver-nuggets"
+  },
+  {
+    "id": "5105592",
+    "name": "Cam Whitmore",
+    "team": "Denver Nuggets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5105592.png",
+    "answers": [
+      "Cam Whitmore",
+      "Whitmore"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-denver-nuggets"
+  },
+  {
+    "id": "3138196",
+    "name": "Cameron Johnson",
+    "team": "Denver Nuggets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3138196.png",
+    "answers": [
+      "Cameron Johnson",
+      "Johnson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-denver-nuggets"
+  },
+  {
+    "id": "4431767",
+    "name": "Christian Braun",
+    "team": "Denver Nuggets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4431767.png",
+    "answers": [
+      "Christian Braun",
+      "Braun"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-denver-nuggets"
+  },
+  {
+    "id": "4433607",
+    "name": "DaRon Holmes II",
+    "team": "Denver Nuggets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433607.png",
+    "answers": [
+      "DaRon Holmes II",
+      "Holmes"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-denver-nuggets"
+  },
+  {
+    "id": "3978",
+    "name": "DeMar DeRozan",
+    "team": "Denver Nuggets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3978.png",
+    "answers": [
+      "DeMar DeRozan",
+      "DeRozan"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-denver-nuggets"
+  },
+  {
+    "id": "3936099",
+    "name": "Derrick Jones Jr.",
+    "team": "Denver Nuggets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3936099.png",
+    "answers": [
+      "Derrick Jones Jr.",
+      "Jones"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-denver-nuggets"
+  },
+  {
+    "id": "3936299",
+    "name": "Jamal Murray",
+    "team": "Denver Nuggets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3936299.png",
+    "answers": [
+      "Jamal Murray",
+      "Murray"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-denver-nuggets"
+  },
+  {
+    "id": "4432181",
+    "name": "Julian Strawther",
+    "team": "Denver Nuggets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432181.png",
+    "answers": [
+      "Julian Strawther",
+      "Strawther"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-denver-nuggets"
+  },
+  {
+    "id": "2991139",
+    "name": "Kris Dunn",
+    "team": "Denver Nuggets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2991139.png",
+    "answers": [
+      "Kris Dunn",
+      "Dunn"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-denver-nuggets"
+  },
+  {
+    "id": "4277848",
+    "name": "Marvin Bagley III",
+    "team": "Denver Nuggets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4277848.png",
+    "answers": [
+      "Marvin Bagley III",
+      "Bagley"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-denver-nuggets"
+  },
+  {
+    "id": "3112335",
+    "name": "Nikola Jokic",
+    "team": "Denver Nuggets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3112335.png",
+    "answers": [
+      "Nikola Jokic",
+      "Jokic",
+      "Nikola Jokić"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-denver-nuggets"
+  },
+  {
+    "id": "4066648",
+    "name": "Rui Hachimura",
+    "team": "Denver Nuggets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4066648.png",
+    "answers": [
+      "Rui Hachimura",
+      "Hachimura"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-denver-nuggets"
+  },
+  {
+    "id": "4433629",
+    "name": "Ryan Nembhard",
+    "team": "Denver Nuggets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433629.png",
+    "answers": [
+      "Ryan Nembhard",
+      "Nembhard"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-denver-nuggets"
+  },
+  {
+    "id": "4592427",
+    "name": "Spencer Jones",
+    "team": "Denver Nuggets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4592427.png",
+    "answers": [
+      "Spencer Jones",
+      "Jones"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-denver-nuggets"
+  },
+  {
+    "id": "nba-1642350",
+    "name": "Trevon Brazile",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642350.png",
+    "answers": [
+      "Trevon Brazile",
+      "Brazile"
+    ],
+    "isAllStar": false,
+    "team": "Denver Nuggets",
+    "teamId": "nba-denver-nuggets"
+  },
+  {
+    "id": "3135046",
+    "name": "Tyus Jones",
+    "team": "Denver Nuggets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3135046.png",
+    "answers": [
+      "Tyus Jones",
+      "Jones"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-denver-nuggets"
+  },
+  {
+    "id": "4684742",
+    "name": "Ausar Thompson",
+    "team": "Detroit Pistons",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4684742.png",
+    "answers": [
+      "Ausar Thompson",
+      "Thompson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-detroit-pistons"
+  },
+  {
+    "id": "4432166",
+    "name": "Cade Cunningham",
+    "team": "Detroit Pistons",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432166.png",
+    "answers": [
+      "Cade Cunningham",
+      "Cunningham"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-detroit-pistons"
+  },
+  {
+    "id": "4700852",
+    "name": "Chaz Lanier",
+    "team": "Detroit Pistons",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4700852.png",
+    "answers": [
+      "Chaz Lanier",
+      "Lanier"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-detroit-pistons"
+  },
+  {
+    "id": "5107199",
+    "name": "Daniss Jenkins",
+    "team": "Detroit Pistons",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5107199.png",
+    "answers": [
+      "Daniss Jenkins",
+      "Jenkins"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-detroit-pistons"
+  },
+  {
+    "id": "3157465",
+    "name": "Duncan Robinson",
+    "team": "Detroit Pistons",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3157465.png",
+    "answers": [
+      "Duncan Robinson",
+      "Robinson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-detroit-pistons"
+  },
+  {
+    "id": "nba-1643536",
+    "name": "Ebuka Okorie",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643536.png",
+    "answers": [
+      "Ebuka Okorie",
+      "Okorie"
+    ],
+    "isAllStar": false,
+    "team": "Detroit Pistons",
+    "teamId": "nba-detroit-pistons"
+  },
+  {
+    "id": "4397449",
+    "name": "Elijah Harkless",
+    "team": "Detroit Pistons",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397449.png",
+    "answers": [
+      "Elijah Harkless",
+      "Harkless"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-detroit-pistons"
+  },
+  {
+    "id": "5107818",
+    "name": "Isaac Jones",
+    "team": "Detroit Pistons",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5107818.png",
+    "answers": [
+      "Isaac Jones",
+      "Jones"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-detroit-pistons"
+  },
+  {
+    "id": "4395702",
+    "name": "Isaiah Joe",
+    "team": "Detroit Pistons",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4395702.png",
+    "answers": [
+      "Isaiah Joe",
+      "Joe"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-detroit-pistons"
+  },
+  {
+    "id": "4433621",
+    "name": "Jalen Duren",
+    "team": "Detroit Pistons",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433621.png",
+    "answers": [
+      "Jalen Duren",
+      "Duren"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-detroit-pistons"
+  },
+  {
+    "id": "2596112",
+    "name": "Javonte Green",
+    "team": "Detroit Pistons",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2596112.png",
+    "answers": [
+      "Javonte Green",
+      "Green"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-detroit-pistons"
+  },
+  {
+    "id": "3908845",
+    "name": "John Collins",
+    "team": "Detroit Pistons",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3908845.png",
+    "answers": [
+      "John Collins",
+      "Collins"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-detroit-pistons"
+  },
+  {
+    "id": "4066372",
+    "name": "Kevin Huerter",
+    "team": "Detroit Pistons",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4066372.png",
+    "answers": [
+      "Kevin Huerter",
+      "Huerter"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-detroit-pistons"
+  },
+  {
+    "id": "4278562",
+    "name": "Paul Reed",
+    "team": "Detroit Pistons",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4278562.png",
+    "answers": [
+      "Paul Reed",
+      "Reed"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-detroit-pistons"
+  },
+  {
+    "id": "4683771",
+    "name": "Ronald Holland II",
+    "team": "Detroit Pistons",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4683771.png",
+    "answers": [
+      "Ronald Holland II",
+      "Holland",
+      "Ron Holland II"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-detroit-pistons"
+  },
+  {
+    "id": "2990962",
+    "name": "Taurean Prince",
+    "team": "Detroit Pistons",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2990962.png",
+    "answers": [
+      "Taurean Prince",
+      "Prince"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-detroit-pistons"
+  },
+  {
+    "id": "4397882",
+    "name": "Tolu Smith",
+    "team": "Detroit Pistons",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397882.png",
+    "answers": [
+      "Tolu Smith",
+      "Smith"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-detroit-pistons"
+  },
+  {
+    "id": "nba-1642391",
+    "name": "Ugonna Onyenso",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642391.png",
+    "answers": [
+      "Ugonna Onyenso",
+      "Onyenso"
+    ],
+    "isAllStar": false,
+    "team": "Detroit Pistons",
+    "teamId": "nba-detroit-pistons"
+  },
+  {
+    "id": "3213",
+    "name": "Al Horford",
+    "team": "Golden State Warriors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3213.png",
+    "answers": [
+      "Al Horford",
+      "Horford"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-golden-state-warriors"
+  },
+  {
+    "id": "4709138",
+    "name": "Brandin Podziemski",
+    "team": "Golden State Warriors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4709138.png",
+    "answers": [
+      "Brandin Podziemski",
+      "Podziemski"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-golden-state-warriors"
+  },
+  {
+    "id": "4397040",
+    "name": "Brandon Williams",
+    "team": "Golden State Warriors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397040.png",
+    "answers": [
+      "Brandon Williams",
+      "Williams"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-golden-state-warriors"
+  },
+  {
+    "id": "4397886",
+    "name": "Charles Bassey",
+    "team": "Golden State Warriors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397886.png",
+    "answers": [
+      "Charles Bassey",
+      "Bassey"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-golden-state-warriors"
+  },
+  {
+    "id": "4066436",
+    "name": "De'Anthony Melton",
+    "team": "Golden State Warriors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4066436.png",
+    "answers": [
+      "De'Anthony Melton",
+      "Melton"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-golden-state-warriors"
+  },
+  {
+    "id": "6589",
+    "name": "Draymond Green",
+    "team": "Golden State Warriors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/6589.png",
+    "answers": [
+      "Draymond Green",
+      "Green"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-golden-state-warriors"
+  },
+  {
+    "id": "3134903",
+    "name": "Gary Payton II",
+    "team": "Golden State Warriors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3134903.png",
+    "answers": [
+      "Gary Payton II",
+      "Payton"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-golden-state-warriors"
+  },
+  {
+    "id": "nba-1627777",
+    "name": "Georges Niang",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627777.png",
+    "answers": [
+      "Georges Niang",
+      "Niang"
+    ],
+    "isAllStar": false,
+    "team": "Golden State Warriors",
+    "teamId": "nba-golden-state-warriors"
+  },
+  {
+    "id": "nba-1643633",
+    "name": "Graham Ike",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643633.png",
+    "answers": [
+      "Graham Ike",
+      "Ike"
+    ],
+    "isAllStar": false,
+    "team": "Golden State Warriors",
+    "teamId": "nba-golden-state-warriors"
+  },
+  {
+    "id": "4997536",
+    "name": "Gui Santos",
+    "team": "Golden State Warriors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4997536.png",
+    "answers": [
+      "Gui Santos",
+      "Santos"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-golden-state-warriors"
+  },
+  {
+    "id": "6430",
+    "name": "Jimmy Butler III",
+    "team": "Golden State Warriors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/6430.png",
+    "answers": [
+      "Jimmy Butler III",
+      "Butler",
+      "Jimmy Butler"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-golden-state-warriors"
+  },
+  {
+    "id": "3102531",
+    "name": "Kristaps Porzingis",
+    "team": "Golden State Warriors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3102531.png",
+    "answers": [
+      "Kristaps Porzingis",
+      "Porzingis",
+      "Kristaps Porziņģis"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-golden-state-warriors"
+  },
+  {
+    "id": "4433149",
+    "name": "LJ Cryer",
+    "team": "Golden State Warriors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433149.png",
+    "answers": [
+      "LJ Cryer",
+      "Cryer"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-golden-state-warriors"
+  },
+  {
+    "id": "4897449",
+    "name": "Malevy Leons",
+    "team": "Golden State Warriors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4897449.png",
+    "answers": [
+      "Malevy Leons",
+      "Leons"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-golden-state-warriors"
+  },
+  {
+    "id": "4432171",
+    "name": "Moses Moody",
+    "team": "Golden State Warriors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432171.png",
+    "answers": [
+      "Moses Moody",
+      "Moody"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-golden-state-warriors"
+  },
+  {
+    "id": "3975",
+    "name": "Stephen Curry",
+    "team": "Golden State Warriors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3975.png",
+    "answers": [
+      "Stephen Curry",
+      "Curry"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-golden-state-warriors"
+  },
+  {
+    "id": "4897262",
+    "name": "Will Richard",
+    "team": "Golden State Warriors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4897262.png",
+    "answers": [
+      "Will Richard",
+      "Richard"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-golden-state-warriors"
+  },
+  {
+    "id": "nba-1642865",
+    "name": "Yaxel Lendeborg",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642865.png",
+    "answers": [
+      "Yaxel Lendeborg",
+      "Lendeborg"
+    ],
+    "isAllStar": false,
+    "team": "Golden State Warriors",
+    "teamId": "nba-golden-state-warriors"
+  },
+  {
+    "id": "4871144",
+    "name": "Alperen Sengun",
+    "team": "Houston Rockets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4871144.png",
+    "answers": [
+      "Alperen Sengun",
+      "Sengun",
+      "Alperen Şengün"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-houston-rockets"
+  },
+  {
+    "id": "4684740",
+    "name": "Amen Thompson",
+    "team": "Houston Rockets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4684740.png",
+    "answers": [
+      "Amen Thompson",
+      "Thompson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-houston-rockets"
+  },
+  {
+    "id": "3037789",
+    "name": "Bogdan Bogdanovic",
+    "team": "Houston Rockets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3037789.png",
+    "answers": [
+      "Bogdan Bogdanovic",
+      "Bogdanovic",
+      "Bogdan Bogdanović"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-houston-rockets"
+  },
+  {
+    "id": "nba-1643570",
+    "name": "Bruce Thornton",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643570.png",
+    "answers": [
+      "Bruce Thornton",
+      "Thornton"
+    ],
+    "isAllStar": false,
+    "team": "Houston Rockets",
+    "teamId": "nba-houston-rockets"
+  },
+  {
+    "id": "3102529",
+    "name": "Clint Capela",
+    "team": "Houston Rockets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3102529.png",
+    "answers": [
+      "Clint Capela",
+      "Capela"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-houston-rockets"
+  },
+  {
+    "id": "2991230",
+    "name": "Fred VanVleet",
+    "team": "Houston Rockets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2991230.png",
+    "answers": [
+      "Fred VanVleet",
+      "VanVleet"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-houston-rockets"
+  },
+  {
+    "id": "4592857",
+    "name": "Isaiah Crawford",
+    "team": "Houston Rockets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4592857.png",
+    "answers": [
+      "Isaiah Crawford",
+      "Crawford"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-houston-rockets"
+  },
+  {
+    "id": "4432639",
+    "name": "Jabari Smith Jr.",
+    "team": "Houston Rockets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432639.png",
+    "answers": [
+      "Jabari Smith Jr.",
+      "Smith"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-houston-rockets"
+  },
+  {
+    "id": "3136777",
+    "name": "Jae'Sean Tate",
+    "team": "Houston Rockets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3136777.png",
+    "answers": [
+      "Jae'Sean Tate",
+      "Tate"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-houston-rockets"
+  },
+  {
+    "id": "5105553",
+    "name": "Julian Phillips",
+    "team": "Houston Rockets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5105553.png",
+    "answers": [
+      "Julian Phillips",
+      "Phillips"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-houston-rockets"
+  },
+  {
+    "id": "3202",
+    "name": "Kevin Durant",
+    "team": "Houston Rockets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3202.png",
+    "answers": [
+      "Kevin Durant",
+      "Durant"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-houston-rockets"
+  },
+  {
+    "id": "2990992",
+    "name": "Marcus Smart",
+    "team": "Houston Rockets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2990992.png",
+    "answers": [
+      "Marcus Smart",
+      "Smart"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-houston-rockets"
+  },
+  {
+    "id": "4432827",
+    "name": "Oscar Tshiebwe",
+    "team": "Houston Rockets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432827.png",
+    "answers": [
+      "Oscar Tshiebwe",
+      "Tshiebwe"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-houston-rockets"
+  },
+  {
+    "id": "nba-1643595",
+    "name": "Quadir Copeland",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643595.png",
+    "answers": [
+      "Quadir Copeland",
+      "Copeland"
+    ],
+    "isAllStar": false,
+    "team": "Houston Rockets",
+    "teamId": "nba-houston-rockets"
+  },
+  {
+    "id": "4711272",
+    "name": "Reed Sheppard",
+    "team": "Houston Rockets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4711272.png",
+    "answers": [
+      "Reed Sheppard",
+      "Sheppard"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-houston-rockets"
+  },
+  {
+    "id": "2991235",
+    "name": "Steven Adams",
+    "team": "Houston Rockets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2991235.png",
+    "answers": [
+      "Steven Adams",
+      "Adams"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-houston-rockets"
+  },
+  {
+    "id": "4433192",
+    "name": "Tari Eason",
+    "team": "Houston Rockets",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433192.png",
+    "answers": [
+      "Tari Eason",
+      "Eason"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-houston-rockets"
+  },
+  {
+    "id": "4396909",
+    "name": "Aaron Nesmith",
+    "team": "Indiana Pacers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4396909.png",
+    "answers": [
+      "Aaron Nesmith",
+      "Nesmith"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-indiana-pacers"
+  },
+  {
+    "id": "4395712",
+    "name": "Andrew Nembhard",
+    "team": "Indiana Pacers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4395712.png",
+    "answers": [
+      "Andrew Nembhard",
+      "Nembhard"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-indiana-pacers"
+  },
+  {
+    "id": "4433076",
+    "name": "Ben Sheppard",
+    "team": "Indiana Pacers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433076.png",
+    "answers": [
+      "Ben Sheppard",
+      "Sheppard"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-indiana-pacers"
+  },
+  {
+    "id": "4683935",
+    "name": "Blake Wesley",
+    "team": "Indiana Pacers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4683935.png",
+    "answers": [
+      "Blake Wesley",
+      "Wesley"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-indiana-pacers"
+  },
+  {
+    "id": "nba-1643552",
+    "name": "Braden Smith",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643552.png",
+    "answers": [
+      "Braden Smith",
+      "Smith"
+    ],
+    "isAllStar": false,
+    "team": "Indiana Pacers",
+    "teamId": "nba-indiana-pacers"
+  },
+  {
+    "id": "4017837",
+    "name": "Ivica Zubac",
+    "team": "Indiana Pacers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4017837.png",
+    "answers": [
+      "Ivica Zubac",
+      "Zubac"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-indiana-pacers"
+  },
+  {
+    "id": "4398207",
+    "name": "Jalen Slawson",
+    "team": "Indiana Pacers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4398207.png",
+    "answers": [
+      "Jalen Slawson",
+      "Slawson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-indiana-pacers"
+  },
+  {
+    "id": "5106060",
+    "name": "Jarace Walker",
+    "team": "Indiana Pacers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5106060.png",
+    "answers": [
+      "Jarace Walker",
+      "Walker"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-indiana-pacers"
+  },
+  {
+    "id": "4065731",
+    "name": "Jay Huff",
+    "team": "Indiana Pacers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4065731.png",
+    "answers": [
+      "Jay Huff",
+      "Huff"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-indiana-pacers"
+  },
+  {
+    "id": "5157066",
+    "name": "Johnny Furphy",
+    "team": "Indiana Pacers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5157066.png",
+    "answers": [
+      "Johnny Furphy",
+      "Furphy"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-indiana-pacers"
+  },
+  {
+    "id": "3133603",
+    "name": "Kelly Oubre Jr.",
+    "team": "Indiana Pacers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3133603.png",
+    "answers": [
+      "Kelly Oubre Jr.",
+      "Oubre"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-indiana-pacers"
+  },
+  {
+    "id": "4431752",
+    "name": "Kobe Brown",
+    "team": "Indiana Pacers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4431752.png",
+    "answers": [
+      "Kobe Brown",
+      "Brown"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-indiana-pacers"
+  },
+  {
+    "id": "2580365",
+    "name": "Larry Nance Jr.",
+    "team": "Indiana Pacers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2580365.png",
+    "answers": [
+      "Larry Nance Jr.",
+      "Nance"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-indiana-pacers"
+  },
+  {
+    "id": "4278355",
+    "name": "Obi Toppin",
+    "team": "Indiana Pacers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4278355.png",
+    "answers": [
+      "Obi Toppin",
+      "Toppin"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-indiana-pacers"
+  },
+  {
+    "id": "3149673",
+    "name": "Pascal Siakam",
+    "team": "Indiana Pacers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3149673.png",
+    "answers": [
+      "Pascal Siakam",
+      "Siakam"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-indiana-pacers"
+  },
+  {
+    "id": "4592829",
+    "name": "Quenton Jackson",
+    "team": "Indiana Pacers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4592829.png",
+    "answers": [
+      "Quenton Jackson",
+      "Jackson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-indiana-pacers"
+  },
+  {
+    "id": "2530530",
+    "name": "T.J. McConnell",
+    "team": "Indiana Pacers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2530530.png",
+    "answers": [
+      "T.J. McConnell",
+      "McConnell",
+      "T. J. McConnell"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-indiana-pacers"
+  },
+  {
+    "id": "4396993",
+    "name": "Tyrese Haliburton",
+    "team": "Indiana Pacers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4396993.png",
+    "answers": [
+      "Tyrese Haliburton",
+      "Haliburton"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-indiana-pacers"
+  },
+  {
+    "id": "3064290",
+    "name": "Aaron Gordon",
+    "team": "Los Angeles Clippers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3064290.png",
+    "answers": [
+      "Aaron Gordon",
+      "Gordon"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-la-clippers"
+  },
+  {
+    "id": "nba-1642394",
+    "name": "Baba Miller",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642394.png",
+    "answers": [
+      "Baba Miller",
+      "Miller"
+    ],
+    "isAllStar": false,
+    "team": "Los Angeles Clippers",
+    "teamId": "nba-la-clippers"
+  },
+  {
+    "id": "6580",
+    "name": "Bradley Beal",
+    "team": "Los Angeles Clippers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/6580.png",
+    "answers": [
+      "Bradley Beal",
+      "Beal"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-la-clippers"
+  },
+  {
+    "id": "3913176",
+    "name": "Brandon Ingram",
+    "team": "Los Angeles Clippers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3913176.png",
+    "answers": [
+      "Brandon Ingram",
+      "Ingram"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-la-clippers"
+  },
+  {
+    "id": "3448",
+    "name": "Brook Lopez",
+    "team": "Los Angeles Clippers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3448.png",
+    "answers": [
+      "Brook Lopez",
+      "Lopez"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-la-clippers"
+  },
+  {
+    "id": "4845363",
+    "name": "Cam Christie",
+    "team": "Los Angeles Clippers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4845363.png",
+    "answers": [
+      "Cam Christie",
+      "Christie"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-la-clippers"
+  },
+  {
+    "id": "4396907",
+    "name": "Darius Garland",
+    "team": "Los Angeles Clippers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4396907.png",
+    "answers": [
+      "Darius Garland",
+      "Garland"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-la-clippers"
+  },
+  {
+    "id": "5106258",
+    "name": "Gradey Dick",
+    "team": "Los Angeles Clippers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5106258.png",
+    "answers": [
+      "Gradey Dick",
+      "Dick"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-la-clippers"
+  },
+  {
+    "id": "4432170",
+    "name": "Isaiah Jackson",
+    "team": "Los Angeles Clippers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432170.png",
+    "answers": [
+      "Isaiah Jackson",
+      "Jackson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-la-clippers"
+  },
+  {
+    "id": "4398390",
+    "name": "Jalen Pickett",
+    "team": "Los Angeles Clippers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4398390.png",
+    "answers": [
+      "Jalen Pickett",
+      "Pickett"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-la-clippers"
+  },
+  {
+    "id": "4396818",
+    "name": "Jordan Miller",
+    "team": "Los Angeles Clippers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4396818.png",
+    "answers": [
+      "Jordan Miller",
+      "Miller"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-la-clippers"
+  },
+  {
+    "id": "nba-1643413",
+    "name": "Keaton Wagler",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643413.png",
+    "answers": [
+      "Keaton Wagler",
+      "Wagler"
+    ],
+    "isAllStar": false,
+    "team": "Los Angeles Clippers",
+    "teamId": "nba-la-clippers"
+  },
+  {
+    "id": "4702352",
+    "name": "Kobe Sanders",
+    "team": "Los Angeles Clippers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4702352.png",
+    "answers": [
+      "Kobe Sanders",
+      "Sanders"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-la-clippers"
+  },
+  {
+    "id": "4065778",
+    "name": "Max Strus",
+    "team": "Los Angeles Clippers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4065778.png",
+    "answers": [
+      "Max Strus",
+      "Strus"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-la-clippers"
+  },
+  {
+    "id": "nba-1643568",
+    "name": "Nick Martinelli",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643568.png",
+    "answers": [
+      "Nick Martinelli",
+      "Martinelli"
+    ],
+    "isAllStar": false,
+    "team": "Los Angeles Clippers",
+    "teamId": "nba-la-clippers"
+  },
+  {
+    "id": "5108024",
+    "name": "Yanic Konan Niederhauser",
+    "team": "Los Angeles Clippers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5108024.png",
+    "answers": [
+      "Yanic Konan Niederhauser",
+      "Niederhauser",
+      "Yanic Konan Niederhäuser"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-la-clippers"
+  },
+  {
+    "id": "4431690",
+    "name": "Zeke Nnaji",
+    "team": "Los Angeles Clippers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4431690.png",
+    "answers": [
+      "Zeke Nnaji",
+      "Nnaji"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-la-clippers"
+  },
+  {
+    "id": "5060631",
+    "name": "Adou Thiero",
+    "team": "Los Angeles Lakers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5060631.png",
+    "answers": [
+      "Adou Thiero",
+      "Thiero"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-los-angeles-lakers"
+  },
+  {
+    "id": "nba-1641751",
+    "name": "Arthur Kaluma",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641751.png",
+    "answers": [
+      "Arthur Kaluma",
+      "Kaluma"
+    ],
+    "isAllStar": false,
+    "team": "Los Angeles Lakers",
+    "teamId": "nba-los-angeles-lakers"
+  },
+  {
+    "id": "4066457",
+    "name": "Austin Reaves",
+    "team": "Los Angeles Lakers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4066457.png",
+    "answers": [
+      "Austin Reaves",
+      "Reaves"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-los-angeles-lakers"
+  },
+  {
+    "id": "4683774",
+    "name": "Bronny James",
+    "team": "Los Angeles Lakers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4683774.png",
+    "answers": [
+      "Bronny James",
+      "James"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-los-angeles-lakers"
+  },
+  {
+    "id": "nba-1643418",
+    "name": "Cameron Carr",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643418.png",
+    "answers": [
+      "Cameron Carr",
+      "Carr"
+    ],
+    "isAllStar": false,
+    "team": "Los Angeles Lakers",
+    "teamId": "nba-los-angeles-lakers"
+  },
+  {
+    "id": "nba-1643721",
+    "name": "Carson Cooper",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643721.png",
+    "answers": [
+      "Carson Cooper",
+      "Cooper"
+    ],
+    "isAllStar": false,
+    "team": "Los Angeles Lakers",
+    "teamId": "nba-los-angeles-lakers"
+  },
+  {
+    "id": "4702972",
+    "name": "Chris Manon",
+    "team": "Los Angeles Lakers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4702972.png",
+    "answers": [
+      "Chris Manon",
+      "Manon",
+      "Chris Mañon"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-los-angeles-lakers"
+  },
+  {
+    "id": "4277811",
+    "name": "Collin Sexton",
+    "team": "Los Angeles Lakers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4277811.png",
+    "answers": [
+      "Collin Sexton",
+      "Sexton"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-los-angeles-lakers"
+  },
+  {
+    "id": "4868423",
+    "name": "Jaden Hardy",
+    "team": "Los Angeles Lakers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4868423.png",
+    "answers": [
+      "Jaden Hardy",
+      "Hardy"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-los-angeles-lakers"
+  },
+  {
+    "id": "4592691",
+    "name": "Jake LaRavia",
+    "team": "Los Angeles Lakers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4592691.png",
+    "answers": [
+      "Jake LaRavia",
+      "LaRavia"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-los-angeles-lakers"
+  },
+  {
+    "id": "4278077",
+    "name": "Jarred Vanderbilt",
+    "team": "Los Angeles Lakers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4278077.png",
+    "answers": [
+      "Jarred Vanderbilt",
+      "Vanderbilt"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-los-angeles-lakers"
+  },
+  {
+    "id": "3155535",
+    "name": "Kevon Looney",
+    "team": "Los Angeles Lakers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3155535.png",
+    "answers": [
+      "Kevon Looney",
+      "Looney"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-los-angeles-lakers"
+  },
+  {
+    "id": "3945274",
+    "name": "Luka Doncic",
+    "team": "Los Angeles Lakers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3945274.png",
+    "answers": [
+      "Luka Doncic",
+      "Doncic",
+      "Luka Dončić"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-los-angeles-lakers"
+  },
+  {
+    "id": "3907498",
+    "name": "Matisse Thybulle",
+    "team": "Los Angeles Lakers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3907498.png",
+    "answers": [
+      "Matisse Thybulle",
+      "Thybulle"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-los-angeles-lakers"
+  },
+  {
+    "id": "4397014",
+    "name": "Quentin Grimes",
+    "team": "Los Angeles Lakers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397014.png",
+    "answers": [
+      "Quentin Grimes",
+      "Grimes"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-los-angeles-lakers"
+  },
+  {
+    "id": "4278580",
+    "name": "Sandro Mamukelashvili",
+    "team": "Los Angeles Lakers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4278580.png",
+    "answers": [
+      "Sandro Mamukelashvili",
+      "Mamukelashvili"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-los-angeles-lakers"
+  },
+  {
+    "id": "4433136",
+    "name": "Walker Kessler",
+    "team": "Los Angeles Lakers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433136.png",
+    "answers": [
+      "Walker Kessler",
+      "Kessler"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-los-angeles-lakers"
+  },
+  {
+    "id": "4433137",
+    "name": "Ziaire Williams",
+    "team": "Los Angeles Lakers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433137.png",
+    "answers": [
+      "Ziaire Williams",
+      "Williams"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-los-angeles-lakers"
+  },
+  {
+    "id": "4433083",
+    "name": "Cam Spencer",
+    "team": "Memphis Grizzlies",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433083.png",
+    "answers": [
+      "Cam Spencer",
+      "Spencer"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-memphis-grizzlies"
+  },
+  {
+    "id": "nba-1643409",
+    "name": "Cameron Boozer",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643409.png",
+    "answers": [
+      "Cameron Boozer",
+      "Boozer"
+    ],
+    "isAllStar": false,
+    "team": "Memphis Grizzlies",
+    "teamId": "nba-memphis-grizzlies"
+  },
+  {
+    "id": "4903027",
+    "name": "Cedric Coward",
+    "team": "Memphis Grizzlies",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4903027.png",
+    "answers": [
+      "Cedric Coward",
+      "Coward"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-memphis-grizzlies"
+  },
+  {
+    "id": "5105550",
+    "name": "GG Jackson",
+    "team": "Memphis Grizzlies",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5105550.png",
+    "answers": [
+      "GG Jackson",
+      "Jackson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-memphis-grizzlies"
+  },
+  {
+    "id": "4432810",
+    "name": "Isaiah Stewart",
+    "team": "Memphis Grizzlies",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432810.png",
+    "answers": [
+      "Isaiah Stewart",
+      "Stewart"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-memphis-grizzlies"
+  },
+  {
+    "id": "4683934",
+    "name": "Jahmai Mashack",
+    "team": "Memphis Grizzlies",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4683934.png",
+    "answers": [
+      "Jahmai Mashack",
+      "Mashack"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-memphis-grizzlies"
+  },
+  {
+    "id": "4781746",
+    "name": "Javon Small",
+    "team": "Memphis Grizzlies",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4781746.png",
+    "answers": [
+      "Javon Small",
+      "Small"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-memphis-grizzlies"
+  },
+  {
+    "id": "5112087",
+    "name": "Jaylen Wells",
+    "team": "Memphis Grizzlies",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5112087.png",
+    "answers": [
+      "Jaylen Wells",
+      "Wells"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-memphis-grizzlies"
+  },
+  {
+    "id": "2991070",
+    "name": "Jerami Grant",
+    "team": "Memphis Grizzlies",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2991070.png",
+    "answers": [
+      "Jerami Grant",
+      "Grant"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-memphis-grizzlies"
+  },
+  {
+    "id": "nba-1643510",
+    "name": "Karim López",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643510.png",
+    "answers": [
+      "Karim López",
+      "López",
+      "Karim Lopez",
+      "Lopez"
+    ],
+    "isAllStar": false,
+    "team": "Memphis Grizzlies",
+    "teamId": "nba-memphis-grizzlies"
+  },
+  {
+    "id": "4594326",
+    "name": "Kris Murray",
+    "team": "Memphis Grizzlies",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4594326.png",
+    "answers": [
+      "Kris Murray",
+      "Murray"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-memphis-grizzlies"
+  },
+  {
+    "id": "4595400",
+    "name": "Olivier-Maxence Prosper",
+    "team": "Memphis Grizzlies",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4595400.png",
+    "answers": [
+      "Olivier-Maxence Prosper",
+      "Prosper"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-memphis-grizzlies"
+  },
+  {
+    "id": "4593016",
+    "name": "Quinten Post",
+    "team": "Memphis Grizzlies",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4593016.png",
+    "answers": [
+      "Quinten Post",
+      "Post"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-memphis-grizzlies"
+  },
+  {
+    "id": "nba-1643563",
+    "name": "Richie Saunders",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643563.png",
+    "answers": [
+      "Richie Saunders",
+      "Saunders"
+    ],
+    "isAllStar": false,
+    "team": "Memphis Grizzlies",
+    "teamId": "nba-memphis-grizzlies"
+  },
+  {
+    "id": "4431785",
+    "name": "Scotty Pippen Jr.",
+    "team": "Memphis Grizzlies",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4431785.png",
+    "answers": [
+      "Scotty Pippen Jr.",
+      "Pippen"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-memphis-grizzlies"
+  },
+  {
+    "id": "4684806",
+    "name": "Taylor Hendricks",
+    "team": "Memphis Grizzlies",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4684806.png",
+    "answers": [
+      "Taylor Hendricks",
+      "Hendricks"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-memphis-grizzlies"
+  },
+  {
+    "id": "4065733",
+    "name": "Ty Jerome",
+    "team": "Memphis Grizzlies",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4065733.png",
+    "answers": [
+      "Ty Jerome",
+      "Jerome"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-memphis-grizzlies"
+  },
+  {
+    "id": "4600663",
+    "name": "Zach Edey",
+    "team": "Memphis Grizzlies",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4600663.png",
+    "answers": [
+      "Zach Edey",
+      "Edey"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-memphis-grizzlies"
+  },
+  {
+    "id": "3059319",
+    "name": "Andrew Wiggins",
+    "team": "Miami Heat",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3059319.png",
+    "answers": [
+      "Andrew Wiggins",
+      "Wiggins"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-miami-heat"
+  },
+  {
+    "id": "4066261",
+    "name": "Bam Adebayo",
+    "team": "Miami Heat",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4066261.png",
+    "answers": [
+      "Bam Adebayo",
+      "Adebayo"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-miami-heat"
+  },
+  {
+    "id": "3064482",
+    "name": "Bobby Portis",
+    "team": "Miami Heat",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3064482.png",
+    "answers": [
+      "Bobby Portis",
+      "Portis"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-miami-heat"
+  },
+  {
+    "id": "4278053",
+    "name": "Davion Mitchell",
+    "team": "Miami Heat",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4278053.png",
+    "answers": [
+      "Davion Mitchell",
+      "Mitchell"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-miami-heat"
+  },
+  {
+    "id": "4066993",
+    "name": "Dru Smith",
+    "team": "Miami Heat",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4066993.png",
+    "answers": [
+      "Dru Smith",
+      "Smith"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-miami-heat"
+  },
+  {
+    "id": "3032977",
+    "name": "Giannis Antetokounmpo",
+    "team": "Miami Heat",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3032977.png",
+    "answers": [
+      "Giannis Antetokounmpo",
+      "Antetokounmpo"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-miami-heat"
+  },
+  {
+    "id": "4431786",
+    "name": "Keshad Johnson",
+    "team": "Miami Heat",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4431786.png",
+    "answers": [
+      "Keshad Johnson",
+      "Johnson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-miami-heat"
+  },
+  {
+    "id": "6475",
+    "name": "Klay Thompson",
+    "team": "Miami Heat",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/6475.png",
+    "answers": [
+      "Klay Thompson",
+      "Thompson"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-miami-heat"
+  },
+  {
+    "id": "4431772",
+    "name": "Myron Gardner",
+    "team": "Miami Heat",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4431772.png",
+    "answers": [
+      "Myron Gardner",
+      "Gardner"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-miami-heat"
+  },
+  {
+    "id": "4278076",
+    "name": "Nick Richards",
+    "team": "Miami Heat",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4278076.png",
+    "answers": [
+      "Nick Richards",
+      "Richards"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-miami-heat"
+  },
+  {
+    "id": "4997528",
+    "name": "Nikola Jovic",
+    "team": "Miami Heat",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4997528.png",
+    "answers": [
+      "Nikola Jovic",
+      "Jovic",
+      "Nikola Jović"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-miami-heat"
+  },
+  {
+    "id": "4601025",
+    "name": "Pelle Larsson",
+    "team": "Miami Heat",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4601025.png",
+    "answers": [
+      "Pelle Larsson",
+      "Larsson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-miami-heat"
+  },
+  {
+    "id": "nba-1643553",
+    "name": "Ryan Conwell",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643553.png",
+    "answers": [
+      "Ryan Conwell",
+      "Conwell"
+    ],
+    "isAllStar": false,
+    "team": "Miami Heat",
+    "teamId": "nba-miami-heat"
+  },
+  {
+    "id": "3899664",
+    "name": "Simone Fontecchio",
+    "team": "Miami Heat",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3899664.png",
+    "answers": [
+      "Simone Fontecchio",
+      "Fontecchio"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-miami-heat"
+  },
+  {
+    "id": "2528210",
+    "name": "Tim Hardaway Jr.",
+    "team": "Miami Heat",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2528210.png",
+    "answers": [
+      "Tim Hardaway Jr.",
+      "Hardaway"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-miami-heat"
+  },
+  {
+    "id": "nba-1643621",
+    "name": "Tre Donaldson",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643621.png",
+    "answers": [
+      "Tre Donaldson",
+      "Donaldson"
+    ],
+    "isAllStar": false,
+    "team": "Miami Heat",
+    "teamId": "nba-miami-heat"
+  },
+  {
+    "id": "4700818",
+    "name": "Vladislav Goldin",
+    "team": "Miami Heat",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4700818.png",
+    "answers": [
+      "Vladislav Goldin",
+      "Goldin"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-miami-heat"
+  },
+  {
+    "id": "4397475",
+    "name": "AJ Green",
+    "team": "Milwaukee Bucks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397475.png",
+    "answers": [
+      "AJ Green",
+      "Green",
+      "A. J. Green"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-milwaukee-bucks"
+  },
+  {
+    "id": "nba-1642881",
+    "name": "Bogoljub Marković",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642881.png",
+    "answers": [
+      "Bogoljub Marković",
+      "Marković",
+      "Bogoljub Markovic",
+      "Markovic"
+    ],
+    "isAllStar": false,
+    "team": "Milwaukee Bucks",
+    "teamId": "nba-milwaukee-bucks"
+  },
+  {
+    "id": "nba-1643415",
+    "name": "Brayden Burries",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643415.png",
+    "answers": [
+      "Brayden Burries",
+      "Burries"
+    ],
+    "isAllStar": false,
+    "team": "Milwaukee Bucks",
+    "teamId": "nba-milwaukee-bucks"
+  },
+  {
+    "id": "2991043",
+    "name": "Caris LeVert",
+    "team": "Milwaukee Bucks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2991043.png",
+    "answers": [
+      "Caris LeVert",
+      "LeVert"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-milwaukee-bucks"
+  },
+  {
+    "id": "4397114",
+    "name": "Cormac Ryan",
+    "team": "Milwaukee Bucks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397114.png",
+    "answers": [
+      "Cormac Ryan",
+      "Ryan"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-milwaukee-bucks"
+  },
+  {
+    "id": "4277843",
+    "name": "Gary Trent Jr.",
+    "team": "Milwaukee Bucks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4277843.png",
+    "answers": [
+      "Gary Trent Jr.",
+      "Trent"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-milwaukee-bucks"
+  },
+  {
+    "id": "4432848",
+    "name": "Jaime Jaquez Jr.",
+    "team": "Milwaukee Bucks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432848.png",
+    "answers": [
+      "Jaime Jaquez Jr.",
+      "Jaquez"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-milwaukee-bucks"
+  },
+  {
+    "id": "4277922",
+    "name": "Jericho Sims",
+    "team": "Milwaukee Bucks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4277922.png",
+    "answers": [
+      "Jericho Sims",
+      "Sims"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-milwaukee-bucks"
+  },
+  {
+    "id": "4697268",
+    "name": "Kam Jones",
+    "team": "Milwaukee Bucks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4697268.png",
+    "answers": [
+      "Kam Jones",
+      "Jones"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-milwaukee-bucks"
+  },
+  {
+    "id": "5214640",
+    "name": "Kasparas Jakucionis",
+    "team": "Milwaukee Bucks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5214640.png",
+    "answers": [
+      "Kasparas Jakucionis",
+      "Jakucionis",
+      "Kasparas Jakučionis"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-milwaukee-bucks"
+  },
+  {
+    "id": "5105623",
+    "name": "Kel'el Ware",
+    "team": "Milwaukee Bucks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5105623.png",
+    "answers": [
+      "Kel'el Ware",
+      "Ware"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-milwaukee-bucks"
+  },
+  {
+    "id": "3134907",
+    "name": "Kyle Kuzma",
+    "team": "Milwaukee Bucks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3134907.png",
+    "answers": [
+      "Kyle Kuzma",
+      "Kuzma"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-milwaukee-bucks"
+  },
+  {
+    "id": "3133628",
+    "name": "Myles Turner",
+    "team": "Milwaukee Bucks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3133628.png",
+    "answers": [
+      "Myles Turner",
+      "Turner"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-milwaukee-bucks"
+  },
+  {
+    "id": "nba-1643417",
+    "name": "Nate Ament",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643417.png",
+    "answers": [
+      "Nate Ament",
+      "Ament"
+    ],
+    "isAllStar": false,
+    "team": "Milwaukee Bucks",
+    "teamId": "nba-milwaukee-bucks"
+  },
+  {
+    "id": "4997526",
+    "name": "Ousmane Dieng",
+    "team": "Milwaukee Bucks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4997526.png",
+    "answers": [
+      "Ousmane Dieng",
+      "Dieng"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-milwaukee-bucks"
+  },
+  {
+    "id": "4397233",
+    "name": "Pete Nance",
+    "team": "Milwaukee Bucks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397233.png",
+    "answers": [
+      "Pete Nance",
+      "Nance"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-milwaukee-bucks"
+  },
+  {
+    "id": "4591725",
+    "name": "Ryan Rollins",
+    "team": "Milwaukee Bucks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4591725.png",
+    "answers": [
+      "Ryan Rollins",
+      "Rollins"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-milwaukee-bucks"
+  },
+  {
+    "id": "4395725",
+    "name": "Tyler Herro",
+    "team": "Milwaukee Bucks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4395725.png",
+    "answers": [
+      "Tyler Herro",
+      "Herro"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-milwaukee-bucks"
+  },
+  {
+    "id": "4594268",
+    "name": "Anthony Edwards",
+    "team": "Minnesota Timberwolves",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4594268.png",
+    "answers": [
+      "Anthony Edwards",
+      "Edwards"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-minnesota-timberwolves"
+  },
+  {
+    "id": "4397002",
+    "name": "Ayo Dosunmu",
+    "team": "Minnesota Timberwolves",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397002.png",
+    "answers": [
+      "Ayo Dosunmu",
+      "Dosunmu"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-minnesota-timberwolves"
+  },
+  {
+    "id": "4592492",
+    "name": "Bones Hyland",
+    "team": "Minnesota Timberwolves",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4592492.png",
+    "answers": [
+      "Bones Hyland",
+      "Hyland"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-minnesota-timberwolves"
+  },
+  {
+    "id": "4895758",
+    "name": "Cody Williams",
+    "team": "Minnesota Timberwolves",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4895758.png",
+    "answers": [
+      "Cody Williams",
+      "Williams"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-minnesota-timberwolves"
+  },
+  {
+    "id": "3934673",
+    "name": "Donte DiVincenzo",
+    "team": "Minnesota Timberwolves",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3934673.png",
+    "answers": [
+      "Donte DiVincenzo",
+      "DiVincenzo"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-minnesota-timberwolves"
+  },
+  {
+    "id": "nba-1642912",
+    "name": "Isaiah Evans",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642912.png",
+    "answers": [
+      "Isaiah Evans",
+      "Evans"
+    ],
+    "isAllStar": false,
+    "team": "Minnesota Timberwolves",
+    "teamId": "nba-minnesota-timberwolves"
+  },
+  {
+    "id": "4431671",
+    "name": "Jaden McDaniels",
+    "team": "Minnesota Timberwolves",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4431671.png",
+    "answers": [
+      "Jaden McDaniels",
+      "McDaniels"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-minnesota-timberwolves"
+  },
+  {
+    "id": "4432247",
+    "name": "Jaylen Clark",
+    "team": "Minnesota Timberwolves",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432247.png",
+    "answers": [
+      "Jaylen Clark",
+      "Clark"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-minnesota-timberwolves"
+  },
+  {
+    "id": "5279133",
+    "name": "Joan Beringer",
+    "team": "Minnesota Timberwolves",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5279133.png",
+    "answers": [
+      "Joan Beringer",
+      "Beringer"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-minnesota-timberwolves"
+  },
+  {
+    "id": "4433569",
+    "name": "Johni Broome",
+    "team": "Minnesota Timberwolves",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433569.png",
+    "answers": [
+      "Johni Broome",
+      "Broome"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-minnesota-timberwolves"
+  },
+  {
+    "id": "4433247",
+    "name": "Jonathan Kuminga",
+    "team": "Minnesota Timberwolves",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433247.png",
+    "answers": [
+      "Jonathan Kuminga",
+      "Kuminga"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-minnesota-timberwolves"
+  },
+  {
+    "id": "4432816",
+    "name": "LaMelo Ball",
+    "team": "Minnesota Timberwolves",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432816.png",
+    "answers": [
+      "LaMelo Ball",
+      "Ball"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-minnesota-timberwolves"
+  },
+  {
+    "id": "5157587",
+    "name": "Rocco Zikarsky",
+    "team": "Minnesota Timberwolves",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5157587.png",
+    "answers": [
+      "Rocco Zikarsky",
+      "Zikarsky"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-minnesota-timberwolves"
+  },
+  {
+    "id": "3032976",
+    "name": "Rudy Gobert",
+    "team": "Minnesota Timberwolves",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3032976.png",
+    "answers": [
+      "Rudy Gobert",
+      "Gobert"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-minnesota-timberwolves"
+  },
+  {
+    "id": "4432847",
+    "name": "Terrence Shannon Jr.",
+    "team": "Minnesota Timberwolves",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432847.png",
+    "answers": [
+      "Terrence Shannon Jr.",
+      "Shannon"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-minnesota-timberwolves"
+  },
+  {
+    "id": "nba-1626168",
+    "name": "Trey Lyles",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626168.png",
+    "answers": [
+      "Trey Lyles",
+      "Lyles"
+    ],
+    "isAllStar": false,
+    "team": "Minnesota Timberwolves",
+    "teamId": "nba-minnesota-timberwolves"
+  },
+  {
+    "id": "4592979",
+    "name": "Zyon Pullin",
+    "team": "Minnesota Timberwolves",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4592979.png",
+    "answers": [
+      "Zyon Pullin",
+      "Pullin"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-minnesota-timberwolves"
+  },
+  {
+    "id": "5170947",
+    "name": "AJ Johnson",
+    "team": "New Orleans Pelicans",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5170947.png",
+    "answers": [
+      "AJ Johnson",
+      "Johnson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-orleans-pelicans"
+  },
+  {
+    "id": "4683634",
+    "name": "Bennedict Mathurin",
+    "team": "New Orleans Pelicans",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4683634.png",
+    "answers": [
+      "Bennedict Mathurin",
+      "Mathurin"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-orleans-pelicans"
+  },
+  {
+    "id": "4576086",
+    "name": "Bryce McGowens",
+    "team": "New Orleans Pelicans",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4576086.png",
+    "answers": [
+      "Bryce McGowens",
+      "McGowens"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-orleans-pelicans"
+  },
+  {
+    "id": "3442",
+    "name": "DeAndre Jordan",
+    "team": "New Orleans Pelicans",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3442.png",
+    "answers": [
+      "DeAndre Jordan",
+      "Jordan"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-new-orleans-pelicans"
+  },
+  {
+    "id": "4869780",
+    "name": "Derik Queen",
+    "team": "New Orleans Pelicans",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4869780.png",
+    "answers": [
+      "Derik Queen",
+      "Queen"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-orleans-pelicans"
+  },
+  {
+    "id": "4277813",
+    "name": "Herbert Jones",
+    "team": "New Orleans Pelicans",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4277813.png",
+    "answers": [
+      "Herbert Jones",
+      "Jones"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-orleans-pelicans"
+  },
+  {
+    "id": "4437244",
+    "name": "Jalen Green",
+    "team": "New Orleans Pelicans",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4437244.png",
+    "answers": [
+      "Jalen Green",
+      "Green"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-orleans-pelicans"
+  },
+  {
+    "id": "nba-1643555",
+    "name": "Jaron Pierre Jr.",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643555.png",
+    "answers": [
+      "Jaron Pierre Jr.",
+      "Jaron Pierre",
+      "Pierre"
+    ],
+    "isAllStar": false,
+    "team": "New Orleans Pelicans",
+    "teamId": "nba-new-orleans-pelicans"
+  },
+  {
+    "id": "5144091",
+    "name": "Jeremiah Fears",
+    "team": "New Orleans Pelicans",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5144091.png",
+    "answers": [
+      "Jeremiah Fears",
+      "Fears"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-orleans-pelicans"
+  },
+  {
+    "id": "nba-1642882",
+    "name": "Julian Reese",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642882.png",
+    "answers": [
+      "Julian Reese",
+      "Reese"
+    ],
+    "isAllStar": false,
+    "team": "New Orleans Pelicans",
+    "teamId": "nba-new-orleans-pelicans"
+  },
+  {
+    "id": "4997538",
+    "name": "Karlo Matkovic",
+    "team": "New Orleans Pelicans",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4997538.png",
+    "answers": [
+      "Karlo Matkovic",
+      "Matkovic",
+      "Karlo Matković"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-orleans-pelicans"
+  },
+  {
+    "id": "nba-1643738",
+    "name": "Malik Dia",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643738.png",
+    "answers": [
+      "Malik Dia",
+      "Dia"
+    ],
+    "isAllStar": false,
+    "team": "New Orleans Pelicans",
+    "teamId": "nba-new-orleans-pelicans"
+  },
+  {
+    "id": "4278104",
+    "name": "Michael Porter Jr.",
+    "team": "New Orleans Pelicans",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4278104.png",
+    "answers": [
+      "Michael Porter Jr.",
+      "Porter"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-orleans-pelicans"
+  },
+  {
+    "id": "4397136",
+    "name": "Saddiq Bey",
+    "team": "New Orleans Pelicans",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397136.png",
+    "answers": [
+      "Saddiq Bey",
+      "Bey"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-orleans-pelicans"
+  },
+  {
+    "id": "3907823",
+    "name": "Terance Mann",
+    "team": "New Orleans Pelicans",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3907823.png",
+    "answers": [
+      "Terance Mann",
+      "Mann"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-orleans-pelicans"
+  },
+  {
+    "id": "4431675",
+    "name": "Trendon Watford",
+    "team": "New Orleans Pelicans",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4431675.png",
+    "answers": [
+      "Trendon Watford",
+      "Watford"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-orleans-pelicans"
+  },
+  {
+    "id": "5061589",
+    "name": "Yves Missi",
+    "team": "New Orleans Pelicans",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5061589.png",
+    "answers": [
+      "Yves Missi",
+      "Missi"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-orleans-pelicans"
+  },
+  {
+    "id": "4395628",
+    "name": "Zion Williamson",
+    "team": "New Orleans Pelicans",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4395628.png",
+    "answers": [
+      "Zion Williamson",
+      "Williamson"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-new-orleans-pelicans"
+  },
+  {
+    "id": "6585",
+    "name": "Andre Drummond",
+    "team": "New York Knicks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/6585.png",
+    "answers": [
+      "Andre Drummond",
+      "Drummond"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-new-york-knicks"
+  },
+  {
+    "id": "4897943",
+    "name": "Dalton Knecht",
+    "team": "New York Knicks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4897943.png",
+    "answers": [
+      "Dalton Knecht",
+      "Knecht"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-york-knicks"
+  },
+  {
+    "id": "nba-1643022",
+    "name": "Jaden Akins",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643022.png",
+    "answers": [
+      "Jaden Akins",
+      "Akins"
+    ],
+    "isAllStar": false,
+    "team": "New York Knicks",
+    "teamId": "nba-new-york-knicks"
+  },
+  {
+    "id": "3934672",
+    "name": "Jalen Brunson",
+    "team": "New York Knicks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
+    "answers": [
+      "Jalen Brunson",
+      "Brunson"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-new-york-knicks"
+  },
+  {
+    "id": "nba-1630164",
+    "name": "James Wiseman",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630164.png",
+    "answers": [
+      "James Wiseman",
+      "Wiseman"
+    ],
+    "isAllStar": false,
+    "team": "New York Knicks",
+    "teamId": "nba-new-york-knicks"
+  },
+  {
+    "id": "2528426",
+    "name": "Jordan Clarkson",
+    "team": "New York Knicks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2528426.png",
+    "answers": [
+      "Jordan Clarkson",
+      "Clarkson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-york-knicks"
+  },
+  {
+    "id": "4277869",
+    "name": "Jose Alvarado",
+    "team": "New York Knicks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4277869.png",
+    "answers": [
+      "Jose Alvarado",
+      "Alvarado"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-york-knicks"
+  },
+  {
+    "id": "3062679",
+    "name": "Josh Hart",
+    "team": "New York Knicks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3062679.png",
+    "answers": [
+      "Josh Hart",
+      "Hart"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-york-knicks"
+  },
+  {
+    "id": "3136195",
+    "name": "Karl-Anthony Towns",
+    "team": "New York Knicks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3136195.png",
+    "answers": [
+      "Karl-Anthony Towns",
+      "Towns"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-new-york-knicks"
+  },
+  {
+    "id": "3914044",
+    "name": "Landry Shamet",
+    "team": "New York Knicks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3914044.png",
+    "answers": [
+      "Landry Shamet",
+      "Shamet"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-york-knicks"
+  },
+  {
+    "id": "3147657",
+    "name": "Mikal Bridges",
+    "team": "New York Knicks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3147657.png",
+    "answers": [
+      "Mikal Bridges",
+      "Bridges"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-york-knicks"
+  },
+  {
+    "id": "4431823",
+    "name": "Miles McBride",
+    "team": "New York Knicks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4431823.png",
+    "answers": [
+      "Miles McBride",
+      "McBride"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-york-knicks"
+  },
+  {
+    "id": "5289900",
+    "name": "Mohamed Diawara",
+    "team": "New York Knicks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5289900.png",
+    "answers": [
+      "Mohamed Diawara",
+      "Diawara"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-york-knicks"
+  },
+  {
+    "id": "3934719",
+    "name": "OG Anunoby",
+    "team": "New York Knicks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3934719.png",
+    "answers": [
+      "OG Anunoby",
+      "Anunoby"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-york-knicks"
+  },
+  {
+    "id": "5211983",
+    "name": "Pacome Dadiet",
+    "team": "New York Knicks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5211983.png",
+    "answers": [
+      "Pacome Dadiet",
+      "Dadiet",
+      "Pacôme Dadiet"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-york-knicks"
+  },
+  {
+    "id": "4433225",
+    "name": "Tyler Kolek",
+    "team": "New York Knicks",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433225.png",
+    "answers": [
+      "Tyler Kolek",
+      "Kolek"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-new-york-knicks"
+  },
+  {
+    "id": "nba-1643589",
+    "name": "Tyler Nickel",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643589.png",
+    "answers": [
+      "Tyler Nickel",
+      "Nickel"
+    ],
+    "isAllStar": false,
+    "team": "New York Knicks",
+    "teamId": "nba-new-york-knicks"
+  },
+  {
+    "id": "nba-1643530",
+    "name": "Aday Mara",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643530.png",
+    "answers": [
+      "Aday Mara",
+      "Mara"
+    ],
+    "isAllStar": false,
+    "team": "Oklahoma City Thunder",
+    "teamId": "nba-oklahoma-city-thunder"
+  },
+  {
+    "id": "4900671",
+    "name": "Ajay Mitchell",
+    "team": "Oklahoma City Thunder",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4900671.png",
+    "answers": [
+      "Ajay Mitchell",
+      "Mitchell"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-oklahoma-city-thunder"
+  },
+  {
+    "id": "2991350",
+    "name": "Alex Caruso",
+    "team": "Oklahoma City Thunder",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2991350.png",
+    "answers": [
+      "Alex Caruso",
+      "Caruso"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-oklahoma-city-thunder"
+  },
+  {
+    "id": "nba-1642892",
+    "name": "Bennett Stirtz",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642892.png",
+    "answers": [
+      "Bennett Stirtz",
+      "Stirtz"
+    ],
+    "isAllStar": false,
+    "team": "Oklahoma City Thunder",
+    "teamId": "nba-oklahoma-city-thunder"
+  },
+  {
+    "id": "4684208",
+    "name": "Brooks Barnhizer",
+    "team": "Oklahoma City Thunder",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4684208.png",
+    "answers": [
+      "Brooks Barnhizer",
+      "Barnhizer"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-oklahoma-city-thunder"
+  },
+  {
+    "id": "4683692",
+    "name": "Cason Wallace",
+    "team": "Oklahoma City Thunder",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4683692.png",
+    "answers": [
+      "Cason Wallace",
+      "Wallace"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-oklahoma-city-thunder"
+  },
+  {
+    "id": "4433255",
+    "name": "Chet Holmgren",
+    "team": "Oklahoma City Thunder",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433255.png",
+    "answers": [
+      "Chet Holmgren",
+      "Holmgren"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-oklahoma-city-thunder"
+  },
+  {
+    "id": "4222252",
+    "name": "Isaiah Hartenstein",
+    "team": "Oklahoma City Thunder",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4222252.png",
+    "answers": [
+      "Isaiah Hartenstein",
+      "Hartenstein"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-oklahoma-city-thunder"
+  },
+  {
+    "id": "4593803",
+    "name": "Jalen Williams",
+    "team": "Oklahoma City Thunder",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4593803.png",
+    "answers": [
+      "Jalen Williams",
+      "Williams"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-oklahoma-city-thunder"
+  },
+  {
+    "id": "4683778",
+    "name": "Jared McCain",
+    "team": "Oklahoma City Thunder",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4683778.png",
+    "answers": [
+      "Jared McCain",
+      "McCain"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-oklahoma-city-thunder"
+  },
+  {
+    "id": "4432823",
+    "name": "Jaylin Williams",
+    "team": "Oklahoma City Thunder",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432823.png",
+    "answers": [
+      "Jaylin Williams",
+      "Williams"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-oklahoma-city-thunder"
+  },
+  {
+    "id": "nba-1643717",
+    "name": "Josh Dix",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643717.png",
+    "answers": [
+      "Josh Dix",
+      "Dix"
+    ],
+    "isAllStar": false,
+    "team": "Oklahoma City Thunder",
+    "teamId": "nba-oklahoma-city-thunder"
+  },
+  {
+    "id": "3133626",
+    "name": "Kenrich Williams",
+    "team": "Oklahoma City Thunder",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3133626.png",
+    "answers": [
+      "Kenrich Williams",
+      "Williams"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-oklahoma-city-thunder"
+  },
+  {
+    "id": "4432185",
+    "name": "Micah Peavy",
+    "team": "Oklahoma City Thunder",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432185.png",
+    "answers": [
+      "Micah Peavy",
+      "Peavy"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-oklahoma-city-thunder"
+  },
+  {
+    "id": "5159925",
+    "name": "Nikola Topic",
+    "team": "Oklahoma City Thunder",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5159925.png",
+    "answers": [
+      "Nikola Topic",
+      "Topic",
+      "Nikola Topić"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-oklahoma-city-thunder"
+  },
+  {
+    "id": "4702384",
+    "name": "Nique Clifford",
+    "team": "Oklahoma City Thunder",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4702384.png",
+    "answers": [
+      "Nique Clifford",
+      "Clifford"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-oklahoma-city-thunder"
+  },
+  {
+    "id": "4278073",
+    "name": "Shai Gilgeous-Alexander",
+    "team": "Oklahoma City Thunder",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4278073.png",
+    "answers": [
+      "Shai Gilgeous-Alexander",
+      "Gilgeous-Alexander"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-oklahoma-city-thunder"
+  },
+  {
+    "id": "5061603",
+    "name": "Thomas Sorber",
+    "team": "Oklahoma City Thunder",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5061603.png",
+    "answers": [
+      "Thomas Sorber",
+      "Sorber"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-oklahoma-city-thunder"
+  },
+  {
+    "id": "4593034",
+    "name": "Alex Morales",
+    "team": "Orlando Magic",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4593034.png",
+    "answers": [
+      "Alex Morales",
+      "Morales"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-orlando-magic"
+  },
+  {
+    "id": "4712849",
+    "name": "Anthony Black",
+    "team": "Orlando Magic",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4712849.png",
+    "answers": [
+      "Anthony Black",
+      "Black"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-orlando-magic"
+  },
+  {
+    "id": "4397204",
+    "name": "Colin Castleton",
+    "team": "Orlando Magic",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397204.png",
+    "answers": [
+      "Colin Castleton",
+      "Castleton"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-orlando-magic"
+  },
+  {
+    "id": "4066320",
+    "name": "Desmond Bane",
+    "team": "Orlando Magic",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png",
+    "answers": [
+      "Desmond Bane",
+      "Bane"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-orlando-magic"
+  },
+  {
+    "id": "4566434",
+    "name": "Franz Wagner",
+    "team": "Orlando Magic",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4566434.png",
+    "answers": [
+      "Franz Wagner",
+      "Wagner"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-orlando-magic"
+  },
+  {
+    "id": "4348700",
+    "name": "Goga Bitadze",
+    "team": "Orlando Magic",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4348700.png",
+    "answers": [
+      "Goga Bitadze",
+      "Bitadze"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-orlando-magic"
+  },
+  {
+    "id": "nba-1643593",
+    "name": "Izaiyah Nelson",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643593.png",
+    "answers": [
+      "Izaiyah Nelson",
+      "Nelson"
+    ],
+    "isAllStar": false,
+    "team": "Orlando Magic",
+    "teamId": "nba-orlando-magic"
+  },
+  {
+    "id": "4432165",
+    "name": "Jalen Suggs",
+    "team": "Orlando Magic",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432165.png",
+    "answers": [
+      "Jalen Suggs",
+      "Suggs"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-orlando-magic"
+  },
+  {
+    "id": "4278572",
+    "name": "Jamal Cain",
+    "team": "Orlando Magic",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4278572.png",
+    "answers": [
+      "Jamal Cain",
+      "Cain"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-orlando-magic"
+  },
+  {
+    "id": "5239561",
+    "name": "Jase Richardson",
+    "team": "Orlando Magic",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5239561.png",
+    "answers": [
+      "Jase Richardson",
+      "Richardson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-orlando-magic"
+  },
+  {
+    "id": "3133635",
+    "name": "Jevon Carter",
+    "team": "Orlando Magic",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3133635.png",
+    "answers": [
+      "Jevon Carter",
+      "Carter"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-orlando-magic"
+  },
+  {
+    "id": "4065654",
+    "name": "Jonathan Isaac",
+    "team": "Orlando Magic",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4065654.png",
+    "answers": [
+      "Jonathan Isaac",
+      "Isaac"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-orlando-magic"
+  },
+  {
+    "id": "4397140",
+    "name": "Kevin Porter Jr.",
+    "team": "Orlando Magic",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397140.png",
+    "answers": [
+      "Kevin Porter Jr.",
+      "Porter"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-orlando-magic"
+  },
+  {
+    "id": "6478",
+    "name": "Nikola Vucevic",
+    "team": "Orlando Magic",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/6478.png",
+    "answers": [
+      "Nikola Vucevic",
+      "Vucevic",
+      "Nikola Vučević"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-orlando-magic"
+  },
+  {
+    "id": "5214637",
+    "name": "Noah Penda",
+    "team": "Orlando Magic",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5214637.png",
+    "answers": [
+      "Noah Penda",
+      "Penda"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-orlando-magic"
+  },
+  {
+    "id": "4432573",
+    "name": "Paolo Banchero",
+    "team": "Orlando Magic",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432573.png",
+    "answers": [
+      "Paolo Banchero",
+      "Banchero"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-orlando-magic"
+  },
+  {
+    "id": "4702382",
+    "name": "Tristan da Silva",
+    "team": "Orlando Magic",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4702382.png",
+    "answers": [
+      "Tristan da Silva",
+      "Silva"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-orlando-magic"
+  },
+  {
+    "id": "4277847",
+    "name": "Wendell Carter Jr.",
+    "team": "Orlando Magic",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4277847.png",
+    "answers": [
+      "Wendell Carter Jr.",
+      "Carter"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-orlando-magic"
+  },
+  {
+    "id": "5105637",
+    "name": "Adem Bona",
+    "team": "Philadelphia 76ers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5105637.png",
+    "answers": [
+      "Adem Bona",
+      "Bona"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-philadelphia-76ers"
+  },
+  {
+    "id": "4351851",
+    "name": "Anfernee Simons",
+    "team": "Philadelphia 76ers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4351851.png",
+    "answers": [
+      "Anfernee Simons",
+      "Simons"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-philadelphia-76ers"
+  },
+  {
+    "id": "4871141",
+    "name": "Ariel Hukporti",
+    "team": "Philadelphia 76ers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4871141.png",
+    "answers": [
+      "Ariel Hukporti",
+      "Hukporti"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-philadelphia-76ers"
+  },
+  {
+    "id": "4433144",
+    "name": "Caleb Love",
+    "team": "Philadelphia 76ers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433144.png",
+    "answers": [
+      "Caleb Love",
+      "Love"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-philadelphia-76ers"
+  },
+  {
+    "id": "3912848",
+    "name": "Dean Wade",
+    "team": "Philadelphia 76ers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3912848.png",
+    "answers": [
+      "Dean Wade",
+      "Wade"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-philadelphia-76ers"
+  },
+  {
+    "id": "4870562",
+    "name": "Dominick Barlow",
+    "team": "Philadelphia 76ers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4870562.png",
+    "answers": [
+      "Dominick Barlow",
+      "Barlow"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-philadelphia-76ers"
+  },
+  {
+    "id": "4432446",
+    "name": "Jabari Walker",
+    "team": "Philadelphia 76ers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432446.png",
+    "answers": [
+      "Jabari Walker",
+      "Walker"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-philadelphia-76ers"
+  },
+  {
+    "id": "3917376",
+    "name": "Jaylen Brown",
+    "team": "Philadelphia 76ers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3917376.png",
+    "answers": [
+      "Jaylen Brown",
+      "Brown"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-philadelphia-76ers"
+  },
+  {
+    "id": "3059318",
+    "name": "Joel Embiid",
+    "team": "Philadelphia 76ers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3059318.png",
+    "answers": [
+      "Joel Embiid",
+      "Embiid"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-philadelphia-76ers"
+  },
+  {
+    "id": "4711297",
+    "name": "Justin Edwards",
+    "team": "Philadelphia 76ers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4711297.png",
+    "answers": [
+      "Justin Edwards",
+      "Edwards"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-philadelphia-76ers"
+  },
+  {
+    "id": "2581018",
+    "name": "Kentavious Caldwell-Pope",
+    "team": "Philadelphia 76ers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2581018.png",
+    "answers": [
+      "Kentavious Caldwell-Pope",
+      "Caldwell-Pope"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-philadelphia-76ers"
+  },
+  {
+    "id": "nba-1642889",
+    "name": "Labaron Philon Jr.",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642889.png",
+    "answers": [
+      "Labaron Philon Jr.",
+      "Labaron Philon",
+      "Philon"
+    ],
+    "isAllStar": false,
+    "team": "Philadelphia 76ers",
+    "teamId": "nba-philadelphia-76ers"
+  },
+  {
+    "id": "1966",
+    "name": "LeBron James",
+    "team": "Philadelphia 76ers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/1966.png",
+    "answers": [
+      "LeBron James",
+      "James"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-philadelphia-76ers"
+  },
+  {
+    "id": "5099752",
+    "name": "Rayan Rupert",
+    "team": "Philadelphia 76ers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5099752.png",
+    "answers": [
+      "Rayan Rupert",
+      "Rupert"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-philadelphia-76ers"
+  },
+  {
+    "id": "nba-1629605",
+    "name": "Tacko Fall",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629605.png",
+    "answers": [
+      "Tacko Fall",
+      "Fall"
+    ],
+    "isAllStar": false,
+    "team": "Philadelphia 76ers",
+    "teamId": "nba-philadelphia-76ers"
+  },
+  {
+    "id": "4431678",
+    "name": "Tyrese Maxey",
+    "team": "Philadelphia 76ers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4431678.png",
+    "answers": [
+      "Tyrese Maxey",
+      "Maxey"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-philadelphia-76ers"
+  },
+  {
+    "id": "5124612",
+    "name": "VJ Edgecombe",
+    "team": "Philadelphia 76ers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5124612.png",
+    "answers": [
+      "VJ Edgecombe",
+      "Edgecombe",
+      "V. J. Edgecombe"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-philadelphia-76ers"
+  },
+  {
+    "id": "4278585",
+    "name": "Collin Gillespie",
+    "team": "Phoenix Suns",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4278585.png",
+    "answers": [
+      "Collin Gillespie",
+      "Gillespie"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-phoenix-suns"
+  },
+  {
+    "id": "3907497",
+    "name": "Dejounte Murray",
+    "team": "Phoenix Suns",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3907497.png",
+    "answers": [
+      "Dejounte Murray",
+      "Murray"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-phoenix-suns"
+  },
+  {
+    "id": "3136193",
+    "name": "Devin Booker",
+    "team": "Phoenix Suns",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3136193.png",
+    "answers": [
+      "Devin Booker",
+      "Booker"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-phoenix-suns"
+  },
+  {
+    "id": "3155526",
+    "name": "Dillon Brooks",
+    "team": "Phoenix Suns",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3155526.png",
+    "answers": [
+      "Dillon Brooks",
+      "Brooks"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-phoenix-suns"
+  },
+  {
+    "id": "4431695",
+    "name": "Drew Timme",
+    "team": "Phoenix Suns",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4431695.png",
+    "answers": [
+      "Drew Timme",
+      "Timme"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-phoenix-suns"
+  },
+  {
+    "id": "nba-1641871",
+    "name": "Duop Reath",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641871.png",
+    "answers": [
+      "Duop Reath",
+      "Reath"
+    ],
+    "isAllStar": false,
+    "team": "Phoenix Suns",
+    "teamId": "nba-phoenix-suns"
+  },
+  {
+    "id": "4280245",
+    "name": "Jamaree Bouyea",
+    "team": "Phoenix Suns",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4280245.png",
+    "answers": [
+      "Jamaree Bouyea",
+      "Bouyea"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-phoenix-suns"
+  },
+  {
+    "id": "4278402",
+    "name": "Jordan Goodwin",
+    "team": "Phoenix Suns",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4278402.png",
+    "answers": [
+      "Jordan Goodwin",
+      "Goodwin"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-phoenix-suns"
+  },
+  {
+    "id": "5203685",
+    "name": "Khaman Maluach",
+    "team": "Phoenix Suns",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5203685.png",
+    "answers": [
+      "Khaman Maluach",
+      "Maluach"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-phoenix-suns"
+  },
+  {
+    "id": "nba-1643520",
+    "name": "Koa Peat",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643520.png",
+    "answers": [
+      "Koa Peat",
+      "Peat"
+    ],
+    "isAllStar": false,
+    "team": "Phoenix Suns",
+    "teamId": "nba-phoenix-suns"
+  },
+  {
+    "id": "3913174",
+    "name": "Luke Kennard",
+    "team": "Phoenix Suns",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3913174.png",
+    "answers": [
+      "Luke Kennard",
+      "Kennard"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-phoenix-suns"
+  },
+  {
+    "id": "4701232",
+    "name": "Mark Williams",
+    "team": "Phoenix Suns",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4701232.png",
+    "answers": [
+      "Mark Williams",
+      "Williams"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-phoenix-suns"
+  },
+  {
+    "id": "4066383",
+    "name": "Miles Bridges",
+    "team": "Phoenix Suns",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4066383.png",
+    "answers": [
+      "Miles Bridges",
+      "Bridges"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-phoenix-suns"
+  },
+  {
+    "id": "4601023",
+    "name": "Oso Ighodaro",
+    "team": "Phoenix Suns",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4601023.png",
+    "answers": [
+      "Oso Ighodaro",
+      "Ighodaro"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-phoenix-suns"
+  },
+  {
+    "id": "4592714",
+    "name": "Pat Spencer",
+    "team": "Phoenix Suns",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4592714.png",
+    "answers": [
+      "Pat Spencer",
+      "Spencer"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-phoenix-suns"
+  },
+  {
+    "id": "5105977",
+    "name": "Rasheer Fleming",
+    "team": "Phoenix Suns",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5105977.png",
+    "answers": [
+      "Rasheer Fleming",
+      "Fleming"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-phoenix-suns"
+  },
+  {
+    "id": "4888725",
+    "name": "Ryan Dunn",
+    "team": "Phoenix Suns",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4888725.png",
+    "answers": [
+      "Ryan Dunn",
+      "Dunn"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-phoenix-suns"
+  },
+  {
+    "id": "4592435",
+    "name": "Branden Carlson",
+    "team": "Portland Trail Blazers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4592435.png",
+    "answers": [
+      "Branden Carlson",
+      "Carlson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-portland-trail-blazers"
+  },
+  {
+    "id": "4706557",
+    "name": "Chris Youngblood",
+    "team": "Portland Trail Blazers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4706557.png",
+    "answers": [
+      "Chris Youngblood",
+      "Youngblood"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-portland-trail-blazers"
+  },
+  {
+    "id": "6606",
+    "name": "Damian Lillard",
+    "team": "Portland Trail Blazers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/6606.png",
+    "answers": [
+      "Damian Lillard",
+      "Lillard"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-portland-trail-blazers"
+  },
+  {
+    "id": "4683021",
+    "name": "Deni Avdija",
+    "team": "Portland Trail Blazers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4683021.png",
+    "answers": [
+      "Deni Avdija",
+      "Avdija"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-portland-trail-blazers"
+  },
+  {
+    "id": "5105565",
+    "name": "Donovan Clingan",
+    "team": "Portland Trail Blazers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5105565.png",
+    "answers": [
+      "Donovan Clingan",
+      "Clingan"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-portland-trail-blazers"
+  },
+  {
+    "id": "4279888",
+    "name": "Ja Morant",
+    "team": "Portland Trail Blazers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4279888.png",
+    "answers": [
+      "Ja Morant",
+      "Morant"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-portland-trail-blazers"
+  },
+  {
+    "id": "nba-1643257",
+    "name": "Jayson Kent",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643257.png",
+    "answers": [
+      "Jayson Kent",
+      "Kent"
+    ],
+    "isAllStar": false,
+    "team": "Portland Trail Blazers",
+    "teamId": "nba-portland-trail-blazers"
+  },
+  {
+    "id": "4593043",
+    "name": "John Tonje",
+    "team": "Portland Trail Blazers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4593043.png",
+    "answers": [
+      "John Tonje",
+      "Tonje"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-portland-trail-blazers"
+  },
+  {
+    "id": "3995",
+    "name": "Jrue Holiday",
+    "team": "Portland Trail Blazers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3995.png",
+    "answers": [
+      "Jrue Holiday",
+      "Holiday"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-portland-trail-blazers"
+  },
+  {
+    "id": "4066399",
+    "name": "Micah Potter",
+    "team": "Portland Trail Blazers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4066399.png",
+    "answers": [
+      "Micah Potter",
+      "Potter"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-portland-trail-blazers"
+  },
+  {
+    "id": "4066211",
+    "name": "Robert Williams III",
+    "team": "Portland Trail Blazers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4066211.png",
+    "answers": [
+      "Robert Williams III",
+      "Williams"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-portland-trail-blazers"
+  },
+  {
+    "id": "4683678",
+    "name": "Scoot Henderson",
+    "team": "Portland Trail Blazers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4683678.png",
+    "answers": [
+      "Scoot Henderson",
+      "Henderson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-portland-trail-blazers"
+  },
+  {
+    "id": "4914336",
+    "name": "Shaedon Sharpe",
+    "team": "Portland Trail Blazers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4914336.png",
+    "answers": [
+      "Shaedon Sharpe",
+      "Sharpe"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-portland-trail-blazers"
+  },
+  {
+    "id": "5081727",
+    "name": "Sidy Cissoko",
+    "team": "Portland Trail Blazers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5081727.png",
+    "answers": [
+      "Sidy Cissoko",
+      "Cissoko"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-portland-trail-blazers"
+  },
+  {
+    "id": "4431736",
+    "name": "Toumani Camara",
+    "team": "Portland Trail Blazers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4431736.png",
+    "answers": [
+      "Toumani Camara",
+      "Camara"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-portland-trail-blazers"
+  },
+  {
+    "id": "4578893",
+    "name": "Vit Krejci",
+    "team": "Portland Trail Blazers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4578893.png",
+    "answers": [
+      "Vit Krejci",
+      "Krejci",
+      "Vít Krejčí"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-portland-trail-blazers"
+  },
+  {
+    "id": "5217746",
+    "name": "Yang Hansen",
+    "team": "Portland Trail Blazers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5217746.png",
+    "answers": [
+      "Yang Hansen",
+      "Hansen"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-portland-trail-blazers"
+  },
+  {
+    "id": "nba-1642284",
+    "name": "Alex Karaban",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642284.png",
+    "answers": [
+      "Alex Karaban",
+      "Karaban"
+    ],
+    "isAllStar": false,
+    "team": "Sacramento Kings",
+    "teamId": "nba-sacramento-kings"
+  },
+  {
+    "id": "nba-1627732",
+    "name": "Ben Simmons",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627732.png",
+    "answers": [
+      "Ben Simmons",
+      "Simmons"
+    ],
+    "isAllStar": true,
+    "team": "Sacramento Kings",
+    "teamId": "nba-sacramento-kings"
+  },
+  {
+    "id": "4279318",
+    "name": "Daeqwon Plowden",
+    "team": "Sacramento Kings",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4279318.png",
+    "answers": [
+      "Daeqwon Plowden",
+      "Plowden"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-sacramento-kings"
+  },
+  {
+    "id": "nba-1643411",
+    "name": "Darius Acuff Jr.",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643411.png",
+    "answers": [
+      "Darius Acuff Jr.",
+      "Darius Acuff",
+      "Acuff"
+    ],
+    "isAllStar": false,
+    "team": "Sacramento Kings",
+    "teamId": "nba-sacramento-kings"
+  },
+  {
+    "id": "4065732",
+    "name": "De'Andre Hunter",
+    "team": "Sacramento Kings",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4065732.png",
+    "answers": [
+      "De'Andre Hunter",
+      "Hunter"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-sacramento-kings"
+  },
+  {
+    "id": "3155942",
+    "name": "Domantas Sabonis",
+    "team": "Sacramento Kings",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3155942.png",
+    "answers": [
+      "Domantas Sabonis",
+      "Sabonis"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-sacramento-kings"
+  },
+  {
+    "id": "4433174",
+    "name": "Dylan Cardwell",
+    "team": "Sacramento Kings",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433174.png",
+    "answers": [
+      "Dylan Cardwell",
+      "Cardwell"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-sacramento-kings"
+  },
+  {
+    "id": "nba-1643567",
+    "name": "Emanuel Sharp",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643567.png",
+    "answers": [
+      "Emanuel Sharp",
+      "Sharp"
+    ],
+    "isAllStar": false,
+    "team": "Sacramento Kings",
+    "teamId": "nba-sacramento-kings"
+  },
+  {
+    "id": "3137259",
+    "name": "Gabe Vincent",
+    "team": "Sacramento Kings",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3137259.png",
+    "answers": [
+      "Gabe Vincent",
+      "Vincent"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-sacramento-kings"
+  },
+  {
+    "id": "5107897",
+    "name": "Jonathan Mogbo",
+    "team": "Sacramento Kings",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5107897.png",
+    "answers": [
+      "Jonathan Mogbo",
+      "Mogbo"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-sacramento-kings"
+  },
+  {
+    "id": "4594327",
+    "name": "Keegan Murray",
+    "team": "Sacramento Kings",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4594327.png",
+    "answers": [
+      "Keegan Murray",
+      "Murray"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-sacramento-kings"
+  },
+  {
+    "id": "4395650",
+    "name": "Leaky Black",
+    "team": "Sacramento Kings",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4395650.png",
+    "answers": [
+      "Leaky Black",
+      "Black"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-sacramento-kings"
+  },
+  {
+    "id": "4066262",
+    "name": "Malik Monk",
+    "team": "Sacramento Kings",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4066262.png",
+    "answers": [
+      "Malik Monk",
+      "Monk"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-sacramento-kings"
+  },
+  {
+    "id": "4898371",
+    "name": "Maxime Raynaud",
+    "team": "Sacramento Kings",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4898371.png",
+    "answers": [
+      "Maxime Raynaud",
+      "Raynaud"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-sacramento-kings"
+  },
+  {
+    "id": "4431679",
+    "name": "Precious Achiuwa",
+    "team": "Sacramento Kings",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4431679.png",
+    "answers": [
+      "Precious Achiuwa",
+      "Achiuwa"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-sacramento-kings"
+  },
+  {
+    "id": "nba-1642951",
+    "name": "Sean Pedulla",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642951.png",
+    "answers": [
+      "Sean Pedulla",
+      "Pedulla"
+    ],
+    "isAllStar": false,
+    "team": "Sacramento Kings",
+    "teamId": "nba-sacramento-kings"
+  },
+  {
+    "id": "3064440",
+    "name": "Zach LaVine",
+    "team": "Sacramento Kings",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3064440.png",
+    "answers": [
+      "Zach LaVine",
+      "LaVine"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-sacramento-kings"
+  },
+  {
+    "id": "5061568",
+    "name": "Carter Bryant",
+    "team": "San Antonio Spurs",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5061568.png",
+    "answers": [
+      "Carter Bryant",
+      "Bryant"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-san-antonio-spurs"
+  },
+  {
+    "id": "4713010",
+    "name": "David Jones Garcia",
+    "team": "San Antonio Spurs",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4713010.png",
+    "answers": [
+      "David Jones Garcia",
+      "Garcia",
+      "David Jones García"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-san-antonio-spurs"
+  },
+  {
+    "id": "4066259",
+    "name": "De'Aaron Fox",
+    "team": "San Antonio Spurs",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4066259.png",
+    "answers": [
+      "De'Aaron Fox",
+      "Fox"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-san-antonio-spurs"
+  },
+  {
+    "id": "4395630",
+    "name": "Devin Vassell",
+    "team": "San Antonio Spurs",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4395630.png",
+    "answers": [
+      "Devin Vassell",
+      "Vassell"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-san-antonio-spurs"
+  },
+  {
+    "id": "5037871",
+    "name": "Dylan Harper",
+    "team": "San Antonio Spurs",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5037871.png",
+    "answers": [
+      "Dylan Harper",
+      "Harper"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-san-antonio-spurs"
+  },
+  {
+    "id": "6578",
+    "name": "Harrison Barnes",
+    "team": "San Antonio Spurs",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/6578.png",
+    "answers": [
+      "Harrison Barnes",
+      "Barnes"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-san-antonio-spurs"
+  },
+  {
+    "id": "nba-1643551",
+    "name": "Ja'Kobi Gillespie",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643551.png",
+    "answers": [
+      "Ja'Kobi Gillespie",
+      "Gillespie"
+    ],
+    "isAllStar": false,
+    "team": "San Antonio Spurs",
+    "teamId": "nba-san-antonio-spurs"
+  },
+  {
+    "id": "nba-1643519",
+    "name": "Jayden Quaintance",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643519.png",
+    "answers": [
+      "Jayden Quaintance",
+      "Quaintance"
+    ],
+    "isAllStar": false,
+    "team": "San Antonio Spurs",
+    "teamId": "nba-san-antonio-spurs"
+  },
+  {
+    "id": "3134916",
+    "name": "Jordan McLaughlin",
+    "team": "San Antonio Spurs",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3134916.png",
+    "answers": [
+      "Jordan McLaughlin",
+      "McLaughlin"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-san-antonio-spurs"
+  },
+  {
+    "id": "4592479",
+    "name": "Julian Champagnie",
+    "team": "San Antonio Spurs",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4592479.png",
+    "answers": [
+      "Julian Champagnie",
+      "Champagnie"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-san-antonio-spurs"
+  },
+  {
+    "id": "4395723",
+    "name": "Keldon Johnson",
+    "team": "San Antonio Spurs",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4395723.png",
+    "answers": [
+      "Keldon Johnson",
+      "Johnson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-san-antonio-spurs"
+  },
+  {
+    "id": "3064560",
+    "name": "Luke Kornet",
+    "team": "San Antonio Spurs",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3064560.png",
+    "answers": [
+      "Luke Kornet",
+      "Kornet"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-san-antonio-spurs"
+  },
+  {
+    "id": "nba-1643576",
+    "name": "Maliq Brown",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643576.png",
+    "answers": [
+      "Maliq Brown",
+      "Brown"
+    ],
+    "isAllStar": false,
+    "team": "San Antonio Spurs",
+    "teamId": "nba-san-antonio-spurs"
+  },
+  {
+    "id": "4845367",
+    "name": "Stephon Castle",
+    "team": "San Antonio Spurs",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4845367.png",
+    "answers": [
+      "Stephon Castle",
+      "Castle"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-san-antonio-spurs"
+  },
+  {
+    "id": "nba-1643542",
+    "name": "Tarris Reed Jr.",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643542.png",
+    "answers": [
+      "Tarris Reed Jr.",
+      "Tarris Reed",
+      "Reed"
+    ],
+    "isAllStar": false,
+    "team": "San Antonio Spurs",
+    "teamId": "nba-san-antonio-spurs"
+  },
+  {
+    "id": "6440",
+    "name": "Tobias Harris",
+    "team": "San Antonio Spurs",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/6440.png",
+    "answers": [
+      "Tobias Harris",
+      "Harris"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-san-antonio-spurs"
+  },
+  {
+    "id": "5104157",
+    "name": "Victor Wembanyama",
+    "team": "San Antonio Spurs",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5104157.png",
+    "answers": [
+      "Victor Wembanyama",
+      "Wembanyama"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-san-antonio-spurs"
+  },
+  {
+    "id": "4702656",
+    "name": "Alijah Martin",
+    "team": "Toronto Raptors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4702656.png",
+    "answers": [
+      "Alijah Martin",
+      "Martin"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-toronto-raptors"
+  },
+  {
+    "id": "nba-1643512",
+    "name": "Allen Graves",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643512.png",
+    "answers": [
+      "Allen Graves",
+      "Graves"
+    ],
+    "isAllStar": false,
+    "team": "Toronto Raptors",
+    "teamId": "nba-toronto-raptors"
+  },
+  {
+    "id": "5093267",
+    "name": "Collin Murray-Boyles",
+    "team": "Toronto Raptors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5093267.png",
+    "answers": [
+      "Collin Murray-Boyles",
+      "Murray-Boyles"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-toronto-raptors"
+  },
+  {
+    "id": "4395724",
+    "name": "Immanuel Quickley",
+    "team": "Toronto Raptors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4395724.png",
+    "answers": [
+      "Immanuel Quickley",
+      "Quickley"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-toronto-raptors"
+  },
+  {
+    "id": "4684272",
+    "name": "Ja'Kobe Walter",
+    "team": "Toronto Raptors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4684272.png",
+    "answers": [
+      "Ja'Kobe Walter",
+      "Walter"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-toronto-raptors"
+  },
+  {
+    "id": "nba-1643558",
+    "name": "Jaden Bradley",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643558.png",
+    "answers": [
+      "Jaden Bradley",
+      "Bradley"
+    ],
+    "isAllStar": false,
+    "team": "Toronto Raptors",
+    "teamId": "nba-toronto-raptors"
+  },
+  {
+    "id": "3134908",
+    "name": "Jakob Poeltl",
+    "team": "Toronto Raptors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3134908.png",
+    "answers": [
+      "Jakob Poeltl",
+      "Poeltl",
+      "Jakob Pöltl"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-toronto-raptors"
+  },
+  {
+    "id": "4432241",
+    "name": "Jamal Shead",
+    "team": "Toronto Raptors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432241.png",
+    "answers": [
+      "Jamal Shead",
+      "Shead"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-toronto-raptors"
+  },
+  {
+    "id": "4431893",
+    "name": "Jamison Battle",
+    "team": "Toronto Raptors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4431893.png",
+    "answers": [
+      "Jamison Battle",
+      "Battle"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-toronto-raptors"
+  },
+  {
+    "id": "6450",
+    "name": "Kawhi Leonard",
+    "team": "Toronto Raptors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/6450.png",
+    "answers": [
+      "Kawhi Leonard",
+      "Leonard"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-toronto-raptors"
+  },
+  {
+    "id": "2993874",
+    "name": "Kyle Anderson",
+    "team": "Toronto Raptors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2993874.png",
+    "answers": [
+      "Kyle Anderson",
+      "Anderson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-toronto-raptors"
+  },
+  {
+    "id": "nba-1641869",
+    "name": "Malachi Smith",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641869.png",
+    "answers": [
+      "Malachi Smith",
+      "Smith"
+    ],
+    "isAllStar": false,
+    "team": "Toronto Raptors",
+    "teamId": "nba-toronto-raptors"
+  },
+  {
+    "id": "nba-1642927",
+    "name": "Nate Bittle",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642927.png",
+    "answers": [
+      "Nate Bittle",
+      "Bittle"
+    ],
+    "isAllStar": false,
+    "team": "Toronto Raptors",
+    "teamId": "nba-toronto-raptors"
+  },
+  {
+    "id": "4395625",
+    "name": "RJ Barrett",
+    "team": "Toronto Raptors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4395625.png",
+    "answers": [
+      "RJ Barrett",
+      "Barrett"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-toronto-raptors"
+  },
+  {
+    "id": "4433134",
+    "name": "Scottie Barnes",
+    "team": "Toronto Raptors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433134.png",
+    "answers": [
+      "Scottie Barnes",
+      "Barnes"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-toronto-raptors"
+  },
+  {
+    "id": "4431684",
+    "name": "Trayce Jackson-Davis",
+    "team": "Toronto Raptors",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4431684.png",
+    "answers": [
+      "Trayce Jackson-Davis",
+      "Jackson-Davis"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-toronto-raptors"
+  },
+  {
+    "id": "nba-1642615",
+    "name": "Tyreke Key",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642615.png",
+    "answers": [
+      "Tyreke Key",
+      "Key"
+    ],
+    "isAllStar": false,
+    "team": "Toronto Raptors",
+    "teamId": "nba-toronto-raptors"
+  },
+  {
+    "id": "4873138",
+    "name": "Ace Bailey",
+    "team": "Utah Jazz",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4873138.png",
+    "answers": [
+      "Ace Bailey",
+      "Bailey"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-utah-jazz"
+  },
+  {
+    "id": "5105839",
+    "name": "Brice Sensabaugh",
+    "team": "Utah Jazz",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5105839.png",
+    "answers": [
+      "Brice Sensabaugh",
+      "Sensabaugh"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-utah-jazz"
+  },
+  {
+    "id": "nba-1630560",
+    "name": "Cam Thomas",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630560.png",
+    "answers": [
+      "Cam Thomas",
+      "Thomas"
+    ],
+    "isAllStar": false,
+    "team": "Utah Jazz",
+    "teamId": "nba-utah-jazz"
+  },
+  {
+    "id": "nba-1643408",
+    "name": "Darryn Peterson",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643408.png",
+    "answers": [
+      "Darryn Peterson",
+      "Peterson"
+    ],
+    "isAllStar": false,
+    "team": "Utah Jazz",
+    "teamId": "nba-utah-jazz"
+  },
+  {
+    "id": "4433618",
+    "name": "Harrison Ingram",
+    "team": "Utah Jazz",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433618.png",
+    "answers": [
+      "Harrison Ingram",
+      "Ingram"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-utah-jazz"
+  },
+  {
+    "id": "4683766",
+    "name": "Isaiah Collier",
+    "team": "Utah Jazz",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4683766.png",
+    "answers": [
+      "Isaiah Collier",
+      "Collier"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-utah-jazz"
+  },
+  {
+    "id": "4277961",
+    "name": "Jaren Jackson Jr.",
+    "team": "Utah Jazz",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4277961.png",
+    "answers": [
+      "Jaren Jackson Jr.",
+      "Jackson"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-utah-jazz"
+  },
+  {
+    "id": "4397077",
+    "name": "Jaxson Hayes",
+    "team": "Utah Jazz",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397077.png",
+    "answers": [
+      "Jaxson Hayes",
+      "Hayes"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-utah-jazz"
+  },
+  {
+    "id": "nba-1643265",
+    "name": "Jonas Aidoo",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643265.png",
+    "answers": [
+      "Jonas Aidoo",
+      "Aidoo"
+    ],
+    "isAllStar": false,
+    "team": "Utah Jazz",
+    "teamId": "nba-utah-jazz"
+  },
+  {
+    "id": "4432811",
+    "name": "Josh Green",
+    "team": "Utah Jazz",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432811.png",
+    "answers": [
+      "Josh Green",
+      "Green"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-utah-jazz"
+  },
+  {
+    "id": "4065663",
+    "name": "Josh Okogie",
+    "team": "Utah Jazz",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4065663.png",
+    "answers": [
+      "Josh Okogie",
+      "Okogie"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-utah-jazz"
+  },
+  {
+    "id": "3102530",
+    "name": "Jusuf Nurkic",
+    "team": "Utah Jazz",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3102530.png",
+    "answers": [
+      "Jusuf Nurkic",
+      "Nurkic",
+      "Jusuf Nurkić"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-utah-jazz"
+  },
+  {
+    "id": "4433627",
+    "name": "Keyonte George",
+    "team": "Utah Jazz",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4433627.png",
+    "answers": [
+      "Keyonte George",
+      "George"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-utah-jazz"
+  },
+  {
+    "id": "4683736",
+    "name": "Kobe Bufkin",
+    "team": "Utah Jazz",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4683736.png",
+    "answers": [
+      "Kobe Bufkin",
+      "Bufkin"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-utah-jazz"
+  },
+  {
+    "id": "4684793",
+    "name": "Kyle Filipowski",
+    "team": "Utah Jazz",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4684793.png",
+    "answers": [
+      "Kyle Filipowski",
+      "Filipowski"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-utah-jazz"
+  },
+  {
+    "id": "4066336",
+    "name": "Lauri Markkanen",
+    "team": "Utah Jazz",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4066336.png",
+    "answers": [
+      "Lauri Markkanen",
+      "Markkanen"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-utah-jazz"
+  },
+  {
+    "id": "nba-1628964",
+    "name": "Mo Bamba",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628964.png",
+    "answers": [
+      "Mo Bamba",
+      "Bamba"
+    ],
+    "isAllStar": false,
+    "team": "Utah Jazz",
+    "teamId": "nba-utah-jazz"
+  },
+  {
+    "id": "3133602",
+    "name": "Svi Mykhailiuk",
+    "team": "Utah Jazz",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3133602.png",
+    "answers": [
+      "Svi Mykhailiuk",
+      "Mykhailiuk",
+      "Sviatoslav Mykhailiuk"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-utah-jazz"
+  },
+  {
+    "id": "nba-1643407",
+    "name": "AJ Dybantsa",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643407.png",
+    "answers": [
+      "AJ Dybantsa",
+      "Dybantsa"
+    ],
+    "isAllStar": false,
+    "team": "Washington Wizards",
+    "teamId": "nba-washington-wizards"
+  },
+  {
+    "id": "5160992",
+    "name": "Alex Sarr",
+    "team": "Washington Wizards",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5160992.png",
+    "answers": [
+      "Alex Sarr",
+      "Sarr"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-washington-wizards"
+  },
+  {
+    "id": "6583",
+    "name": "Anthony Davis",
+    "team": "Washington Wizards",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/6583.png",
+    "answers": [
+      "Anthony Davis",
+      "Davis"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-washington-wizards"
+  },
+  {
+    "id": "2581184",
+    "name": "Anthony Gill",
+    "team": "Washington Wizards",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2581184.png",
+    "answers": [
+      "Anthony Gill",
+      "Gill"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-washington-wizards"
+  },
+  {
+    "id": "5104155",
+    "name": "Bilal Coulibaly",
+    "team": "Washington Wizards",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5104155.png",
+    "answers": [
+      "Bilal Coulibaly",
+      "Coulibaly"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-washington-wizards"
+  },
+  {
+    "id": "4845374",
+    "name": "Bub Carrington",
+    "team": "Washington Wizards",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4845374.png",
+    "answers": [
+      "Bub Carrington",
+      "Carrington"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-washington-wizards"
+  },
+  {
+    "id": "4278129",
+    "name": "Deandre Ayton",
+    "team": "Washington Wizards",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4278129.png",
+    "answers": [
+      "Deandre Ayton",
+      "Ayton"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-washington-wizards"
+  },
+  {
+    "id": "nba-1643590",
+    "name": "Felix Okpara",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643590.png",
+    "answers": [
+      "Felix Okpara",
+      "Okpara"
+    ],
+    "isAllStar": false,
+    "team": "Washington Wizards",
+    "teamId": "nba-washington-wizards"
+  },
+  {
+    "id": "4606840",
+    "name": "Jamir Watkins",
+    "team": "Washington Wizards",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4606840.png",
+    "answers": [
+      "Jamir Watkins",
+      "Watkins"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-washington-wizards"
+  },
+  {
+    "id": "nba-1642578",
+    "name": "John Ukomadu",
+    "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642578.png",
+    "answers": [
+      "John Ukomadu",
+      "Ukomadu"
+    ],
+    "isAllStar": false,
+    "team": "Washington Wizards",
+    "teamId": "nba-washington-wizards"
+  },
+  {
+    "id": "4432907",
+    "name": "Justin Champagnie",
+    "team": "Washington Wizards",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432907.png",
+    "answers": [
+      "Justin Champagnie",
+      "Champagnie"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-washington-wizards"
+  },
+  {
+    "id": "6609",
+    "name": "Khris Middleton",
+    "team": "Washington Wizards",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/6609.png",
+    "answers": [
+      "Khris Middleton",
+      "Middleton"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-washington-wizards"
+  },
+  {
+    "id": "5174563",
+    "name": "Kyshawn George",
+    "team": "Washington Wizards",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5174563.png",
+    "answers": [
+      "Kyshawn George",
+      "George"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-washington-wizards"
+  },
+  {
+    "id": "4277905",
+    "name": "Trae Young",
+    "team": "Washington Wizards",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4277905.png",
+    "answers": [
+      "Trae Young",
+      "Young"
+    ],
+    "isAllStar": true,
+    "teamId": "nba-washington-wizards"
+  },
+  {
+    "id": "5238230",
+    "name": "Tre Johnson",
+    "team": "Washington Wizards",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5238230.png",
+    "answers": [
+      "Tre Johnson",
+      "Johnson"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-washington-wizards"
+  },
+  {
+    "id": "4432819",
+    "name": "Tre Mann",
+    "team": "Washington Wizards",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432819.png",
+    "answers": [
+      "Tre Mann",
+      "Mann"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-washington-wizards"
+  },
+  {
+    "id": "4997537",
+    "name": "Tristan Vukcevic",
+    "team": "Washington Wizards",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4997537.png",
+    "answers": [
+      "Tristan Vukcevic",
+      "Vukcevic",
+      "Tristan Vukčević"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-washington-wizards"
+  },
+  {
+    "id": "5144126",
+    "name": "Will Riley",
+    "team": "Washington Wizards",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5144126.png",
+    "answers": [
+      "Will Riley",
+      "Riley"
+    ],
+    "isAllStar": false,
+    "teamId": "nba-washington-wizards"
+  }
+]

@@ -3,6 +3,8 @@ package com.elliotmoose.Sports.Quiz.daily
 import com.elliotmoose.Sports.Quiz.common.auth.AuthenticationRequiredException
 import com.elliotmoose.Sports.Quiz.common.auth.UserIdentityProvider
 import com.elliotmoose.Sports.Quiz.daily.model.*
+import com.elliotmoose.Sports.Quiz.daily.properties.DailyLeaderboardProperties
+import org.springframework.http.ResponseEntity
 import org.springframework.web.bind.annotation.*
 
 @RestController
@@ -10,8 +12,12 @@ import org.springframework.web.bind.annotation.*
 class DailyController(
     private val dailyService: DailyService,
     private val scores: DailyScoreService,
-    private val identities: UserIdentityProvider
+    private val identities: UserIdentityProvider,
+    private val leaderboardProperties: DailyLeaderboardProperties
 ) {
+    @GetMapping("/features")
+    fun features() = mapOf("leaderboardEnabled" to leaderboardProperties.enabled)
+
     @GetMapping("/dates")
     fun availableDates(): List<String> = dailyService.availableDates()
 
@@ -47,8 +53,10 @@ class DailyController(
 
     @GetMapping("/leaderboard")
     fun leaderboard(@RequestParam(required = false) date: String?, @RequestParam(required = false) limit: Int?,
-        @RequestParam(required = false) cursor: String?): DailyScorePageResponse =
-        DailyScorePageResponse.from(scores.leaderboard(date, limit, cursor))
+        @RequestParam(required = false) cursor: String?): ResponseEntity<DailyScorePageResponse> {
+        if (!leaderboardProperties.enabled) return ResponseEntity.notFound().build()
+        return ResponseEntity.ok(DailyScorePageResponse.from(scores.leaderboard(date, limit, cursor)))
+    }
 
     @GetMapping("/history")
     fun history(@RequestHeader("Authorization", required = false) authorization: String?,

@@ -43,9 +43,10 @@ class GuestDailyApiTest {
         mvc.perform(post("/v0/daily/scores").contentType(MediaType.APPLICATION_JSON)
             .content(mapper.writeValueAsString(mapOf("sessionId" to session))))
             .andExpect(status().isUnauthorized)
-        val leaderboard = mapper.readTree(mvc.perform(get("/v0/daily/leaderboard").param("date", "2099-01-01"))
+        val features = mapper.readTree(mvc.perform(get("/v0/daily/features"))
             .andExpect(status().isOk).andReturn().response.contentAsString)
-        assertThat(leaderboard["scores"].size()).isZero()
+        assertThat(features["leaderboardEnabled"].booleanValue()).isFalse()
+        mvc.perform(get("/v0/daily/leaderboard")).andExpect(status().isNotFound)
     }
 
     private fun postJson(path: String, body: Any): JsonNode = mapper.readTree(

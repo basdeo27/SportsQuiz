@@ -17,7 +17,7 @@ import java.util.concurrent.Executors
 import java.util.concurrent.Callable
 
 @SpringBootTest(properties = [
-    "quiz.storage=local", "quiz.questions.storage=local", "quiz.daily.leaderboard.page-size=2",
+    "quiz.storage=local", "quiz.questions.storage=local", "quiz.daily.leaderboard.enabled=true", "quiz.daily.leaderboard.page-size=2",
     "quiz.daily.attempts.login-required=true",
     "quiz.auth.require-email-verification=true", "quiz.auth.allow-development-login=false",
     "rate-limit.read.enabled=false", "rate-limit.auth.enabled=false", "rate-limit.quiz-write.enabled=false"

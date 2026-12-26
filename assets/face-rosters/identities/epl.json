@@ -1,0 +1,5572 @@
+{
+  "league": "EPL",
+  "reviewedOn": "2026-12-24",
+  "verificationStandard": "Player codes from official Premier League squad profile links. Portrait URLs derived from the player code using the FPL CDN format. Image availability, placeholders and visual identity not verified.",
+  "entries": [
+    {
+      "player": {
+        "id": "pl-616059",
+        "name": "Jack Porter",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/616059.png",
+        "answers": [
+          "Jack Porter",
+          "Porter"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jack Porter",
+        "profileUrl": "https://www.premierleague.com/en/players/616059/jack-porter/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "616059",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-591387",
+        "name": "Marcell Washington",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/591387.png",
+        "answers": [
+          "Marcell Washington",
+          "Washington"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Marcell Washington",
+        "profileUrl": "https://www.premierleague.com/en/players/591387/marcell-washington/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "591387",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-616065",
+        "name": "Marli Salmon",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/616065.png",
+        "answers": [
+          "Marli Salmon",
+          "Salmon"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Marli Salmon",
+        "profileUrl": "https://www.premierleague.com/en/players/616065/marli-salmon/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "616065",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-616063",
+        "name": "Josh Ogunnaike",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/616063.png",
+        "answers": [
+          "Josh Ogunnaike",
+          "Ogunnaike"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Josh Ogunnaike",
+        "profileUrl": "https://www.premierleague.com/en/players/616063/josh-ogunnaike/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "616063",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-616068",
+        "name": "Ife Ibrahim",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/616068.png",
+        "answers": [
+          "Ife Ibrahim",
+          "Ibrahim"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Ife Ibrahim",
+        "profileUrl": "https://www.premierleague.com/en/players/616068/ife-ibrahim/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "616068",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-616071",
+        "name": "Theo Julienne",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/616071.png",
+        "answers": [
+          "Theo Julienne",
+          "Julienne"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Theo Julienne",
+        "profileUrl": "https://www.premierleague.com/en/players/616071/theo-julienne/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "616071",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-646242",
+        "name": "Maalik Hashi",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/646242.png",
+        "answers": [
+          "Maalik Hashi",
+          "Hashi"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Maalik Hashi",
+        "profileUrl": "https://www.premierleague.com/en/players/646242/maalik-hashi/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "646242",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-439509",
+        "name": "Christos Tzolis",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/439509.png",
+        "answers": [
+          "Christos Tzolis",
+          "Tzolis"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Christos Tzolis",
+        "profileUrl": "https://www.premierleague.com/en/players/439509/christos-tzolis/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "439509",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-645551",
+        "name": "Ceadach O’Neill",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/645551.png",
+        "answers": [
+          "Ceadach O’Neill",
+          "O’Neill",
+          "Ceadach O'Neill",
+          "O'Neill"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Ceadach O’Neill",
+        "profileUrl": "https://www.premierleague.com/en/players/645551/ceadach-o-neill/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "645551",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-433969",
+        "name": "Zion Suzuki",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/433969.png",
+        "answers": [
+          "Zion Suzuki",
+          "Suzuki"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Zion Suzuki",
+        "profileUrl": "https://www.premierleague.com/en/players/433969/zion-suzuki/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "433969",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-481283",
+        "name": "James Wright",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/481283.png",
+        "answers": [
+          "James Wright",
+          "Wright"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "James Wright",
+        "profileUrl": "https://www.premierleague.com/en/players/481283/james-wright/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "481283",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-616076",
+        "name": "Owen Asemota",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/616076.png",
+        "answers": [
+          "Owen Asemota",
+          "Asemota"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Owen Asemota",
+        "profileUrl": "https://www.premierleague.com/en/players/616076/owen-asemota/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "616076",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-245719",
+        "name": "Taylor Harwood-Bellis",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/245719.png",
+        "answers": [
+          "Taylor Harwood-Bellis",
+          "Harwood-Bellis"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Taylor Harwood-Bellis",
+        "profileUrl": "https://www.premierleague.com/en/players/245719/taylor-harwood-bellis/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "245719",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-487992",
+        "name": "Matteo Ruggeri",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/487992.png",
+        "answers": [
+          "Matteo Ruggeri",
+          "Ruggeri"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Matteo Ruggeri",
+        "profileUrl": "https://www.premierleague.com/en/players/487992/matteo-ruggeri/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "487992",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-671103",
+        "name": "Modou Kéba Cissé",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/671103.png",
+        "answers": [
+          "Modou Kéba Cissé",
+          "Cissé",
+          "Modou Keba Cisse",
+          "Cisse"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Modou Kéba Cissé",
+        "profileUrl": "https://www.premierleague.com/en/players/671103/modou-k-ba-ciss/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "671103",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-119090",
+        "name": "Leon Goretzka",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/119090.png",
+        "answers": [
+          "Leon Goretzka",
+          "Goretzka"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Leon Goretzka",
+        "profileUrl": "https://www.premierleague.com/en/players/119090/leon-goretzka/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "119090",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-614071",
+        "name": "Johan Manzambi",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/614071.png",
+        "answers": [
+          "Johan Manzambi",
+          "Manzambi"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Johan Manzambi",
+        "profileUrl": "https://www.premierleague.com/en/players/614071/johan-manzambi/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "614071",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-577285",
+        "name": "George Hemmings",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/577285.png",
+        "answers": [
+          "George Hemmings",
+          "Hemmings"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "George Hemmings",
+        "profileUrl": "https://www.premierleague.com/en/players/577285/george-hemmings/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "577285",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-638987",
+        "name": "Ibrahim Mbaye",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/638987.png",
+        "answers": [
+          "Ibrahim Mbaye",
+          "Mbaye"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Ibrahim Mbaye",
+        "profileUrl": "https://www.premierleague.com/en/players/638987/ibrahim-mbaye/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "638987",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-690838",
+        "name": "Brian Madjo",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/690838.png",
+        "answers": [
+          "Brian Madjo",
+          "Madjo"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Brian Madjo",
+        "profileUrl": "https://www.premierleague.com/en/players/690838/brian-madjo/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "690838",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-653481",
+        "name": "Alysson",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/653481.png",
+        "answers": [
+          "Alysson"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Alysson",
+        "profileUrl": "https://www.premierleague.com/en/players/653481/alysson-edward-franco-da-rocha-dos-santos/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "653481",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-230650",
+        "name": "Michele Di Gregorio",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/230650.png",
+        "answers": [
+          "Michele Di Gregorio",
+          "Gregorio",
+          "Di Gregorio"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Michele Di Gregorio",
+        "profileUrl": "https://www.premierleague.com/en/players/230650/michele-di-gregorio/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "230650",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-609846",
+        "name": "Mack Allan",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/609846.png",
+        "answers": [
+          "Mack Allan",
+          "Allan"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Mack Allan",
+        "profileUrl": "https://www.premierleague.com/en/players/609846/mack-allan/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "609846",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-483067",
+        "name": "António Silva",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/483067.png",
+        "answers": [
+          "António Silva",
+          "Silva",
+          "Antonio Silva"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "António Silva",
+        "profileUrl": "https://www.premierleague.com/en/players/483067/ant-nio-jo-o-pereira-de-albuquerque-tavares-da-silva/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "483067",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-232980",
+        "name": "Max Aarons",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/232980.png",
+        "answers": [
+          "Max Aarons",
+          "Aarons"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Max Aarons",
+        "profileUrl": "https://www.premierleague.com/en/players/232980/max-aarons/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "232980",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-647654",
+        "name": "Harold William",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/647654.png",
+        "answers": [
+          "Harold William",
+          "William"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Harold William",
+        "profileUrl": "https://www.premierleague.com/en/players/647654/harold-william/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "647654",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-494928",
+        "name": "Juanlu Sánchez",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/494928.png",
+        "answers": [
+          "Juanlu Sánchez",
+          "Sánchez",
+          "Juanlu Sanchez",
+          "Sanchez"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Juanlu Sánchez",
+        "profileUrl": "https://www.premierleague.com/en/players/494928/juanlu-s-nchez/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "494928",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-678552",
+        "name": "Malcom DaCosta",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/678552.png",
+        "answers": [
+          "Malcom DaCosta",
+          "DaCosta"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Malcom DaCosta",
+        "profileUrl": "https://www.premierleague.com/en/players/678552/malcom-dacosta/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "678552",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-658013",
+        "name": "Charlie Stevens",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/658013.png",
+        "answers": [
+          "Charlie Stevens",
+          "Stevens"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Charlie Stevens",
+        "profileUrl": "https://www.premierleague.com/en/players/658013/charlie-stevens/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "658013",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-523700",
+        "name": "Daniel Jebbison",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/523700.png",
+        "answers": [
+          "Daniel Jebbison",
+          "Jebbison"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Daniel Jebbison",
+        "profileUrl": "https://www.premierleague.com/en/players/523700/daniel-jebbison/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "523700",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-561245",
+        "name": "Álvaro Rodríguez",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/561245.png",
+        "answers": [
+          "Álvaro Rodríguez",
+          "Rodríguez",
+          "Alvaro Rodriguez",
+          "Rodriguez"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Álvaro Rodríguez",
+        "profileUrl": "https://www.premierleague.com/en/players/561245/lvaro-rodr-guez/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "561245",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-513086",
+        "name": "Jannik Schuster",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/513086.png",
+        "answers": [
+          "Jannik Schuster",
+          "Schuster"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jannik Schuster",
+        "profileUrl": "https://www.premierleague.com/en/players/513086/jannik-schuster/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "513086",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-513545",
+        "name": "Mamadou Sangaré",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/513545.png",
+        "answers": [
+          "Mamadou Sangaré",
+          "Sangaré",
+          "Mamadou Sangare",
+          "Sangare"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Mamadou Sangaré",
+        "profileUrl": "https://www.premierleague.com/en/players/513545/mamadou-sangar/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "513545",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-593174",
+        "name": "Kaye Furo",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/593174.png",
+        "answers": [
+          "Kaye Furo",
+          "Furo"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Kaye Furo",
+        "profileUrl": "https://www.premierleague.com/en/players/593174/kaye-furo/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "593174",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-564905",
+        "name": "Steven Hall",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/564905.png",
+        "answers": [
+          "Steven Hall",
+          "Hall"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Steven Hall",
+        "profileUrl": "https://www.premierleague.com/en/players/564905/steven-hall/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "564905",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-512123",
+        "name": "Jaouen Hadjam",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/512123.png",
+        "answers": [
+          "Jaouen Hadjam",
+          "Hadjam"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jaouen Hadjam",
+        "profileUrl": "https://www.premierleague.com/en/players/512123/jaouen-hadjam/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "512123",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-451490",
+        "name": "Costinha",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/451490.png",
+        "answers": [
+          "Costinha"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Costinha",
+        "profileUrl": "https://www.premierleague.com/en/players/451490/jo-o-pedro-loureiro-da-costa/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "451490",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-454490",
+        "name": "Michael Svoboda",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/454490.png",
+        "answers": [
+          "Michael Svoboda",
+          "Svoboda"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Michael Svoboda",
+        "profileUrl": "https://www.premierleague.com/en/players/454490/michael-svoboda/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "454490",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-661012",
+        "name": "Tate Ferdinand",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/661012.png",
+        "answers": [
+          "Tate Ferdinand",
+          "Ferdinand"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Tate Ferdinand",
+        "profileUrl": "https://www.premierleague.com/en/players/661012/tate-ferdinand/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "661012",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-592984",
+        "name": "Chema Andrés",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/592984.png",
+        "answers": [
+          "Chema Andrés",
+          "Andrés",
+          "Chema Andres",
+          "Andres"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Chema Andrés",
+        "profileUrl": "https://www.premierleague.com/en/players/592984/jos-mar-a-andr-s-baixauli/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "592984",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-556637",
+        "name": "Nehemiah Oriola",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/556637.png",
+        "answers": [
+          "Nehemiah Oriola",
+          "Oriola"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Nehemiah Oriola",
+        "profileUrl": "https://www.premierleague.com/en/players/556637/nehemiah-oriola/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "556637",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-596049",
+        "name": "Shane Nti",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/596049.png",
+        "answers": [
+          "Shane Nti",
+          "Nti"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Shane Nti",
+        "profileUrl": "https://www.premierleague.com/en/players/596049/shane-nti/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "596049",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-661016",
+        "name": "Younes Ibrahim",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/661016.png",
+        "answers": [
+          "Younes Ibrahim",
+          "Ibrahim"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Younes Ibrahim",
+        "profileUrl": "https://www.premierleague.com/en/players/661016/younes-ibrahim/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "661016",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-538007",
+        "name": "Promise David",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/538007.png",
+        "answers": [
+          "Promise David",
+          "David"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Promise David",
+        "profileUrl": "https://www.premierleague.com/en/players/538007/promise-david/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "538007",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-612855",
+        "name": "Ibrahim Osman",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/612855.png",
+        "answers": [
+          "Ibrahim Osman",
+          "Osman"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Ibrahim Osman",
+        "profileUrl": "https://www.premierleague.com/en/players/612855/ibrahim-osman/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "612855",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-700308",
+        "name": "Zadok Yohanna",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/700308.png",
+        "answers": [
+          "Zadok Yohanna",
+          "Yohanna"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Zadok Yohanna",
+        "profileUrl": "https://www.premierleague.com/en/players/700308/zadok-yohanna/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "700308",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-471551",
+        "name": "Femi Azeez",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/471551.png",
+        "answers": [
+          "Femi Azeez",
+          "Azeez"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Femi Azeez",
+        "profileUrl": "https://www.premierleague.com/en/players/471551/femi-azeez/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "471551",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-499857",
+        "name": "Teddy Sharman-Lowe",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/499857.png",
+        "answers": [
+          "Teddy Sharman-Lowe",
+          "Sharman-Lowe"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Teddy Sharman-Lowe",
+        "profileUrl": "https://www.premierleague.com/en/players/499857/teddy-sharman-lowe/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "499857",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-549939",
+        "name": "Mike Penders",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/549939.png",
+        "answers": [
+          "Mike Penders",
+          "Penders"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Mike Penders",
+        "profileUrl": "https://www.premierleague.com/en/players/549939/mike-penders/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "549939",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-620109",
+        "name": "Marco Palestra",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/620109.png",
+        "answers": [
+          "Marco Palestra",
+          "Palestra"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Marco Palestra",
+        "profileUrl": "https://www.premierleague.com/en/players/620109/marco-palestra/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "620109",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-498444",
+        "name": "Pep Chavarría",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/498444.png",
+        "answers": [
+          "Pep Chavarría",
+          "Chavarría",
+          "Pep Chavarria",
+          "Chavarria"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Pep Chavarría",
+        "profileUrl": "https://www.premierleague.com/en/players/498444/pep-chavarr-a/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "498444",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-616109",
+        "name": "Olutayo Subuloye",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/616109.png",
+        "answers": [
+          "Olutayo Subuloye",
+          "Subuloye"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Olutayo Subuloye",
+        "profileUrl": "https://www.premierleague.com/en/players/616109/olutayo-subuloye/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "616109",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-543158",
+        "name": "Valentín Barco",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/543158.png",
+        "answers": [
+          "Valentín Barco",
+          "Barco",
+          "Valentin Barco"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Valentín Barco",
+        "profileUrl": "https://www.premierleague.com/en/players/543158/valent-n-barco/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "543158",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-593117",
+        "name": "Geovany Quenda",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/593117.png",
+        "answers": [
+          "Geovany Quenda",
+          "Quenda"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Geovany Quenda",
+        "profileUrl": "https://www.premierleague.com/en/players/593117/geovany-tcherno-quenda/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "593117",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-666276",
+        "name": "Reggie Watson",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/666276.png",
+        "answers": [
+          "Reggie Watson",
+          "Watson"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Reggie Watson",
+        "profileUrl": "https://www.premierleague.com/en/players/666276/reggie-watson/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "666276",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-636846",
+        "name": "Mahdi Nicoll-Jazuli",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/636846.png",
+        "answers": [
+          "Mahdi Nicoll-Jazuli",
+          "Nicoll-Jazuli"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Mahdi Nicoll-Jazuli",
+        "profileUrl": "https://www.premierleague.com/en/players/636846/mahdi-nicoll-jazuli/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "636846",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-503037",
+        "name": "Emmanuel Emegha",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/503037.png",
+        "answers": [
+          "Emmanuel Emegha",
+          "Emegha"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Emmanuel Emegha",
+        "profileUrl": "https://www.premierleague.com/en/players/503037/emmanuel-emegha/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "503037",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-110690",
+        "name": "Ben Wilson",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/110690.png",
+        "answers": [
+          "Ben Wilson",
+          "Wilson"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Ben Wilson",
+        "profileUrl": "https://www.premierleague.com/en/players/110690/ben-wilson/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "110690",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-173878",
+        "name": "Jay Dasilva",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/173878.png",
+        "answers": [
+          "Jay Dasilva",
+          "Dasilva"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jay Dasilva",
+        "profileUrl": "https://www.premierleague.com/en/players/173878/jay-dasilva/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "173878",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-461102",
+        "name": "Bobby Thomas",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/461102.png",
+        "answers": [
+          "Bobby Thomas",
+          "Thomas"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Bobby Thomas",
+        "profileUrl": "https://www.premierleague.com/en/players/461102/bobby-thomas/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "461102",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-566213",
+        "name": "Stephen Mfuni",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/566213.png",
+        "answers": [
+          "Stephen Mfuni",
+          "Mfuni"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Stephen Mfuni",
+        "profileUrl": "https://www.premierleague.com/en/players/566213/stephen-mfuni/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "566213",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-465390",
+        "name": "Kaine Kesler-Hayden",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/465390.png",
+        "answers": [
+          "Kaine Kesler-Hayden",
+          "Kesler-Hayden"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Kaine Kesler-Hayden",
+        "profileUrl": "https://www.premierleague.com/en/players/465390/kaine-kesler-hayden/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "465390",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-80178",
+        "name": "Jake Bidwell",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/80178.png",
+        "answers": [
+          "Jake Bidwell",
+          "Bidwell"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jake Bidwell",
+        "profileUrl": "https://www.premierleague.com/en/players/80178/jake-bidwell/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "80178",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-204813",
+        "name": "Joël Latibeaudiere",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/204813.png",
+        "answers": [
+          "Joël Latibeaudiere",
+          "Latibeaudiere",
+          "Joel Latibeaudiere"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Joël Latibeaudiere",
+        "profileUrl": "https://www.premierleague.com/en/players/204813/jo-l-latibeaudiere/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "204813",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-539142",
+        "name": "Aurèle Amenda",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/539142.png",
+        "answers": [
+          "Aurèle Amenda",
+          "Amenda",
+          "Aurele Amenda"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Aurèle Amenda",
+        "profileUrl": "https://www.premierleague.com/en/players/539142/aur-le-amenda/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "539142",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-220583",
+        "name": "Luke Woolfenden",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/220583.png",
+        "answers": [
+          "Luke Woolfenden",
+          "Woolfenden"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Luke Woolfenden",
+        "profileUrl": "https://www.premierleague.com/en/players/220583/luke-woolfenden/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "220583",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-451284",
+        "name": "Milan van Ewijk",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/451284.png",
+        "answers": [
+          "Milan van Ewijk",
+          "Ewijk",
+          "van Ewijk"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Milan van Ewijk",
+        "profileUrl": "https://www.premierleague.com/en/players/451284/milan-van-ewijk/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "451284",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-480457",
+        "name": "Jack Rudoni",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/480457.png",
+        "answers": [
+          "Jack Rudoni",
+          "Rudoni"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jack Rudoni",
+        "profileUrl": "https://www.premierleague.com/en/players/480457/jack-rudoni/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "480457",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-168144",
+        "name": "Matt Grimes",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/168144.png",
+        "answers": [
+          "Matt Grimes",
+          "Grimes"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Matt Grimes",
+        "profileUrl": "https://www.premierleague.com/en/players/168144/matt-grimes/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "168144",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-501459",
+        "name": "Tatsuhiro Sakamoto",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/501459.png",
+        "answers": [
+          "Tatsuhiro Sakamoto",
+          "Sakamoto"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Tatsuhiro Sakamoto",
+        "profileUrl": "https://www.premierleague.com/en/players/501459/tatsuhiro-sakamoto/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "501459",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-661888",
+        "name": "Caleb Yirenkyi",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/661888.png",
+        "answers": [
+          "Caleb Yirenkyi",
+          "Yirenkyi"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Caleb Yirenkyi",
+        "profileUrl": "https://www.premierleague.com/en/players/661888/caleb-yirenkyi/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "661888",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-241293",
+        "name": "Ephron Mason-Clark",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/241293.png",
+        "answers": [
+          "Ephron Mason-Clark",
+          "Mason-Clark"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Ephron Mason-Clark",
+        "profileUrl": "https://www.premierleague.com/en/players/241293/ephron-mason-clark/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "241293",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-439668",
+        "name": "Josh Eccles",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/439668.png",
+        "answers": [
+          "Josh Eccles",
+          "Eccles"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Josh Eccles",
+        "profileUrl": "https://www.premierleague.com/en/players/439668/josh-eccles/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "439668",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-226965",
+        "name": "Victor Torp",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/226965.png",
+        "answers": [
+          "Victor Torp",
+          "Torp"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Victor Torp",
+        "profileUrl": "https://www.premierleague.com/en/players/226965/victor-torp/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "226965",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-196100",
+        "name": "Gustavo Hamer",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/196100.png",
+        "answers": [
+          "Gustavo Hamer",
+          "Hamer"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Gustavo Hamer",
+        "profileUrl": "https://www.premierleague.com/en/players/196100/gustavo-hamer/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "196100",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-218997",
+        "name": "Ellis Simms",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/218997.png",
+        "answers": [
+          "Ellis Simms",
+          "Simms"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Ellis Simms",
+        "profileUrl": "https://www.premierleague.com/en/players/218997/ellis-simms/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "218997",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-176412",
+        "name": "Haji Wright",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176412.png",
+        "answers": [
+          "Haji Wright",
+          "Wright"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Haji Wright",
+        "profileUrl": "https://www.premierleague.com/en/players/176412/haji-wright/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "176412",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-230730",
+        "name": "Brandon Thomas-Asante",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/230730.png",
+        "answers": [
+          "Brandon Thomas-Asante",
+          "Thomas-Asante"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Brandon Thomas-Asante",
+        "profileUrl": "https://www.premierleague.com/en/players/230730/brandon-thomas-asante/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "230730",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-242893",
+        "name": "Yann Gboho",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/242893.png",
+        "answers": [
+          "Yann Gboho",
+          "Gboho"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Yann Gboho",
+        "profileUrl": "https://www.premierleague.com/en/players/242893/yann-gboho/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "242893",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-627221",
+        "name": "Sidiki Cherif",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/627221.png",
+        "answers": [
+          "Sidiki Cherif",
+          "Cherif"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Sidiki Cherif",
+        "profileUrl": "https://www.premierleague.com/en/players/627221/sidiki-cherif/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "627221",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-697694",
+        "name": "Lucca Benetton",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/697694.png",
+        "answers": [
+          "Lucca Benetton",
+          "Benetton"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Lucca Benetton",
+        "profileUrl": "https://www.premierleague.com/en/players/697694/lucca-benetton/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "697694",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-223723",
+        "name": "Takehiro Tomiyasu",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/223723.png",
+        "answers": [
+          "Takehiro Tomiyasu",
+          "Tomiyasu"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Takehiro Tomiyasu",
+        "profileUrl": "https://www.premierleague.com/en/players/223723/takehiro-tomiyasu/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "223723",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-605972",
+        "name": "Honest Ahanor",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/605972.png",
+        "answers": [
+          "Honest Ahanor",
+          "Ahanor"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Honest Ahanor",
+        "profileUrl": "https://www.premierleague.com/en/players/605972/honest-ahanor/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "605972",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-570794",
+        "name": "Anan Khalaili",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/570794.png",
+        "answers": [
+          "Anan Khalaili",
+          "Khalaili"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Anan Khalaili",
+        "profileUrl": "https://www.premierleague.com/en/players/570794/anan-khalaili/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "570794",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-242313",
+        "name": "Óscar Mingueza",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/242313.png",
+        "answers": [
+          "Óscar Mingueza",
+          "Mingueza",
+          "Oscar Mingueza"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Óscar Mingueza",
+        "profileUrl": "https://www.premierleague.com/en/players/242313/scar-mingueza/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "242313",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-172850",
+        "name": "Ben Chilwell",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/172850.png",
+        "answers": [
+          "Ben Chilwell",
+          "Chilwell"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Ben Chilwell",
+        "profileUrl": "https://www.premierleague.com/en/players/172850/ben-chilwell/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "172850",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-643426",
+        "name": "Dean Benamar",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/643426.png",
+        "answers": [
+          "Dean Benamar",
+          "Benamar"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Dean Benamar",
+        "profileUrl": "https://www.premierleague.com/en/players/643426/dean-benamar/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "643426",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-635236",
+        "name": "Charlie Walker-Smith",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/635236.png",
+        "answers": [
+          "Charlie Walker-Smith",
+          "Walker-Smith"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Charlie Walker-Smith",
+        "profileUrl": "https://www.premierleague.com/en/players/635236/charlie-walker-smith/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "635236",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-591384",
+        "name": "George King",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/591384.png",
+        "answers": [
+          "George King",
+          "King"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "George King",
+        "profileUrl": "https://www.premierleague.com/en/players/591384/george-king/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "591384",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-736908",
+        "name": "Nathanael James Kalembo",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/736908.png",
+        "answers": [
+          "Nathanael James Kalembo",
+          "Kalembo"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Nathanael James Kalembo",
+        "profileUrl": "https://www.premierleague.com/en/players/736908/nathanael-james-kalembo/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "736908",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-450063",
+        "name": "Quinten Timber",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/450063.png",
+        "answers": [
+          "Quinten Timber",
+          "Timber"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Quinten Timber",
+        "profileUrl": "https://www.premierleague.com/en/players/450063/quinten-timber/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "450063",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-533646",
+        "name": "Darío Osorio",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/533646.png",
+        "answers": [
+          "Darío Osorio",
+          "Osorio",
+          "Dario Osorio"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Darío Osorio",
+        "profileUrl": "https://www.premierleague.com/en/players/533646/dar-o-osorio/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "533646",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-577729",
+        "name": "Sebastian Williams",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/577729.png",
+        "answers": [
+          "Sebastian Williams",
+          "Williams"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Sebastian Williams",
+        "profileUrl": "https://www.premierleague.com/en/players/577729/sebastian-williams/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "577729",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-559152",
+        "name": "Zavier Gozo",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/559152.png",
+        "answers": [
+          "Zavier Gozo",
+          "Gozo"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Zavier Gozo",
+        "profileUrl": "https://www.premierleague.com/en/players/559152/zavier-gozo/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "559152",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-154043",
+        "name": "Ainsley Maitland-Niles",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/154043.png",
+        "answers": [
+          "Ainsley Maitland-Niles",
+          "Maitland-Niles"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Ainsley Maitland-Niles",
+        "profileUrl": "https://www.premierleague.com/en/players/154043/ainsley-maitland-niles/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "154043",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-244860",
+        "name": "Hayden Hackney",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/244860.png",
+        "answers": [
+          "Hayden Hackney",
+          "Hackney"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Hayden Hackney",
+        "profileUrl": "https://www.premierleague.com/en/players/244860/hayden-hackney/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "244860",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-630668",
+        "name": "Malik Olayiwola",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/630668.png",
+        "answers": [
+          "Malik Olayiwola",
+          "Olayiwola"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Malik Olayiwola",
+        "profileUrl": "https://www.premierleague.com/en/players/630668/malik-olayiwola/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "630668",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-614436",
+        "name": "Harvey Foster",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/614436.png",
+        "answers": [
+          "Harvey Foster",
+          "Foster"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Harvey Foster",
+        "profileUrl": "https://www.premierleague.com/en/players/614436/harvey-foster/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "614436",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-629068",
+        "name": "Braiden Graham",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/629068.png",
+        "answers": [
+          "Braiden Graham",
+          "Graham"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Braiden Graham",
+        "profileUrl": "https://www.premierleague.com/en/players/629068/braiden-graham/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "629068",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-468682",
+        "name": "Alex Borto",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/468682.png",
+        "answers": [
+          "Alex Borto",
+          "Borto"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Alex Borto",
+        "profileUrl": "https://www.premierleague.com/en/players/468682/alex-borto/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "468682",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-605845",
+        "name": "Dino Kaiser",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/605845.png",
+        "answers": [
+          "Dino Kaiser",
+          "Kaiser"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Dino Kaiser",
+        "profileUrl": "https://www.premierleague.com/en/players/605845/dino-kaiser/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "605845",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-442299",
+        "name": "David Affengruber",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/442299.png",
+        "answers": [
+          "David Affengruber",
+          "Affengruber"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "David Affengruber",
+        "profileUrl": "https://www.premierleague.com/en/players/442299/david-affengruber/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "442299",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-571779",
+        "name": "César Palacios",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/571779.png",
+        "answers": [
+          "César Palacios",
+          "Palacios",
+          "Cesar Palacios"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "César Palacios",
+        "profileUrl": "https://www.premierleague.com/en/players/571779/c-sar-palacios/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "571779",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-551050",
+        "name": "Hugo Larsson",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/551050.png",
+        "answers": [
+          "Hugo Larsson",
+          "Larsson"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Hugo Larsson",
+        "profileUrl": "https://www.premierleague.com/en/players/551050/hugo-larsson/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "551050",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-463210",
+        "name": "Shea Charles",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/463210.png",
+        "answers": [
+          "Shea Charles",
+          "Charles"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Shea Charles",
+        "profileUrl": "https://www.premierleague.com/en/players/463210/shea-charles/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "463210",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-500033",
+        "name": "Manuel Ángel",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/500033.png",
+        "answers": [
+          "Manuel Ángel",
+          "Ángel",
+          "Manuel Angel",
+          "Angel"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Manuel Ángel",
+        "profileUrl": "https://www.premierleague.com/en/players/500033/manuel-ngel-mor-n-ib-ez/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "500033",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-552006",
+        "name": "Chibby Nwoko",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/552006.png",
+        "answers": [
+          "Chibby Nwoko",
+          "Nwoko"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Chibby Nwoko",
+        "profileUrl": "https://www.premierleague.com/en/players/552006/chibby-nwoko/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "552006",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-628799",
+        "name": "Dan Casey",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/628799.png",
+        "answers": [
+          "Dan Casey",
+          "Casey"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Dan Casey",
+        "profileUrl": "https://www.premierleague.com/en/players/628799/dan-casey/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "628799",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-551466",
+        "name": "Gonzalo García",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/551466.png",
+        "answers": [
+          "Gonzalo García",
+          "García",
+          "Gonzalo Garcia",
+          "Garcia"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Gonzalo García",
+        "profileUrl": "https://www.premierleague.com/en/players/551466/gonzalo-garc-a/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "551466",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-616069",
+        "name": "Macaulay Zepa",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/616069.png",
+        "answers": [
+          "Macaulay Zepa",
+          "Zepa"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Macaulay Zepa",
+        "profileUrl": "https://www.premierleague.com/en/players/616069/macaulay-zepa/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "616069",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-105666",
+        "name": "Jack Butland",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/105666.png",
+        "answers": [
+          "Jack Butland",
+          "Butland"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jack Butland",
+        "profileUrl": "https://www.premierleague.com/en/players/105666/jack-butland/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "105666",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-167825",
+        "name": "Dillon Phillips",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/167825.png",
+        "answers": [
+          "Dillon Phillips",
+          "Phillips"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Dillon Phillips",
+        "profileUrl": "https://www.premierleague.com/en/players/167825/dillon-phillips/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "167825",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-473284",
+        "name": "Konstantinos Tzolakis",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/473284.png",
+        "answers": [
+          "Konstantinos Tzolakis",
+          "Tzolakis"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Konstantinos Tzolakis",
+        "profileUrl": "https://www.premierleague.com/en/players/473284/konstantinos-tzolakis/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "473284",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-608469",
+        "name": "Archie Howard",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/608469.png",
+        "answers": [
+          "Archie Howard",
+          "Howard"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Archie Howard",
+        "profileUrl": "https://www.premierleague.com/en/players/608469/archie-howard/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "608469",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-193278",
+        "name": "Lewie Coyle",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/193278.png",
+        "answers": [
+          "Lewie Coyle",
+          "Coyle"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Lewie Coyle",
+        "profileUrl": "https://www.premierleague.com/en/players/193278/lewie-coyle/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "193278",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-232351",
+        "name": "Ryan Giles",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/232351.png",
+        "answers": [
+          "Ryan Giles",
+          "Giles"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Ryan Giles",
+        "profileUrl": "https://www.premierleague.com/en/players/232351/ryan-giles/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "232351",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-501902",
+        "name": "Charlie Hughes",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/501902.png",
+        "answers": [
+          "Charlie Hughes",
+          "Hughes"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Charlie Hughes",
+        "profileUrl": "https://www.premierleague.com/en/players/501902/charlie-hughes/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "501902",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-146426",
+        "name": "Semi Ajayi",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/146426.png",
+        "answers": [
+          "Semi Ajayi",
+          "Ajayi"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Semi Ajayi",
+        "profileUrl": "https://www.premierleague.com/en/players/146426/semi-ajayi/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "146426",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-108416",
+        "name": "John Egan",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/108416.png",
+        "answers": [
+          "John Egan",
+          "Egan"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "John Egan",
+        "profileUrl": "https://www.premierleague.com/en/players/108416/john-egan/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "108416",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-160817",
+        "name": "Paddy McNair",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/160817.png",
+        "answers": [
+          "Paddy McNair",
+          "McNair"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Paddy McNair",
+        "profileUrl": "https://www.premierleague.com/en/players/160817/paddy-mcnair/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "160817",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-496181",
+        "name": "Brooke Norton-Cuffy",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/496181.png",
+        "answers": [
+          "Brooke Norton-Cuffy",
+          "Norton-Cuffy"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Brooke Norton-Cuffy",
+        "profileUrl": "https://www.premierleague.com/en/players/496181/brooke-norton-cuffy/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "496181",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-597462",
+        "name": "Lucas Herrington",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/597462.png",
+        "answers": [
+          "Lucas Herrington",
+          "Herrington"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Lucas Herrington",
+        "profileUrl": "https://www.premierleague.com/en/players/597462/lucas-herrington/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "597462",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-606930",
+        "name": "Nobel Mendy",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/606930.png",
+        "answers": [
+          "Nobel Mendy",
+          "Mendy"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Nobel Mendy",
+        "profileUrl": "https://www.premierleague.com/en/players/606930/nobel-mendy/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "606930",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-445028",
+        "name": "Hidemasa Morita",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/445028.png",
+        "answers": [
+          "Hidemasa Morita",
+          "Morita"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Hidemasa Morita",
+        "profileUrl": "https://www.premierleague.com/en/players/445028/hidemasa-morita/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "445028",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-465525",
+        "name": "Eliot Matazo",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/465525.png",
+        "answers": [
+          "Eliot Matazo",
+          "Matazo"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Eliot Matazo",
+        "profileUrl": "https://www.premierleague.com/en/players/465525/eliot-matazo/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "465525",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-552946",
+        "name": "Jens Hjertø-Dahl",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/552946.png",
+        "answers": [
+          "Jens Hjertø-Dahl",
+          "Hjertø-Dahl"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jens Hjertø-Dahl",
+        "profileUrl": "https://www.premierleague.com/en/players/552946/jens-hjert-dahl/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "552946",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-553783",
+        "name": "Óscar Zambrano",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/553783.png",
+        "answers": [
+          "Óscar Zambrano",
+          "Zambrano",
+          "Oscar Zambrano"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Óscar Zambrano",
+        "profileUrl": "https://www.premierleague.com/en/players/553783/scar-zambrano/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "553783",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-608227",
+        "name": "Elliot Stroud",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/608227.png",
+        "answers": [
+          "Elliot Stroud",
+          "Stroud"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Elliot Stroud",
+        "profileUrl": "https://www.premierleague.com/en/players/608227/elliot-stroud/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "608227",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-101282",
+        "name": "Matt Crooks",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/101282.png",
+        "answers": [
+          "Matt Crooks",
+          "Crooks"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Matt Crooks",
+        "profileUrl": "https://www.premierleague.com/en/players/101282/matt-crooks/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "101282",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-171270",
+        "name": "Kieran Dowell",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/171270.png",
+        "answers": [
+          "Kieran Dowell",
+          "Dowell"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Kieran Dowell",
+        "profileUrl": "https://www.premierleague.com/en/players/171270/kieran-dowell/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "171270",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-243413",
+        "name": "Regan Slater",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/243413.png",
+        "answers": [
+          "Regan Slater",
+          "Slater"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Regan Slater",
+        "profileUrl": "https://www.premierleague.com/en/players/243413/regan-slater/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "243413",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-469266",
+        "name": "Lucas Gourna-Douath",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/469266.png",
+        "answers": [
+          "Lucas Gourna-Douath",
+          "Gourna-Douath"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Lucas Gourna-Douath",
+        "profileUrl": "https://www.premierleague.com/en/players/469266/lucas-gourna-douath/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "469266",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-208481",
+        "name": "Abdülkadir Ömür",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/208481.png",
+        "answers": [
+          "Abdülkadir Ömür",
+          "Ömür",
+          "Abdulkadir Omur",
+          "Omur"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Abdülkadir Ömür",
+        "profileUrl": "https://www.premierleague.com/en/players/208481/abd-lkadir-m-r/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "208481",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-647839",
+        "name": "Christos Mouzakitis",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/647839.png",
+        "answers": [
+          "Christos Mouzakitis",
+          "Mouzakitis"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Christos Mouzakitis",
+        "profileUrl": "https://www.premierleague.com/en/players/647839/christos-mouzakitis/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "647839",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-243951",
+        "name": "Sorba Thomas",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/243951.png",
+        "answers": [
+          "Sorba Thomas",
+          "Thomas"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Sorba Thomas",
+        "profileUrl": "https://www.premierleague.com/en/players/243951/sorba-thomas/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "243951",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-169432",
+        "name": "Oliver McBurnie",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/169432.png",
+        "answers": [
+          "Oliver McBurnie",
+          "McBurnie"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Oliver McBurnie",
+        "profileUrl": "https://www.premierleague.com/en/players/169432/oliver-mcburnie/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "169432",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-540324",
+        "name": "Mohamed Belloumi",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/540324.png",
+        "answers": [
+          "Mohamed Belloumi",
+          "Belloumi"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Mohamed Belloumi",
+        "profileUrl": "https://www.premierleague.com/en/players/540324/mohamed-belloumi/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "540324",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-626751",
+        "name": "Ilyas Ansah",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/626751.png",
+        "answers": [
+          "Ilyas Ansah",
+          "Ansah"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Ilyas Ansah",
+        "profileUrl": "https://www.premierleague.com/en/players/626751/ilyas-ansah/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "626751",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-631000",
+        "name": "Robinio Vaz",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/631000.png",
+        "answers": [
+          "Robinio Vaz",
+          "Vaz"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Robinio Vaz",
+        "profileUrl": "https://www.premierleague.com/en/players/631000/robinio-vaz/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "631000",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-490884",
+        "name": "Mohamed-Ali Cho",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/490884.png",
+        "answers": [
+          "Mohamed-Ali Cho",
+          "Cho"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Mohamed-Ali Cho",
+        "profileUrl": "https://www.premierleague.com/en/players/490884/mohamed-ali-cho/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "490884",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-112520",
+        "name": "Alex Palmer",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/112520.png",
+        "answers": [
+          "Alex Palmer",
+          "Palmer"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Alex Palmer",
+        "profileUrl": "https://www.premierleague.com/en/players/112520/alex-palmer/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "112520",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-50093",
+        "name": "David Button",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/50093.png",
+        "answers": [
+          "David Button",
+          "Button"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "David Button",
+        "profileUrl": "https://www.premierleague.com/en/players/50093/david-button/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "50093",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-108813",
+        "name": "Christian Walton",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/108813.png",
+        "answers": [
+          "Christian Walton",
+          "Walton"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Christian Walton",
+        "profileUrl": "https://www.premierleague.com/en/players/108813/christian-walton/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "108813",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-176420",
+        "name": "Darnell Furlong",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/176420.png",
+        "answers": [
+          "Darnell Furlong",
+          "Furlong"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Darnell Furlong",
+        "profileUrl": "https://www.premierleague.com/en/players/176420/darnell-furlong/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "176420",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-455084",
+        "name": "Leif Davis",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/455084.png",
+        "answers": [
+          "Leif Davis",
+          "Davis"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Leif Davis",
+        "profileUrl": "https://www.premierleague.com/en/players/455084/leif-davis/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "455084",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-183015",
+        "name": "Cédric Kipré",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/183015.png",
+        "answers": [
+          "Cédric Kipré",
+          "Kipré",
+          "Cedric Kipre",
+          "Kipre"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Cédric Kipré",
+        "profileUrl": "https://www.premierleague.com/en/players/183015/c-dric-kipr/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "183015",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-449429",
+        "name": "Jacob Greaves",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/449429.png",
+        "answers": [
+          "Jacob Greaves",
+          "Greaves"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jacob Greaves",
+        "profileUrl": "https://www.premierleague.com/en/players/449429/jacob-greaves/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "449429",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-216616",
+        "name": "Dara O'Shea",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/216616.png",
+        "answers": [
+          "Dara O'Shea",
+          "O'Shea"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Dara O'Shea",
+        "profileUrl": "https://www.premierleague.com/en/players/216616/dara-o-shea/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "216616",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-572584",
+        "name": "Abdoul Ouattara",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/572584.png",
+        "answers": [
+          "Abdoul Ouattara",
+          "Ouattara"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Abdoul Ouattara",
+        "profileUrl": "https://www.premierleague.com/en/players/572584/abdoul-ouattara/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "572584",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-241117",
+        "name": "Azor Matusiwa",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/241117.png",
+        "answers": [
+          "Azor Matusiwa",
+          "Matusiwa"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Azor Matusiwa",
+        "profileUrl": "https://www.premierleague.com/en/players/241117/azor-matusiwa/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "241117",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-231899",
+        "name": "Jack Taylor",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/231899.png",
+        "answers": [
+          "Jack Taylor",
+          "Taylor"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jack Taylor",
+        "profileUrl": "https://www.premierleague.com/en/players/231899/jack-taylor/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "231899",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-461587",
+        "name": "Kasey McAteer",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/461587.png",
+        "answers": [
+          "Kasey McAteer",
+          "McAteer"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Kasey McAteer",
+        "profileUrl": "https://www.premierleague.com/en/players/461587/kasey-mcateer/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "461587",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-218543",
+        "name": "Exequiel Palacios",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/218543.png",
+        "answers": [
+          "Exequiel Palacios",
+          "Palacios"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Exequiel Palacios",
+        "profileUrl": "https://www.premierleague.com/en/players/218543/exequiel-palacios/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "218543",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-501390",
+        "name": "Marcelino Núñez",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/501390.png",
+        "answers": [
+          "Marcelino Núñez",
+          "Núñez",
+          "Marcelino Nunez",
+          "Nunez"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Marcelino Núñez",
+        "profileUrl": "https://www.premierleague.com/en/players/501390/marcelino-n-ez/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "501390",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-232457",
+        "name": "Anis Mehmeti",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/232457.png",
+        "answers": [
+          "Anis Mehmeti",
+          "Mehmeti"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Anis Mehmeti",
+        "profileUrl": "https://www.premierleague.com/en/players/232457/anis-mehmeti/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "232457",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-678557",
+        "name": "Charlie Compton",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/678557.png",
+        "answers": [
+          "Charlie Compton",
+          "Compton"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Charlie Compton",
+        "profileUrl": "https://www.premierleague.com/en/players/678557/charlie-compton/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "678557",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-531442",
+        "name": "Abdul Fatawu Issahaku",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/531442.png",
+        "answers": [
+          "Abdul Fatawu Issahaku",
+          "Issahaku"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Abdul Fatawu Issahaku",
+        "profileUrl": "https://www.premierleague.com/en/players/531442/abdul-fatawu-issahaku/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "531442",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-557012",
+        "name": "Sindre Egeli",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/557012.png",
+        "answers": [
+          "Sindre Egeli",
+          "Egeli"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Sindre Egeli",
+        "profileUrl": "https://www.premierleague.com/en/players/557012/sindre-egeli/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "557012",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-481624",
+        "name": "Jaden Philogene",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/481624.png",
+        "answers": [
+          "Jaden Philogene",
+          "Philogene"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jaden Philogene",
+        "profileUrl": "https://www.premierleague.com/en/players/481624/jaden-philogene/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "481624",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-543968",
+        "name": "Emersonn",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/543968.png",
+        "answers": [
+          "Emersonn"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Emersonn",
+        "profileUrl": "https://www.premierleague.com/en/players/543968/emersonn-correia-da-silva/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "543968",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-147675",
+        "name": "Chuba Akpom",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/147675.png",
+        "answers": [
+          "Chuba Akpom",
+          "Akpom"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Chuba Akpom",
+        "profileUrl": "https://www.premierleague.com/en/players/147675/chuba-akpom/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "147675",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-442967",
+        "name": "Daizen Maeda",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/442967.png",
+        "answers": [
+          "Daizen Maeda",
+          "Maeda"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Daizen Maeda",
+        "profileUrl": "https://www.premierleague.com/en/players/442967/daizen-maeda/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "442967",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-443261",
+        "name": "Jack Clarke",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/443261.png",
+        "answers": [
+          "Jack Clarke",
+          "Clarke"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jack Clarke",
+        "profileUrl": "https://www.premierleague.com/en/players/443261/jack-clarke/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "443261",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-155465",
+        "name": "Michael Zetterer",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/155465.png",
+        "answers": [
+          "Michael Zetterer",
+          "Zetterer"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Michael Zetterer",
+        "profileUrl": "https://www.premierleague.com/en/players/155465/michael-zetterer/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "155465",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-576430",
+        "name": "Rory Mahady",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/576430.png",
+        "answers": [
+          "Rory Mahady",
+          "Mahady"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Rory Mahady",
+        "profileUrl": "https://www.premierleague.com/en/players/576430/rory-mahady/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "576430",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-519326",
+        "name": "Darryl Ombang",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/519326.png",
+        "answers": [
+          "Darryl Ombang",
+          "Ombang"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Darryl Ombang",
+        "profileUrl": "https://www.premierleague.com/en/players/519326/darryl-ombang/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "519326",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-522047",
+        "name": "Tarik Muharemovic",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/522047.png",
+        "answers": [
+          "Tarik Muharemovic",
+          "Muharemovic"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Tarik Muharemovic",
+        "profileUrl": "https://www.premierleague.com/en/players/522047/tarik-muharemovic/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "522047",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-437497",
+        "name": "Melvin Bard",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/437497.png",
+        "answers": [
+          "Melvin Bard",
+          "Bard"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Melvin Bard",
+        "profileUrl": "https://www.premierleague.com/en/players/437497/melvin-bard/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "437497",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-173774",
+        "name": "Nico Elvedi",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/173774.png",
+        "answers": [
+          "Nico Elvedi",
+          "Elvedi"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Nico Elvedi",
+        "profileUrl": "https://www.premierleague.com/en/players/173774/nico-elvedi/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "173774",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-643970",
+        "name": "Jayden Lienou",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/643970.png",
+        "answers": [
+          "Jayden Lienou",
+          "Lienou"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jayden Lienou",
+        "profileUrl": "https://www.premierleague.com/en/players/643970/jayden-lienou/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "643970",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-577978",
+        "name": "Rhys Chadwick",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/577978.png",
+        "answers": [
+          "Rhys Chadwick",
+          "Chadwick"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Rhys Chadwick",
+        "profileUrl": "https://www.premierleague.com/en/players/577978/rhys-chadwick/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "577978",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-592740",
+        "name": "Alfie Cresswell",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/592740.png",
+        "answers": [
+          "Alfie Cresswell",
+          "Cresswell"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Alfie Cresswell",
+        "profileUrl": "https://www.premierleague.com/en/players/592740/alfie-cresswell/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "592740",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-632460",
+        "name": "Callum Mills",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/632460.png",
+        "answers": [
+          "Callum Mills",
+          "Mills"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Callum Mills",
+        "profileUrl": "https://www.premierleague.com/en/players/632460/callum-mills/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "632460",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-587982",
+        "name": "Jean-Mattéo Bahoya",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/587982.png",
+        "answers": [
+          "Jean-Mattéo Bahoya",
+          "Bahoya",
+          "Jean-Matteo Bahoya"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jean-Mattéo Bahoya",
+        "profileUrl": "https://www.premierleague.com/en/players/587982/jean-matt-o-bahoya/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "587982",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-432987",
+        "name": "Vítezslav Jaros",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/432987.png",
+        "answers": [
+          "Vítezslav Jaros",
+          "Jaros",
+          "Vitezslav Jaros"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Vítezslav Jaros",
+        "profileUrl": "https://www.premierleague.com/en/players/432987/v-tezslav-jaros/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "432987",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-464353",
+        "name": "Harvey Davies",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/464353.png",
+        "answers": [
+          "Harvey Davies",
+          "Davies"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Harvey Davies",
+        "profileUrl": "https://www.premierleague.com/en/players/464353/harvey-davies/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "464353",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-606702",
+        "name": "Jérémy Jacquet",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/606702.png",
+        "answers": [
+          "Jérémy Jacquet",
+          "Jacquet",
+          "Jeremy Jacquet"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jérémy Jacquet",
+        "profileUrl": "https://www.premierleague.com/en/players/606702/j-r-my-jacquet/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "606702",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-445087",
+        "name": "Ronald Araujo",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/445087.png",
+        "answers": [
+          "Ronald Araujo",
+          "Araujo"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Ronald Araujo",
+        "profileUrl": "https://www.premierleague.com/en/players/445087/ronald-araujo/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "445087",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-462491",
+        "name": "Luke Chambers",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/462491.png",
+        "answers": [
+          "Luke Chambers",
+          "Chambers"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Luke Chambers",
+        "profileUrl": "https://www.premierleague.com/en/players/462491/luke-chambers/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "462491",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-718875",
+        "name": "Talla Ndiaye",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/718875.png",
+        "answers": [
+          "Talla Ndiaye",
+          "Ndiaye"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Talla Ndiaye",
+        "profileUrl": "https://www.premierleague.com/en/players/718875/talla-ndiaye/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "718875",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-519440",
+        "name": "Wellity Lucky",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/519440.png",
+        "answers": [
+          "Wellity Lucky",
+          "Lucky"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Wellity Lucky",
+        "profileUrl": "https://www.premierleague.com/en/players/519440/wellity-lucky/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "519440",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-514515",
+        "name": "Michael Laffey",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/514515.png",
+        "answers": [
+          "Michael Laffey",
+          "Laffey"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Michael Laffey",
+        "profileUrl": "https://www.premierleague.com/en/players/514515/michael-laffey/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "514515",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-551499",
+        "name": "Víctor Muñoz",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/551499.png",
+        "answers": [
+          "Víctor Muñoz",
+          "Muñoz",
+          "Victor Munoz",
+          "Munoz"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Víctor Muñoz",
+        "profileUrl": "https://www.premierleague.com/en/players/551499/v-ctor-mu-oz/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "551499",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-482616",
+        "name": "Bradley Barcola",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/482616.png",
+        "answers": [
+          "Bradley Barcola",
+          "Barcola"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Bradley Barcola",
+        "profileUrl": "https://www.premierleague.com/en/players/482616/bradley-barcola/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "482616",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-514514",
+        "name": "Lewis Koumas",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/514514.png",
+        "answers": [
+          "Lewis Koumas",
+          "Koumas"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Lewis Koumas",
+        "profileUrl": "https://www.premierleague.com/en/players/514514/lewis-koumas/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "514514",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-500058",
+        "name": "Jayden Danns",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/500058.png",
+        "answers": [
+          "Jayden Danns",
+          "Danns"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jayden Danns",
+        "profileUrl": "https://www.premierleague.com/en/players/500058/jayden-danns/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "500058",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-631534",
+        "name": "Joshua Sonni-Lambie",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/631534.png",
+        "answers": [
+          "Joshua Sonni-Lambie",
+          "Sonni-Lambie"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Joshua Sonni-Lambie",
+        "profileUrl": "https://www.premierleague.com/en/players/631534/joshua-sonni-lambie/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "631534",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-106921",
+        "name": "Gerónimo Rulli",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/106921.png",
+        "answers": [
+          "Gerónimo Rulli",
+          "Rulli",
+          "Geronimo Rulli"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Gerónimo Rulli",
+        "profileUrl": "https://www.premierleague.com/en/players/106921/ger-nimo-rulli/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "106921",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-713410",
+        "name": "Max-Edgar Chabot",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/713410.png",
+        "answers": [
+          "Max-Edgar Chabot",
+          "Chabot"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Max-Edgar Chabot",
+        "profileUrl": "https://www.premierleague.com/en/players/713410/max-edgar-chabot/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "713410",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-616222",
+        "name": "Vitor Reis",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/616222.png",
+        "answers": [
+          "Vitor Reis",
+          "Reis"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Vitor Reis",
+        "profileUrl": "https://www.premierleague.com/en/players/616222/vitor-de-oliveira-nunes-dos-reis/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "616222",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-554054",
+        "name": "Kaden Braithwaite",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/554054.png",
+        "answers": [
+          "Kaden Braithwaite",
+          "Braithwaite"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Kaden Braithwaite",
+        "profileUrl": "https://www.premierleague.com/en/players/554054/kaden-braithwaite/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "554054",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-637238",
+        "name": "Ayyoub Bouaddi",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/637238.png",
+        "answers": [
+          "Ayyoub Bouaddi",
+          "Bouaddi"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Ayyoub Bouaddi",
+        "profileUrl": "https://www.premierleague.com/en/players/637238/ayyoub-bouaddi/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "637238",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-595480",
+        "name": "Floyd Samba",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/595480.png",
+        "answers": [
+          "Floyd Samba",
+          "Samba"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Floyd Samba",
+        "profileUrl": "https://www.premierleague.com/en/players/595480/floyd-samba/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "595480",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-679860",
+        "name": "Dexter Oliver",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/679860.png",
+        "answers": [
+          "Dexter Oliver",
+          "Oliver"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Dexter Oliver",
+        "profileUrl": "https://www.premierleague.com/en/players/679860/dexter-oliver/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "679860",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-624777",
+        "name": "Allan",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/624777.png",
+        "answers": [
+          "Allan"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Allan",
+        "profileUrl": "https://www.premierleague.com/en/players/624777/allan-andrade-elias/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "624777",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-616288",
+        "name": "Ryan McAidoo",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/616288.png",
+        "answers": [
+          "Ryan McAidoo",
+          "McAidoo"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Ryan McAidoo",
+        "profileUrl": "https://www.premierleague.com/en/players/616288/ryan-mcaidoo/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "616288",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-461537",
+        "name": "Dermot Mee",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/461537.png",
+        "answers": [
+          "Dermot Mee",
+          "Mee"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Dermot Mee",
+        "profileUrl": "https://www.premierleague.com/en/players/461537/dermot-mee/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "461537",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-564509",
+        "name": "Jaydan Kamason",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/564509.png",
+        "answers": [
+          "Jaydan Kamason",
+          "Kamason"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jaydan Kamason",
+        "profileUrl": "https://www.premierleague.com/en/players/564509/jaydan-kamason/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "564509",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-576622",
+        "name": "Daniel Armer",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/576622.png",
+        "answers": [
+          "Daniel Armer",
+          "Armer"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Daniel Armer",
+        "profileUrl": "https://www.premierleague.com/en/players/576622/daniel-armer/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "576622",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-606713",
+        "name": "Reece Munro",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/606713.png",
+        "answers": [
+          "Reece Munro",
+          "Munro"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Reece Munro",
+        "profileUrl": "https://www.premierleague.com/en/players/606713/reece-munro/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "606713",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-547037",
+        "name": "Jack Fletcher",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/547037.png",
+        "answers": [
+          "Jack Fletcher",
+          "Fletcher"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jack Fletcher",
+        "profileUrl": "https://www.premierleague.com/en/players/547037/jack-fletcher/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "547037",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-519913",
+        "name": "Tyler Fletcher",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/519913.png",
+        "answers": [
+          "Tyler Fletcher",
+          "Fletcher"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Tyler Fletcher",
+        "profileUrl": "https://www.premierleague.com/en/players/519913/tyler-fletcher/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "519913",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-576634",
+        "name": "Jim Thwaites",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/576634.png",
+        "answers": [
+          "Jim Thwaites",
+          "Thwaites"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jim Thwaites",
+        "profileUrl": "https://www.premierleague.com/en/players/576634/jim-thwaites/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "576634",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-647429",
+        "name": "Tynan Thompson",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/647429.png",
+        "answers": [
+          "Tynan Thompson",
+          "Thompson"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Tynan Thompson",
+        "profileUrl": "https://www.premierleague.com/en/players/647429/tynan-thompson/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "647429",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-576628",
+        "name": "Shea Lacey",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/576628.png",
+        "answers": [
+          "Shea Lacey",
+          "Lacey"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Shea Lacey",
+        "profileUrl": "https://www.premierleague.com/en/players/576628/shea-lacey/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "576628",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-470551",
+        "name": "Lukás Hornícek",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/470551.png",
+        "answers": [
+          "Lukás Hornícek",
+          "Hornícek",
+          "Lukas Hornicek",
+          "Hornicek"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Lukás Hornícek",
+        "profileUrl": "https://www.premierleague.com/en/players/470551/luk-s-horn-cek/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "470551",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-554578",
+        "name": "Ewen Jaouen",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/554578.png",
+        "answers": [
+          "Ewen Jaouen",
+          "Jaouen"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Ewen Jaouen",
+        "profileUrl": "https://www.premierleague.com/en/players/554578/ewen-jaouen/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "554578",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-463726",
+        "name": "Amar Dedic",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/463726.png",
+        "answers": [
+          "Amar Dedic",
+          "Dedic"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Amar Dedic",
+        "profileUrl": "https://www.premierleague.com/en/players/463726/amar-dedic/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "463726",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-578512",
+        "name": "Miodrag Pivas",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/578512.png",
+        "answers": [
+          "Miodrag Pivas",
+          "Pivas"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Miodrag Pivas",
+        "profileUrl": "https://www.premierleague.com/en/players/578512/miodrag-pivas/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "578512",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-632794",
+        "name": "Aladji Bamba",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/632794.png",
+        "answers": [
+          "Aladji Bamba",
+          "Bamba"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Aladji Bamba",
+        "profileUrl": "https://www.premierleague.com/en/players/632794/aladji-bamba/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "632794",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-636852",
+        "name": "Sean Steur",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/636852.png",
+        "answers": [
+          "Sean Steur",
+          "Steur"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Sean Steur",
+        "profileUrl": "https://www.premierleague.com/en/players/636852/sean-steur/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "636852",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-665243",
+        "name": "Mason Miley",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/665243.png",
+        "answers": [
+          "Mason Miley",
+          "Miley"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Mason Miley",
+        "profileUrl": "https://www.premierleague.com/en/players/665243/mason-miley/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "665243",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-611665",
+        "name": "Bazoumana Touré",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/611665.png",
+        "answers": [
+          "Bazoumana Touré",
+          "Touré",
+          "Bazoumana Toure",
+          "Toure"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Bazoumana Touré",
+        "profileUrl": "https://www.premierleague.com/en/players/611665/bazoumana-tour/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "611665",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-613221",
+        "name": "Matias Fernandez-Pardo",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/613221.png",
+        "answers": [
+          "Matias Fernandez-Pardo",
+          "Fernandez-Pardo"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Matias Fernandez-Pardo",
+        "profileUrl": "https://www.premierleague.com/en/players/613221/matias-fernandez-pardo/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "613221",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-671875",
+        "name": "Kyran Thompson",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/671875.png",
+        "answers": [
+          "Kyran Thompson",
+          "Thompson"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Kyran Thompson",
+        "profileUrl": "https://www.premierleague.com/en/players/671875/kyran-thompson/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "671875",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-601767",
+        "name": "Vakhtang Salia",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/601767.png",
+        "answers": [
+          "Vakhtang Salia",
+          "Salia"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Vakhtang Salia",
+        "profileUrl": "https://www.premierleague.com/en/players/601767/vakhtang-salia/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "601767",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-749271",
+        "name": "Afner Cá",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/749271.png",
+        "answers": [
+          "Afner Cá",
+          "Cá",
+          "Afner Ca",
+          "Ca"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Afner Cá",
+        "profileUrl": "https://www.premierleague.com/en/players/749271/afner-bernardinho-c/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "749271",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-655585",
+        "name": "Michael Mills",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/655585.png",
+        "answers": [
+          "Michael Mills",
+          "Mills"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Michael Mills",
+        "profileUrl": "https://www.premierleague.com/en/players/655585/michael-mills/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "655585",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-568420",
+        "name": "Ousmane Diomande",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/568420.png",
+        "answers": [
+          "Ousmane Diomande",
+          "Diomande"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Ousmane Diomande",
+        "profileUrl": "https://www.premierleague.com/en/players/568420/ousmane-diomande/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "568420",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-470315",
+        "name": "Luca Netz",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/470315.png",
+        "answers": [
+          "Luca Netz",
+          "Netz"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Luca Netz",
+        "profileUrl": "https://www.premierleague.com/en/players/470315/luca-netz/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "470315",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-204561",
+        "name": "Xaver Schlager",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/204561.png",
+        "answers": [
+          "Xaver Schlager",
+          "Schlager"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Xaver Schlager",
+        "profileUrl": "https://www.premierleague.com/en/players/204561/xaver-schlager/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "204561",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-595085",
+        "name": "Grady McDonnell",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/595085.png",
+        "answers": [
+          "Grady McDonnell",
+          "McDonnell"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Grady McDonnell",
+        "profileUrl": "https://www.premierleague.com/en/players/595085/grady-mcdonnell/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "595085",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-515046",
+        "name": "Melker Ellborg",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/515046.png",
+        "answers": [
+          "Melker Ellborg",
+          "Ellborg"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Melker Ellborg",
+        "profileUrl": "https://www.premierleague.com/en/players/515046/melker-ellborg/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "515046",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-610821",
+        "name": "Joe Cowan",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/610821.png",
+        "answers": [
+          "Joe Cowan",
+          "Cowan"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Joe Cowan",
+        "profileUrl": "https://www.premierleague.com/en/players/610821/joe-cowan/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "610821",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-638411",
+        "name": "Dayann Méthalie",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/638411.png",
+        "answers": [
+          "Dayann Méthalie",
+          "Méthalie",
+          "Dayann Methalie",
+          "Methalie"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Dayann Méthalie",
+        "profileUrl": "https://www.premierleague.com/en/players/638411/dayann-m-thalie/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "638411",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-93605",
+        "name": "Thomas Meunier",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/93605.png",
+        "answers": [
+          "Thomas Meunier",
+          "Meunier"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Thomas Meunier",
+        "profileUrl": "https://www.premierleague.com/en/players/93605/thomas-meunier/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "93605",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-232356",
+        "name": "Jenson Jones",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/232356.png",
+        "answers": [
+          "Jenson Jones",
+          "Jones"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jenson Jones",
+        "profileUrl": "https://www.premierleague.com/en/players/232356/jenson-jones/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "232356",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-604174",
+        "name": "Archie Lightfoot",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/604174.png",
+        "answers": [
+          "Archie Lightfoot",
+          "Lightfoot"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Archie Lightfoot",
+        "profileUrl": "https://www.premierleague.com/en/players/604174/archie-lightfoot/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "604174",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-696104",
+        "name": "Jules Ahoka",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/696104.png",
+        "answers": [
+          "Jules Ahoka",
+          "Ahoka"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jules Ahoka",
+        "profileUrl": "https://www.premierleague.com/en/players/696104/jules-ahoka/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "696104",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-570929",
+        "name": "Jack Whittaker",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/570929.png",
+        "answers": [
+          "Jack Whittaker",
+          "Whittaker"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jack Whittaker",
+        "profileUrl": "https://www.premierleague.com/en/players/570929/jack-whittaker/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "570929",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-629583",
+        "name": "Tom Proctor",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/629583.png",
+        "answers": [
+          "Tom Proctor",
+          "Proctor"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Tom Proctor",
+        "profileUrl": "https://www.premierleague.com/en/players/629583/tom-proctor/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "629583",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-536661",
+        "name": "Nilson Angulo",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/536661.png",
+        "answers": [
+          "Nilson Angulo",
+          "Angulo"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Nilson Angulo",
+        "profileUrl": "https://www.premierleague.com/en/players/536661/nilson-angulo/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "536661",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-699989",
+        "name": "Jocelin Ta Bi",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/699989.png",
+        "answers": [
+          "Jocelin Ta Bi",
+          "Bi",
+          "Ta Bi"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Jocelin Ta Bi",
+        "profileUrl": "https://www.premierleague.com/en/players/699989/jocelin-ta-bi/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "699989",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-549940",
+        "name": "Malick Fofana",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/549940.png",
+        "answers": [
+          "Malick Fofana",
+          "Fofana"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Malick Fofana",
+        "profileUrl": "https://www.premierleague.com/en/players/549940/malick-fofana/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "549940",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-571088",
+        "name": "Trey Samuel-Ogunsuyi",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/571088.png",
+        "answers": [
+          "Trey Samuel-Ogunsuyi",
+          "Samuel-Ogunsuyi"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Trey Samuel-Ogunsuyi",
+        "profileUrl": "https://www.premierleague.com/en/players/571088/trey-samuel-ogunsuyi/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "571088",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-610820",
+        "name": "Felix Scott",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/610820.png",
+        "answers": [
+          "Felix Scott",
+          "Scott"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Felix Scott",
+        "profileUrl": "https://www.premierleague.com/en/players/610820/felix-scott/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "610820",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-661313",
+        "name": "Juan Angulo",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/661313.png",
+        "answers": [
+          "Juan Angulo",
+          "Angulo"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Juan Angulo",
+        "profileUrl": "https://www.premierleague.com/en/players/661313/juan-angulo/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "661313",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-604211",
+        "name": "Tymur Tutierov",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/604211.png",
+        "answers": [
+          "Tymur Tutierov",
+          "Tutierov"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Tymur Tutierov",
+        "profileUrl": "https://www.premierleague.com/en/players/604211/tymur-tutierov/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "604211",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-536108",
+        "name": "Luca Gunter",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/536108.png",
+        "answers": [
+          "Luca Gunter",
+          "Gunter"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Luca Gunter",
+        "profileUrl": "https://www.premierleague.com/en/players/536108/luca-gunter/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "536108",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "pl-611917",
+        "name": "Luca Williams-Barnett",
+        "headshotUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/611917.png",
+        "answers": [
+          "Luca Williams-Barnett",
+          "Williams-Barnett"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "premier-league-profile-code",
+        "sourcePlayerName": "Luca Williams-Barnett",
+        "profileUrl": "https://www.premierleague.com/en/players/611917/luca-williams-barnett/overview",
+        "imageSourceUrl": "https://github.com/dhruvgupta2109/fplmanager",
+        "provider": "PremierLeague",
+        "providerId": "611917",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    }
+  ]
+}

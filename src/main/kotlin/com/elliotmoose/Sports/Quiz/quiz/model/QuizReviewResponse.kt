@@ -9,7 +9,8 @@ data class QuizReviewResponse(
     val incorrectCount: Int,
     val skippedCount: Int,
     val elapsedSeconds: Long,
-    val score: Int
+    val score: Int,
+    val year: Int? = null
 ) {
     companion object {
         fun from(quiz: Quiz): QuizReviewResponse {
@@ -35,7 +36,8 @@ data class QuizReviewResponse(
                 incorrectCount = summary.incorrectCount,
                 skippedCount = summary.skippedCount,
                 elapsedSeconds = summary.elapsedSeconds,
-                score = summary.score
+                score = summary.score,
+                year = quiz.year
             )
         }
     }

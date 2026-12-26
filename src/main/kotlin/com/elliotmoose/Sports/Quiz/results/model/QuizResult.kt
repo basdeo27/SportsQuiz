@@ -16,5 +16,6 @@ data class QuizResult(
     val skippedCount: Int,
     val elapsedSeconds: Long,
     val score: Int,
-    val completedAtMillis: Long
+    val completedAtMillis: Long,
+    val year: Int? = null
 )

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, useCallback } from "react";
+import { QuizImage } from "./QuizImage";
 import { apiFetch } from "./api";
 import { ResultShare } from "./ResultShare";
-import logo from "./assets/sports-quiz-logo.png";
 import { DailyScores, type DailyScore } from "./DailyScores";
 import { DailyAccomplishments, type PlayerAccomplishments } from "./DailyAccomplishments";
 
@@ -21,6 +21,12 @@ type QuizQuestion = {
 type QuizResponse = {
   quizId: string;
   questions: QuizQuestion[];
+  year: number | null;
+};
+
+type FaceSeasonOption = {
+  year: number;
+  leagues: League[];
 };
 
 type FaceTeamOption = {
@@ -28,6 +34,7 @@ type FaceTeamOption = {
   teamName: string;
   league: League;
   playerCount: number;
+  allStarCount: number;
 };
 
 type QuizReviewQuestion = {
@@ -173,10 +180,15 @@ const MAX_QUESTIONS = 25;
 export default function App() {
   const [screen, setScreen] = useState<Screen>("home");
   const [quizType, setQuizType] = useState<QuizType>("LOGO");
+  const [faceSeasons, setFaceSeasons] = useState<FaceSeasonOption[]>([]);
+  const [faceYear, setFaceYear] = useState<number | null>(null);
+  const selectedFaceSeason = faceSeasons.find((season) => season.year === faceYear);
+  const faceLeagues = selectedFaceSeason?.leagues ?? [];
   const [faceQuizMode, setFaceQuizMode] = useState<FaceQuizMode>("LEAGUE");
   const [numberOfQuestions, setNumberOfQuestions] = useState(10);
   const [availableLeaguesByType, setAvailableLeaguesByType] = useState<Record<QuizType, League[]>>({ LOGO: [], FACE: [] });
   const [selectedLeagues, setSelectedLeagues] = useState<Set<League>>(new Set());
+  const [faceTeamsLoading, setFaceTeamsLoading] = useState(false);
   const [faceTeamOptions, setFaceTeamOptions] = useState<FaceTeamOption[]>([]);
   const [selectedFaceTeamIds, setSelectedFaceTeamIds] = useState<Set<string>>(
     new Set()
@@ -184,6 +196,15 @@ export default function App() {
   const [teamSearch, setTeamSearch] = useState("");
   const [difficulty, setDifficulty] =
     useState<(typeof difficultyOptions)[number]["value"]>("EASY");
+  const faceQuestionLimit = Math.min(MAX_QUESTIONS, faceTeamOptions
+    .filter((team) => faceQuizMode === "TEAM" ? selectedFaceTeamIds.has(team.teamId) : selectedLeagues.has(team.league))
+    .reduce((count, team) => count + (faceQuizMode === "TEAM" || difficulty === "HARD" ? team.playerCount : team.allStarCount), 0));
+  useEffect(() => {
+    if (quizType === "FACE" && faceQuestionLimit > 0) {
+      setNumberOfQuestions((count) => Math.min(count, faceQuestionLimit));
+    }
+  }, [quizType, faceQuestionLimit]);
+  const [quizYear, setQuizYear] = useState<number | null>(null);
   const [quizId, setQuizId] = useState("");
   const [questions, setQuestions] = useState<QuizQuestion[]>([]);
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -252,6 +273,16 @@ export default function App() {
   const [dailySubmissionLoading, setDailySubmissionLoading] = useState(false);
   const [dailySubmissionError, setDailySubmissionError] = useState<string | null>(null);
   const [returnToDaily, setReturnToDaily] = useState(false);
+  const [leaderboardEnabled, setLeaderboardEnabled] = useState(false);
+  useEffect(() => {
+    let cancelled = false;
+    apiFetch(`${API_BASE_URL}/daily/features`)
+      .then(async response => response.ok && (await response.json()).leaderboardEnabled === true)
+      .then(enabled => { if (!cancelled) setLeaderboardEnabled(enabled); })
+      .catch(() => { /* Keep standings hidden if the feature settings are unavailable. */ });
+    return () => { cancelled = true; };
+  }, []);
+
   const [leaderboardDate, setLeaderboardDate] = useState(() =>
     new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date())
   );
@@ -325,6 +356,35 @@ export default function App() {
     }, 500);
     return () => window.clearInterval(interval);
   }, [screen, dailyServerScore, dailyServerScoreTime, dailyTimePenaltyPerSecond]);
+
+  useEffect(() => {
+    let cancelled = false;
+    apiFetch(`${API_BASE_URL}/quiz/face-seasons`)
+      .then((r) => { if (!r.ok) throw new Error("Could not load roster years."); return r.json(); })
+      .then((seasons: FaceSeasonOption[]) => {
+        if (cancelled) return;
+        setFaceSeasons(seasons);
+        const years = seasons.map((season) => season.year);
+        const currentYear = new Date().getFullYear();
+        setFaceYear(years.includes(currentYear) ? currentYear : years.length ? Math.max(...years) : null);
+      })
+      .catch((err) => { if (!cancelled) setError(err.message); });
+    return () => { cancelled = true; };
+  }, []);
+
+  useEffect(() => {
+    if (quizType !== "FACE" || (screen !== "setup" && screen !== "faceScope") || faceYear === null) return;
+    let cancelled = false;
+    setFaceTeamOptions([]);
+    setSelectedFaceTeamIds(new Set());
+    setFaceTeamsLoading(true);
+    apiFetch(`${API_BASE_URL}/quiz/teams?year=${faceYear}`)
+      .then((r) => { if (!r.ok) throw new Error("Could not load teams for this year."); return r.json(); })
+      .then((teams: FaceTeamOption[]) => { if (!cancelled) setFaceTeamOptions(teams); })
+      .catch((err) => { if (!cancelled) setError(err.message); })
+      .finally(() => { if (!cancelled) setFaceTeamsLoading(false); });
+    return () => { cancelled = true; };
+  }, [quizType, faceYear, screen === "setup" || screen === "faceScope"]);
 
   useEffect(() => {
     apiFetch(`${API_BASE_URL}/quiz/leagues`)
@@ -558,34 +618,27 @@ export default function App() {
     });
   };
 
-  const loadFaceTeams = async () => {
-    setLoading(true);
-    setError(null);
-    try {
-      const response = await apiFetch(`${API_BASE_URL}/quiz/teams`);
-      if (!response.ok) {
-        const payload = (await response.json()) as { message?: string };
-        throw new Error(payload.message || "Failed to load face teams.");
-      }
-      const payload = (await response.json()) as FaceTeamOption[];
-      setFaceTeamOptions(payload);
-    } catch (err) {
-      setError(err instanceof Error ? err.message : "Unexpected error.");
-    } finally {
-      setLoading(false);
-    }
-  };
-
-  const chooseFaceQuizMode = async (mode: FaceQuizMode) => {
+  const chooseFaceQuizMode = (mode: FaceQuizMode) => {
     setFaceQuizMode(mode);
     setError(null);
-    if (mode === "TEAM" && faceTeamOptions.length === 0) {
-      await loadFaceTeams();
-    }
     setScreen("setup");
   };
 
+  const changeFaceYear = (year: number) => {
+    setFaceYear(year);
+    setNumberOfQuestions((count) => Math.min(count, 5));
+    setSelectedLeagues(new Set(faceSeasons.find((season) => season.year === year)?.leagues ?? []));
+    setSelectedFaceTeamIds(new Set());
+    setFaceTeamOptions([]);
+    setTeamSearch("");
+    setError(null);
+  };
+
   const startQuiz = async () => {
+    if (quizType === "FACE" && faceYear === null) {
+      setError("Choose an available roster year first.");
+      return;
+    }
     const selectedTeams = faceTeamOptions.filter((team) =>
       selectedFaceTeamIds.has(team.teamId)
     );
@@ -617,6 +670,7 @@ export default function App() {
           numberOfQuestions,
           difficulty,
           type: quizType,
+          ...(quizType === "FACE" ? { year: faceYear } : {}),
           teamIds:
             quizType === "FACE" && faceQuizMode === "TEAM"
               ? Array.from(selectedFaceTeamIds)
@@ -632,6 +686,7 @@ export default function App() {
 
       const payload = (await response.json()) as QuizResponse;
       setQuizId(payload.quizId);
+      setQuizYear(payload.year);
       setQuestions(payload.questions);
       setCurrentIndex(0);
       setAnswer("");
@@ -1019,10 +1074,10 @@ export default function App() {
       <a className="skip-link" href="#main-content">Skip to content</a>
       <header className="app__header">
         <button className="brand" onClick={goHome} aria-label="Sports Quiz home">Sports Quiz<span>.</span></button>
-        {screen !== "quiz" && screen !== "daily" && <nav className="app__nav" aria-label="Main navigation">
+        {screen !== "quiz" && screen !== "daily" && (screen !== "home" || leaderboardEnabled) && <nav className="app__nav" aria-label="Main navigation">
           <button aria-current={screen === "home" ? "page" : undefined} onClick={goHome}>Play</button>
-          <button aria-current={screen === "daily-leaderboard" ? "page" : undefined}
-            onClick={() => { setError(null); setScreen("daily-leaderboard"); }}>Leaderboard</button>
+          {leaderboardEnabled && <button aria-current={screen === "daily-leaderboard" ? "page" : undefined}
+            onClick={() => { setError(null); setScreen("daily-leaderboard"); }}>Leaderboard</button>}
         </nav>}
         <div className="app__header-actions">
           {(screen === "quiz" || screen === "daily") && (
@@ -1101,47 +1156,43 @@ export default function App() {
 
       <main className="app__main" id="main-content" tabIndex={-1}>
         {screen === "home" && (
-          <section className="home" aria-labelledby="home-title">
-            <div className="home__intro">
-              <div>
-                <p className="eyebrow"><span className="status-dot" /> A little competition. Every day.</p>
-                <h1 id="home-title">Know the game.<br /><span>Prove it.</span></h1>
-                <p className="supporting">Big leagues. Familiar faces. How much do you really know?</p>
-              </div>
-              <img className="home__emblem" src={logo} alt="Sports Quiz" />
-            </div>
+          <section className="home" aria-label="Quiz games">
             <div className="home__games">
-              <article className="daily-feature">
-                <div className="daily-feature__top"><span className="eyebrow">The daily challenge</span><span className="edition-tag">A fresh test every day</span></div>
-                <div className="daily-feature__body">
-                  <div>
-                    <h2>Athlete<br />of the day<span>.</span></h2>
-                    <p>One athlete. A few clues.<br />Make them count.</p>
-                    <button className="primary-button" onClick={() => startDaily()} disabled={loading || authRestoring}>
-                      {loading ? "Getting your challenge..." : "Play today's challenge"}<span aria-hidden="true">↗</span>
-                    </button>
-                    <p className="supporting">Sign in before playing to join the leaderboard.</p>
-                  </div>
-                  <div className="daily-feature__art" aria-hidden="true"><div className="court-ring" /><span>?</span><div className="court-line" /></div>
+              <article className="game-card">
+                <div className="eyebrow">
+                  <svg aria-hidden="true" viewBox="0 0 24 24">
+                    <rect x="3" y="5" width="18" height="16" rx="3" />
+                    <path d="M7 3v4m10-4v4M3 10h18M9 15l2 2 4-4" />
+                  </svg>
+                  Daily challenge
                 </div>
-                <div className="daily-feature__footer"><span>Fewer clues. Faster answers. Higher scores.</span><span aria-hidden="true">01 / DAILY</span></div>
+                <h2>Athlete of the day</h2>
+                <p>Guess the mystery athlete. Use fewer clues and answer faster to earn more points.</p>
+                {leaderboardEnabled && !currentUser && <p>Sign in before playing to join the leaderboard.</p>}
+                <button className="primary-button" onClick={() => startDaily()} disabled={loading || authRestoring}>
+                  {loading ? "Getting your challenge..." : "Play today's challenge"}<span aria-hidden="true">→</span>
+                </button>
               </article>
-              <div className="home__secondary">
-                <button className="game-tile" onClick={() => setScreen("mode")}>
-                  <span className="game-tile__top"><span className="eyebrow">Your game, your rules</span><span className="tile-arrow" aria-hidden="true">↗</span></span>
-                  <span className="game-tile__title">Build a quiz</span>
-                  <span className="game-tile__description">Logos or faces. Pick your leagues and find your level.</span>
-                  <span className="game-tile__bottom">Custom quiz<span aria-hidden="true">→</span></span>
+              <article className="game-card game-card--custom">
+                <div className="eyebrow">
+                  <svg aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M3 7h4m6 0h8M3 17h8m6 0h4" />
+                    <circle cx="10" cy="7" r="3" /><circle cx="14" cy="17" r="3" />
+                  </svg>
+                  Custom quiz
+                </div>
+                <h2>Build a quiz</h2>
+                <p>Identify team logos or player faces. Choose your leagues, difficulty and number of questions.</p>
+                <button className="primary-button" onClick={() => setScreen("mode")}>
+                  Choose a quiz type<span aria-hidden="true">→</span>
                 </button>
-                <button className="game-tile game-tile--leaderboard" onClick={() => { setError(null); setScreen("daily-leaderboard"); }}>
-                  <span className="game-tile__top"><span className="eyebrow">See how you stack up</span><span className="tile-arrow" aria-hidden="true">↗</span></span>
-                  <span className="game-tile__title">The leaderboard</span>
-                  <span className="game-tile__description">Today's contenders. One score per player. Every point counts.</span>
-                  <span className="game-tile__bottom">Explore the standings<span aria-hidden="true">→</span></span>
-                </button>
-              </div>
+              </article>
             </div>
-            <div className="home__footnote"><span>For the fans who know.</span><span>NBA / NFL / MLB / NHL</span></div>
+            {leaderboardEnabled && (
+              <button className="ghost-button home__standings" onClick={() => { setError(null); setScreen("daily-leaderboard"); }}>
+                View daily leaderboard <span aria-hidden="true">→</span>
+              </button>
+            )}
             {authNotice && <p className="message success">{authNotice}</p>}
             {error && <p className="message error" role="alert">{error}</p>}
             {devDailyDates.length > 0 && (
@@ -1172,7 +1223,7 @@ export default function App() {
           <section className="card hero">
             <p className="eyebrow">Welcome back</p>
             <h1>{authLinkLegacy ? "Link your email" : "Log in"}</h1>
-            {returnToDaily && <p className="supporting">Log in before starting your ranked attempt. Returning players resume their existing challenge.</p>}
+            {returnToDaily && leaderboardEnabled && <p className="supporting">Log in before starting your ranked attempt. Returning players resume their existing challenge.</p>}
             {authLinkLegacy && <p className="supporting">Link an older username account to an email address to keep your existing scores.</p>}
             <form
               className="quiz__form"
@@ -1315,7 +1366,7 @@ export default function App() {
                   }`}
                   onClick={() => {
                     setQuizType(option.value);
-                    setSelectedLeagues(new Set(option.value === "FACE" ? availableLeaguesByType.FACE : availableLeaguesByType.LOGO));
+                    setSelectedLeagues(new Set(option.value === "FACE" ? faceLeagues : availableLeaguesByType.LOGO));
                     if (option.value === "FACE") {
                       setScreen("faceScope");
                     } else {
@@ -1391,6 +1442,17 @@ export default function App() {
                   ? "Pick the teams, question count, and difficulty. Team face quizzes can include any player on the selected teams."
                   : "Pick the leagues, question count, and difficulty. Easy and medium face quizzes are limited to all-stars."}
             </p>
+            {quizType === "FACE" && (
+              <div className="setup__row">
+                <label htmlFor="faceYear">Roster year</label>
+                <select id="faceYear" value={faceYear ?? ""} onChange={(event) => changeFaceYear(Number(event.target.value))} disabled={loading || faceSeasons.length === 0}>
+                  {faceYear === null && <option value="">Loading roster years…</option>}
+                  {faceSeasons.map((season) => <option key={season.year} value={season.year}>{season.year}</option>)}
+                </select>
+                <p className="supporting">For seasons spanning two years, choose the year the season starts.</p>
+              </div>
+            )}
+
             <div className="setup__row">
               <label htmlFor="questionCount">Number of questions</label>
               <div className="setup__count">
@@ -1398,7 +1460,7 @@ export default function App() {
                   id="questionCount"
                   type="range"
                   min={MIN_QUESTIONS}
-                  max={MAX_QUESTIONS}
+                  max={quizType === "FACE" && faceQuestionLimit > 0 ? faceQuestionLimit : MAX_QUESTIONS}
                   value={numberOfQuestions}
                   onChange={(event) =>
                     setNumberOfQuestions(Number(event.target.value))
@@ -1442,7 +1504,7 @@ export default function App() {
                       </button>
                     ))}
                   </div>
-                  {!loading && filteredFaceTeams.length === 0 && (
+                  {!loading && !faceTeamsLoading && filteredFaceTeams.length === 0 && (
                     <div className="message error">
                       No teams match that search.
                     </div>
@@ -1452,7 +1514,7 @@ export default function App() {
                 <>
                   <p>Select leagues</p>
                   <div className="league-grid">
-                    {(quizType === "FACE" ? availableLeaguesByType.FACE : availableLeaguesByType.LOGO).map((league) => (
+                    {(quizType === "FACE" ? faceLeagues : availableLeaguesByType.LOGO).map((league) => (
                       <label key={league} className="league-chip">
                         <input
                           type="checkbox"
@@ -1506,6 +1568,9 @@ export default function App() {
               </div>
             </div>
 
+            {quizType === "FACE" && !faceTeamsLoading && faceQuestionLimit === 0 && (
+              <p className="supporting">Select a league or team with available players.</p>
+            )}
             {error && <div className="message error">{error}</div>}
 
             <div className="setup__actions">
@@ -1518,9 +1583,9 @@ export default function App() {
               <button
                 className="primary-button"
                 onClick={startQuiz}
-                disabled={loading}
+                disabled={loading || (quizType === "FACE" && (faceTeamsLoading || faceQuestionLimit === 0))}
               >
-                {loading ? "Starting..." : "Start Quiz"}
+                {loading ? "Starting..." : quizType === "FACE" && faceTeamsLoading ? "Loading players..." : "Start Quiz"}
               </button>
             </div>
           </section>
@@ -1533,11 +1598,11 @@ export default function App() {
                 Question {currentIndex + 1} of {questions.length}
               </span>
               <span className="tag">
-                {currentQuestion.league} · {quizTypeLabel}
+                {currentQuestion.league} · {quizTypeLabel}{quizYear !== null ? ` · ${quizYear}` : ""}
               </span>
             </div>
             <div className="logo-frame">
-              <img
+              <QuizImage
                 src={currentQuestion.logoUrl}
                 alt={`${currentQuestion.league} ${quizImageAlt}`}
               />
@@ -1601,7 +1666,7 @@ export default function App() {
         {screen === "daily" && (
           <section className="card daily">
             <div className="daily__header">
-              <div><p className="eyebrow">{dailyRanked ? "Ranked challenge" : "Unranked challenge"} / {dailyDate}</p><h1>Who's the athlete?</h1></div>
+              <div><p className="eyebrow">{!leaderboardEnabled ? "Daily challenge" : dailyRanked ? "Ranked challenge" : "Unranked challenge"} / {dailyDate}</p><h1>Who's the athlete?</h1></div>
               <div className="daily__score"><span className="daily__score-label"><span className="status-dot" />Live score</span>
                 <strong>{dailyLiveScore.toLocaleString()}<small>pts</small></strong></div>
             </div>
@@ -1754,18 +1819,18 @@ export default function App() {
               score: dailySubmittedScore?.score ?? dailyFinalScore ?? 0,
               hintsUsed: dailySubmittedScore?.hintsRevealed ?? dailyHintsRevealed, totalHints: dailyTotalHints,
               elapsedSeconds: dailySubmittedScore?.elapsedSeconds ?? dailyElapsedSeconds,
-              ranked: dailyRanked, gaveUp: dailyGaveUp }} />
-            <div className="daily-submit">
+              ranked: leaderboardEnabled ? dailyRanked : undefined, gaveUp: dailyGaveUp }} />
+            {(dailyRanked || leaderboardEnabled) && <div className="daily-submit">
               {!dailyRanked ? <p className="supporting">Your result is unranked. Only challenges started while signed in count toward the leaderboard.</p>
-                : dailySubmittedScore ? <p className="message success">Saved to your daily history and leaderboard. This is your score for the day.</p>
+                : dailySubmittedScore ? <p className="message success">Saved to your daily history{leaderboardEnabled && " and leaderboard"}. This is your score for the day.</p>
                 : <><p className="supporting">Your attempt is complete. Retry saving if the connection was interrupted.</p>
                   <button className="primary-button" disabled={dailySubmissionLoading} onClick={submitDailyScore}>Retry saving score</button></>}
               {dailySubmissionError && <p className="message error" role="alert">{dailySubmissionError}</p>}
-            </div>
+            </div>}
             <div className="stack">
-              <button className="primary-button" disabled={dailySubmissionLoading} onClick={() => { setLeaderboardDate(dailyDate); setScreen("daily-leaderboard"); }}>
+              {leaderboardEnabled && <button className="primary-button" disabled={dailySubmissionLoading} onClick={() => { setLeaderboardDate(dailyDate); setScreen("daily-leaderboard"); }}>
                 View daily leaderboard
-              </button>
+              </button>}
               <button className="ghost-button" onClick={() => { resetDaily(); goHome(); }}>
                 Back Home
               </button>
@@ -1773,7 +1838,7 @@ export default function App() {
           </section>
         )}
 
-        {screen === "daily-leaderboard" && (
+        {leaderboardEnabled && screen === "daily-leaderboard" && (
           <section className="card leaderboard-page">
             <div className="page-heading"><div><p className="eyebrow">The daily standings</p>
             <h1>Every point counts<span className="accent">.</span></h1>
@@ -1792,6 +1857,7 @@ export default function App() {
           <section className="card hero">
             <p className="eyebrow">All done</p>
             <h1>Quiz complete</h1>
+            {quizYear !== null && <p className="supporting">{quizYear} face quiz</p>}
             <p className="supporting">
               You answered {correctCount} right, {incorrectCount} wrong, and{" "}
               {skippedCount} skipped. {hintedCount} hint
@@ -1868,7 +1934,7 @@ export default function App() {
                   </div>
                   <div className="review__content">
                     <div className="review__logo">
-                      <img src={result.logoUrl} alt={`${result.league} ${quizImageAlt}`} />
+                      <QuizImage src={result.logoUrl} alt={`${result.league} ${quizImageAlt}`} />
                     </div>
                     <div className="review__answers">
                       <div className="review__row">

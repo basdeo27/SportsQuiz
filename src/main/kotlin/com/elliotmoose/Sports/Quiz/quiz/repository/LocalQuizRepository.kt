@@ -1,5 +1,8 @@
 package com.elliotmoose.Sports.Quiz.quiz.repository
 
+import com.elliotmoose.Sports.Quiz.quiz.model.FaceSeasonOption
+import com.elliotmoose.Sports.Quiz.quiz.model.defaultRosterYear
+import com.elliotmoose.Sports.Quiz.quiz.InvalidQuizRequestException
 import com.elliotmoose.Sports.Quiz.quiz.model.League
 import com.elliotmoose.Sports.Quiz.quiz.model.Question
 import com.elliotmoose.Sports.Quiz.quiz.model.FaceEntry
@@ -20,13 +23,28 @@ import org.springframework.stereotype.Service
 class LocalQuizRepository(private val objectMapper: ObjectMapper) : QuestionRepository {
 
     private val teamsData: Map<League, List<TeamEntry>> by lazy { loadTeamsData() }
-    private val facesData: Map<League, List<FaceEntry>> by lazy { loadFacesData() }
+    private val seasons: List<FaceSeasonOption> by lazy {
+        ClassPathResource("data/faces/seasons.json").inputStream.use {
+            objectMapper.readValue(it, object : TypeReference<List<FaceSeasonOption>>() {})
+        }
+    }
+    private val facesByYear = java.util.concurrent.ConcurrentHashMap<Int, Map<League, List<FaceEntry>>>()
+
+    override fun getFaceSeasons(): List<FaceSeasonOption> = seasons.sortedByDescending { it.year }
+
+    private fun facesForYear(year: Int?): Map<League, List<FaceEntry>> {
+        val selectedYear = year ?: seasons.defaultRosterYear()
+        val season = seasons.singleOrNull { it.year == selectedYear }
+            ?: throw InvalidQuizRequestException("Face rosters are not available for year $selectedYear.")
+        return facesByYear.computeIfAbsent(season.year) { loadFacesData(season) }
+    }
 
     override fun getQuestions(
         leagues: Set<League>,
         type: QuizType,
         difficulty: QuizDifficulty,
-        teamIds: Set<String>
+        teamIds: Set<String>,
+        year: Int?
     ): List<Question> {
         return when (type) {
             QuizType.LOGO -> leagues.flatMap { league ->
@@ -42,6 +60,17 @@ class LocalQuizRepository(private val objectMapper: ObjectMapper) : QuestionRepo
                 }
             }
             QuizType.FACE -> {
+                val facesData = facesForYear(year)
+                if (leagues.any { it !in facesData }) {
+                    throw InvalidQuizRequestException("One or more selected leagues have no face rosters for this year.")
+                }
+                if (teamIds.isNotEmpty()) {
+                    val availableTeamIds = facesData.filterKeys { leagues.isEmpty() || it in leagues }
+                        .values.flatten().map { it.teamId }.toSet()
+                    if (!availableTeamIds.containsAll(teamIds)) {
+                        throw InvalidQuizRequestException("One or more selected teams have no face rosters for this year and leagues.")
+                    }
+                }
                 val includedLeagues = if (leagues.isEmpty() && teamIds.isNotEmpty()) {
                     facesData.keys
                 } else {
@@ -76,7 +105,8 @@ class LocalQuizRepository(private val objectMapper: ObjectMapper) : QuestionRepo
         }
     }
 
-    override fun getFaceTeamOptions(leagues: Set<League>): List<FaceTeamOption> {
+    override fun getFaceTeamOptions(leagues: Set<League>, year: Int?): List<FaceTeamOption> {
+        val facesData = facesForYear(year)
         val includedLeagues = if (leagues.isEmpty()) {
             facesData.keys
         } else {
@@ -92,7 +122,8 @@ class LocalQuizRepository(private val objectMapper: ObjectMapper) : QuestionRepo
                             teamId = teamKey.first,
                             teamName = teamKey.second,
                             league = league,
-                            playerCount = teamFaces.size
+                            playerCount = teamFaces.size,
+                            allStarCount = teamFaces.count { it.isAllStar }
                         )
                     }
             }
@@ -106,11 +137,12 @@ class LocalQuizRepository(private val objectMapper: ObjectMapper) : QuestionRepo
         }
     }
 
-    private fun loadFacesData(): Map<League, List<FaceEntry>> {
-        val supportedLeagues = listOf(League.NBA, League.NHL, League.MLB, League.NFL, League.EPL)
-        return supportedLeagues.associateWith { league ->
-            val resource = ClassPathResource("data/faces/${league.name.lowercase()}.json")
-            objectMapper.readValue(resource.inputStream, object : TypeReference<List<FaceEntry>>() {})
+    private fun loadFacesData(season: FaceSeasonOption): Map<League, List<FaceEntry>> {
+        return season.leagues.associateWith { league ->
+            val resource = ClassPathResource("data/faces/${season.directory}${league.name.lowercase()}.json")
+            resource.inputStream.use {
+                objectMapper.readValue(it, object : TypeReference<List<FaceEntry>>() {})
+            }
         }
     }
 }

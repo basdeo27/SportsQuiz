@@ -89,6 +89,11 @@ production explicitly with `--args='--spring.profiles.active=prod'`.
 
 ## Daily leaderboard and history
 
+Public standings are off by default. Set `QUIZ_DAILY_LEADERBOARD_ENABLED=true`
+and restart the backend to enable them. The frontend checks `/v0/daily/features`
+on page load. While disabled, `/v0/daily/leaderboard` returns 404. Signed-in
+attempts still save to personal history and can appear in standings if re-enabled.
+
 Daily scores are stored once per participant and challenge date. Member scores
 are saved automatically. Ranked play requires login before starting and permits
 one persisted attempt per account/day. Refreshing or restarting resumes that
@@ -189,3 +194,5 @@ no live deployment is performed by changing these files locally.
 
 
 We got our images from espn: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams
+
+Face quiz roster years and the 2026 collection workflow are documented in [docs/face-rosters.md](docs/face-rosters.md).

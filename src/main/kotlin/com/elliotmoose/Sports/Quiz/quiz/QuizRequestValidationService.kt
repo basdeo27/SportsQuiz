@@ -13,11 +13,14 @@ class QuizRequestValidationService(
         quizRequest: QuizRequest,
         availableQuestions: List<Question>
     ) {
+        if (quizRequest.type == QuizType.LOGO && quizRequest.year != null) {
+            throw InvalidQuizRequestException("Year selection is only supported for face quizzes.")
+        }
         validateSelection(quizRequest)
         validateDisabledLeagues(quizRequest.leagues, quizRequest.type)
         validateQuestionCount(quizRequest.numberOfQuestions)
         if (availableQuestions.size < quizRequest.numberOfQuestions) {
-            throw InvalidQuizRequestException("Not enough questions for the selected leagues.")
+            throw InvalidQuizRequestException("Only ${availableQuestions.size} players or teams are available for this selection. Choose fewer questions or broaden your selection.")
         }
     }
 

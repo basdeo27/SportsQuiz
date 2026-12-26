@@ -32,11 +32,15 @@ class QuizService(
     }
 
     fun createQuiz(quizRequest: QuizRequest): Quiz {
+        val rosterYear = if (quizRequest.type == QuizType.FACE) {
+            quizRequest.year ?: questionRepository.getFaceSeasons().defaultRosterYear()
+        } else null
         val availableQuestions = questionRepository.getQuestions(
             quizRequest.leagues,
             quizRequest.type,
             quizRequest.difficulty,
-            quizRequest.teamIds
+            quizRequest.teamIds,
+            rosterYear
         )
         requestValidationService.validateCreateQuizRequest(quizRequest, availableQuestions)
 
@@ -47,16 +51,22 @@ class QuizService(
             type = quizRequest.type,
             difficulty = quizRequest.difficulty,
             questions = quizQuestions,
-            accountId = quizRequest.accountId
+            accountId = quizRequest.accountId,
+            year = rosterYear
         )
         quizzes[quiz.id] = quiz
         attemptsByQuiz[quiz.id] = ConcurrentHashMap()
         return quiz
     }
 
-    fun getFaceTeamOptions(leagues: Set<League>): List<FaceTeamOption> {
+    fun getFaceTeamOptions(leagues: Set<League>, year: Int? = null): List<FaceTeamOption> {
         requestValidationService.validateFaceTeamOptionsRequest(leagues)
-        return questionRepository.getFaceTeamOptions(leagues)
+        return questionRepository.getFaceTeamOptions(leagues, year)
+    }
+
+    fun getFaceSeasons(): List<FaceSeasonOption> = questionRepository.getFaceSeasons().mapNotNull { season ->
+        val leagues = season.leagues.filter { it !in settings.disabledFaceLeagues }
+        if (leagues.isEmpty()) null else season.copy(leagues = leagues)
     }
 
     fun submitAnswer(answerRequest: AnswerRequest): AnswerResponse {
@@ -176,6 +186,7 @@ class QuizService(
             quizId = quiz.id,
             userId = quiz.accountId ?: SINGLE_USER_ID,
             quizType = quiz.type,
+            year = quiz.year,
             difficulty = quiz.difficulty,
             leagues = leagues,
             totalQuestions = summary.totalQuestions,

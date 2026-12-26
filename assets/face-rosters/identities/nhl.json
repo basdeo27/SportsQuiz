@@ -1,0 +1,2852 @@
+{
+  "league": "NHL",
+  "reviewedOn": "2026-12-24",
+  "verificationStandard": "Elite Prospects profile ID and indexed player portrait association. Portraits can be older. No direct image downloads or visual review.",
+  "entries": [
+    {
+      "player": {
+        "id": "ep-444997",
+        "name": "Judd Caulfield",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/14_caulfield%2C_judd_2018-10-01.jpg",
+        "answers": [
+          "Judd Caulfield",
+          "Caulfield"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Judd Caulfield",
+        "profileUrl": "https://www.eliteprospects.com/player/444997/judd-caulfield",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/444997/judd-caulfield",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/14_caulfield%2C_judd_2018-10-01.jpg",
+        "provider": "EliteProspects",
+        "providerId": "444997",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-485317",
+        "name": "Tyson Hinds",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/55-hinds%2C-tyson-%2818%29-ep.jpg",
+        "answers": [
+          "Tyson Hinds",
+          "Hinds"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Tyson Hinds",
+        "profileUrl": "https://www.eliteprospects.com/player/485317/tyson-hinds",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/485317/tyson-hinds",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/55-hinds%2C-tyson-%2818%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "485317",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-491564",
+        "name": "Tristan Luneau",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/8-luneau%2C-tristan-%2857%29-ep.jpg",
+        "answers": [
+          "Tristan Luneau",
+          "Luneau"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Tristan Luneau",
+        "profileUrl": "https://www.eliteprospects.com/player/491564/tristan-luneau",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/491564/tristan-luneau",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/8-luneau%2C-tristan-%2857%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "491564",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-650108",
+        "name": "Nico Myatovic",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/26-myatovic%2C-nico-%2827%29-ep.jpg",
+        "answers": [
+          "Nico Myatovic",
+          "Myatovic"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Nico Myatovic",
+        "profileUrl": "https://www.eliteprospects.com/player/650108/nico-myatovic",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/650108/nico-myatovic",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/26-myatovic%2C-nico-%2827%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "650108",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-619175",
+        "name": "Stian Solberg",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/stian-solberg-619175-20261124090301.webp",
+        "answers": [
+          "Stian Solberg",
+          "Solberg"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Stian Solberg",
+        "profileUrl": "https://www.eliteprospects.com/player/619175/stian-solberg",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/619175/stian-solberg",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/stian-solberg-619175-20261124090301.webp",
+        "provider": "EliteProspects",
+        "providerId": "619175",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-643681",
+        "name": "Anton Wahlberg",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/92-wahlberg%2C-anton-%2869%29-ep.webp",
+        "answers": [
+          "Anton Wahlberg",
+          "Wahlberg"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Anton Wahlberg",
+        "profileUrl": "https://www.eliteprospects.com/player/643681/anton-wahlberg",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/643681/anton-wahlberg",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/92-wahlberg%2C-anton-%2869%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "643681",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-476602",
+        "name": "Sebastian Cossa",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/33-cossa%2C-sebastian-%28451%29-ep.webp",
+        "answers": [
+          "Sebastian Cossa",
+          "Cossa"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Sebastian Cossa",
+        "profileUrl": "https://www.eliteprospects.com/player/476602/sebastian-cossa",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/476602/sebastian-cossa",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/33-cossa%2C-sebastian-%28451%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "476602",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-620321",
+        "name": "Artyom Duda",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/5-duda%2C-artyom-%2827%29-ep.webp",
+        "answers": [
+          "Artyom Duda",
+          "Artem Duda",
+          "Duda"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Artyom Duda",
+        "profileUrl": "https://www.eliteprospects.com/player/620321/artyom-duda",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/620321/artyom-duda",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/5-duda%2C-artyom-%2827%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "620321",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-364649",
+        "name": "Zac Jones",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/797b2-4aa7b7f8-794e-4225-afdd-71f6416cc2d5.jpg",
+        "answers": [
+          "Zac Jones",
+          "Jones"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Zac Jones",
+        "profileUrl": "https://www.eliteprospects.com/player/364649/zac-jones",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/364649/zac-jones",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/797b2-4aa7b7f8-794e-4225-afdd-71f6416cc2d5.jpg",
+        "provider": "EliteProspects",
+        "providerId": "364649",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-578989",
+        "name": "Maveric Lamoureux",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/65692-42b42d91-4593-4520-9a06-62fbbac12431.jpg",
+        "answers": [
+          "Maveric Lamoureux",
+          "Lamoureux"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Maveric Lamoureux",
+        "profileUrl": "https://www.eliteprospects.com/player/578989/maveric-lamoureux",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/578989/maveric-lamoureux",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/65692-42b42d91-4593-4520-9a06-62fbbac12431.jpg",
+        "provider": "EliteProspects",
+        "providerId": "578989",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-351230",
+        "name": "Ben McCartney",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/4723b2e5dd577908f3dd56db7f4148e7-cropped.jpeg",
+        "answers": [
+          "Ben McCartney",
+          "McCartney"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Ben McCartney",
+        "profileUrl": "https://www.eliteprospects.com/player/351230/ben-mccartney",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/351230/ben-mccartney",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/4723b2e5dd577908f3dd56db7f4148e7-cropped.jpeg",
+        "provider": "EliteProspects",
+        "providerId": "351230",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-502761",
+        "name": "Frederic Brunet",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/59-brunet%2C-frederic-%2879%29-ep.jpg",
+        "answers": [
+          "Frederic Brunet",
+          "Frédéric Brunet",
+          "Brunet"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Frédéric Brunet",
+        "profileUrl": "https://www.eliteprospects.com/player/502761/frederic-brunet",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/502761/frederic-brunet",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/59-brunet%2C-frederic-%2879%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "502761",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-300424",
+        "name": "Michael DiPietro",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/80-dipietro%2C-michael-%2843%29-ep.webp",
+        "answers": [
+          "Michael DiPietro",
+          "DiPietro"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Michael DiPietro",
+        "profileUrl": "https://www.eliteprospects.com/player/300424/michael-dipietro",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/300424/michael-dipietro",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/80-dipietro%2C-michael-%2843%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "300424",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-597747",
+        "name": "James Hagens",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/44-hagens-james-234-ep.webp",
+        "answers": [
+          "James Hagens",
+          "Hagens"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "James Hagens",
+        "profileUrl": "https://www.eliteprospects.com/player/597747/james-hagens",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/597747/james-hagens",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/44-hagens-james-234-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "597747",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-796075",
+        "name": "Konsta Helenius",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/94-helenius-konsta-16-ep.webp",
+        "answers": [
+          "Konsta Helenius",
+          "Helenius"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Konsta Helenius",
+        "profileUrl": "https://www.eliteprospects.com/player/796075/konsta-helenius",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/796075/konsta-helenius",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/94-helenius-konsta-16-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "796075",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-272304",
+        "name": "Zach Metsa",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/73-metsa%2C-zach-%285%29-ep.jpg",
+        "answers": [
+          "Zach Metsa",
+          "Metsa"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Zach Metsa",
+        "profileUrl": "https://www.eliteprospects.com/player/272304/zach-metsa",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/272304/zach-metsa",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/73-metsa%2C-zach-%285%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "272304",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-284027",
+        "name": "Jason Polin",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/d83c378621f023e476ed5953022aac26-cropped.webp",
+        "answers": [
+          "Jason Polin",
+          "Polin"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Jason Polin",
+        "profileUrl": "https://www.eliteprospects.com/player/284027/jason-polin",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/284027/jason-polin",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/d83c378621f023e476ed5953022aac26-cropped.webp",
+        "provider": "EliteProspects",
+        "providerId": "284027",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-535656",
+        "name": "Jonathan Castagna",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/18-castagna%2C-jonathan-%2820%29-epz.jpg",
+        "answers": [
+          "Jonathan Castagna",
+          "Castagna"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Jonathan Castagna",
+        "profileUrl": "https://www.eliteprospects.com/player/535656/jonathan-castagna",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/535656/jonathan-castagna",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/18-castagna%2C-jonathan-%2820%29-epz.jpg",
+        "provider": "EliteProspects",
+        "providerId": "535656",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-115148",
+        "name": "Andreas Englund",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/5-englund%2C-andreas-%2832%29-ep.webp",
+        "answers": [
+          "Andreas Englund",
+          "Englund"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Andreas Englund",
+        "profileUrl": "https://www.eliteprospects.com/player/115148/andreas-englund",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/115148/andreas-englund",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/5-englund%2C-andreas-%2832%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "115148",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-620335",
+        "name": "Aydar Suniev",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/61-suniev-aydar-101-ep.webp",
+        "answers": [
+          "Aydar Suniev",
+          "Suniev"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Aydar Suniev",
+        "profileUrl": "https://www.eliteprospects.com/player/620335/aydar-suniev",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/620335/aydar-suniev",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/61-suniev-aydar-101-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "620335",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-221525",
+        "name": "Juuso Välimäki",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/4-valimaki%2C-juuso-%2851%29-ep.webp",
+        "answers": [
+          "Juuso Välimäki",
+          "Juuso Valimaki",
+          "Välimäki",
+          "Valimaki"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Juuso Välimäki",
+        "profileUrl": "https://www.eliteprospects.com/player/221525/juuso-valimaki",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/221525/juuso-valimaki",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/4-valimaki%2C-juuso-%2851%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "221525",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-195762",
+        "name": "Dillon Boucher",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/bb261106bb057.webp",
+        "answers": [
+          "Dillon Boucher",
+          "Boucher"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Dillon Boucher",
+        "profileUrl": "https://www.eliteprospects.com/player/195762/dillon-boucher",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/195762/dillon-boucher",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/bb261106bb057.webp",
+        "provider": "EliteProspects",
+        "providerId": "195762",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-201741",
+        "name": "Drew Commesso",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/a30b8-98e4b82f-9350-45b6-b9e9-d815f960d02e.webp",
+        "answers": [
+          "Drew Commesso",
+          "Commesso"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Drew Commesso",
+        "profileUrl": "https://www.eliteprospects.com/player/201741/drew-commesso",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/201741/drew-commesso",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/a30b8-98e4b82f-9350-45b6-b9e9-d815f960d02e.webp",
+        "provider": "EliteProspects",
+        "providerId": "201741",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-689906",
+        "name": "Anton Frondell",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/16-frondell-anton-60-ep.webp",
+        "answers": [
+          "Anton Frondell",
+          "Frondell"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Anton Frondell",
+        "profileUrl": "https://www.eliteprospects.com/player/689906/anton-frondell",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/689906/anton-frondell",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/16-frondell-anton-60-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "689906",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-709028",
+        "name": "Roman Kantserov",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/80-kantserov-roman-88-ep.webp",
+        "answers": [
+          "Roman Kantserov",
+          "Kantserov"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Roman Kantserov",
+        "profileUrl": "https://www.eliteprospects.com/player/709028/roman-kantserov",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/709028/roman-kantserov",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/80-kantserov-roman-88-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "709028",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-516605",
+        "name": "Kevin Korchinski",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/14-korchinski-kevin-53-ep.webp",
+        "answers": [
+          "Kevin Korchinski",
+          "Korchinski"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Kevin Korchinski",
+        "profileUrl": "https://www.eliteprospects.com/player/516605/kevin-korchinski",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/516605/kevin-korchinski",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/14-korchinski-kevin-53-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "516605",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-479673",
+        "name": "T. J. Hughes",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/ec1f60dc146468ab843c9e02abf02f4c-cropped.jpeg",
+        "answers": [
+          "T. J. Hughes",
+          "T.J. Hughes",
+          "Hughes"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "T.J. Hughes",
+        "profileUrl": "https://www.eliteprospects.com/player/479673/t-j-hughes",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/479673/t-j-hughes",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/ec1f60dc146468ab843c9e02abf02f4c-cropped.jpeg",
+        "provider": "EliteProspects",
+        "providerId": "479673",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-651894",
+        "name": "Ilya Nabokov",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/ilya-nabokov-651894-20261126090541.webp",
+        "answers": [
+          "Ilya Nabokov",
+          "Nabokov"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Ilya Nabokov",
+        "profileUrl": "https://www.eliteprospects.com/player/651894/ilya-nabokov",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/651894/ilya-nabokov",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/ilya-nabokov-651894-20261126090541.webp",
+        "provider": "EliteProspects",
+        "providerId": "651894",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-525669",
+        "name": "Luca Del Bel Belluz",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/65-del-bel-belluz%2C-luca-%2851%29-ep.webp",
+        "answers": [
+          "Luca Del Bel Belluz",
+          "Belluz",
+          "Del Bel Belluz"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Luca Del Bel Belluz",
+        "profileUrl": "https://www.eliteprospects.com/player/525669/luca-del-bel-belluz",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/525669/luca-del-bel-belluz",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/65-del-bel-belluz%2C-luca-%2851%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "525669",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-470710",
+        "name": "Mikael Pyyhtiä",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/82-pyyhtia%2C-mikael-%2818%29-ep.webp",
+        "answers": [
+          "Mikael Pyyhtiä",
+          "Mikael Pyyhtia",
+          "Pyyhtiä",
+          "Pyyhtia"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Mikael Pyyhtiä",
+        "profileUrl": "https://www.eliteprospects.com/player/470710/mikael-pyyhtia",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/470710/mikael-pyyhtia",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/82-pyyhtia%2C-mikael-%2818%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "470710",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-498800",
+        "name": "Jack Williams",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/29-williams%2C-jack-%2867%29-ep.jpg",
+        "answers": [
+          "Jack Williams",
+          "Williams"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Jack Williams",
+        "profileUrl": "https://www.eliteprospects.com/player/498800/jack-williams",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/498800/jack-williams",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/29-williams%2C-jack-%2867%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "498800",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-87758",
+        "name": "Kyle Burroughs",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/7-burroughs%2C-kyle-%2824%29-ep.jpg",
+        "answers": [
+          "Kyle Burroughs",
+          "Burroughs"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Kyle Burroughs",
+        "profileUrl": "https://www.eliteprospects.com/player/87758/kyle-burroughs",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/87758/kyle-burroughs",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/7-burroughs%2C-kyle-%2824%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "87758",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-570748",
+        "name": "Dylan Hryckowian",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/11-hryckowian%2C-dylan-%281%29-ep.webp",
+        "answers": [
+          "Dylan Hryckowian",
+          "Hryckowian"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Dylan Hryckowian",
+        "profileUrl": "https://www.eliteprospects.com/player/570748/dylan-hryckowian",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/570748/dylan-hryckowian",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/11-hryckowian%2C-dylan-%281%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "570748",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-538928",
+        "name": "Matthew Seminoff",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/13---matthew-seminoff-kam-111822-%2856%29.jpg",
+        "answers": [
+          "Matthew Seminoff",
+          "Seminoff"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Matthew Seminoff",
+        "profileUrl": "https://www.eliteprospects.com/player/538928/matthew-seminoff",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/538928/matthew-seminoff",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/13---matthew-seminoff-kam-111822-%2856%29.jpg",
+        "provider": "EliteProspects",
+        "providerId": "538928",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-619176",
+        "name": "Michael Brandsegg-Nygård",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/28-brandsegg-nygard%2C-michael-%2814%29-ep.webp",
+        "answers": [
+          "Michael Brandsegg-Nygård",
+          "Michael Brandsegg-Nygard",
+          "Brandsegg-Nygård",
+          "Brandsegg-Nygard"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Michael Brandsegg-Nygård",
+        "profileUrl": "https://www.eliteprospects.com/player/619176/michael-brandsegg-nygard",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/619176/michael-brandsegg-nygard",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/28-brandsegg-nygard%2C-michael-%2814%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "619176",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-562426",
+        "name": "Nate Danielson",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/bb231006bb164.webp",
+        "answers": [
+          "Nate Danielson",
+          "Danielson"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Nate Danielson",
+        "profileUrl": "https://www.eliteprospects.com/player/562426/nate-danielson",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/562426/nate-danielson",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/bb231006bb164.webp",
+        "provider": "EliteProspects",
+        "providerId": "562426",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-97620",
+        "name": "Sheldon Dries",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/15-dries%2C-sheldon-%288%29-ep.jpg",
+        "answers": [
+          "Sheldon Dries",
+          "Dries"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Sheldon Dries",
+        "profileUrl": "https://www.eliteprospects.com/player/97620/sheldon-dries",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/97620/sheldon-dries",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/15-dries%2C-sheldon-%288%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "97620",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-701870",
+        "name": "Anton Johansson",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/anton-johansson-701870-20261011.webp",
+        "answers": [
+          "Anton Johansson",
+          "Johansson"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Anton Johansson",
+        "profileUrl": "https://www.eliteprospects.com/player/701870/anton-johansson",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/701870/anton-johansson",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/anton-johansson-701870-20261011.webp",
+        "provider": "EliteProspects",
+        "providerId": "701870",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-482190",
+        "name": "William Wallinder",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/54-wallinder%2C-william-%2820%29-ep.webp",
+        "answers": [
+          "William Wallinder",
+          "Wallinder"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "William Wallinder",
+        "profileUrl": "https://www.eliteprospects.com/player/482190/william-wallinder",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/482190/william-wallinder",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/54-wallinder%2C-william-%2820%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "482190",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-273622",
+        "name": "Alex Formenton",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/c6e9e736cd4f0506305bb30dbe7e221e-cropped.jpeg",
+        "answers": [
+          "Alex Formenton",
+          "Formenton"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Alex Formenton",
+        "profileUrl": "https://www.eliteprospects.com/player/273622/alex-formenton",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/273622/alex-formenton",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/c6e9e736cd4f0506305bb30dbe7e221e-cropped.jpeg",
+        "provider": "EliteProspects",
+        "providerId": "273622",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-276555",
+        "name": "Devon Levi",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/bb261008bb091-2.webp",
+        "answers": [
+          "Devon Levi",
+          "Levi"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Devon Levi",
+        "profileUrl": "https://www.eliteprospects.com/player/276555/devon-levi",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/276555/devon-levi",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/bb261008bb091-2.webp",
+        "provider": "EliteProspects",
+        "providerId": "276555",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-201769",
+        "name": "Owen Michaels",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/f28f7-ebc87c5e-d03e-466d-8be4-426e41cfb9e3.jpg",
+        "answers": [
+          "Owen Michaels",
+          "Michaels"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Owen Michaels",
+        "profileUrl": "https://www.eliteprospects.com/player/201769/owen-michaels",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/201769/owen-michaels",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/f28f7-ebc87c5e-d03e-466d-8be4-426e41cfb9e3.jpg",
+        "provider": "EliteProspects",
+        "providerId": "201769",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-151711",
+        "name": "Bokondji Imama",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/14-imama-bokondji-118-ep.webp",
+        "answers": [
+          "Bokondji Imama",
+          "Imama"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Bokondji Imama",
+        "profileUrl": "https://www.eliteprospects.com/player/151711/bokondji-imama",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/151711/bokondji-imama",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/14-imama-bokondji-118-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "151711",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-292067",
+        "name": "Martin Chromiak",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/_wra0757.webp",
+        "answers": [
+          "Martin Chromiak",
+          "Chromiak"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Martin Chromiak",
+        "profileUrl": "https://www.eliteprospects.com/player/292067/martin-chromiak",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/292067/martin-chromiak",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/_wra0757.webp",
+        "provider": "EliteProspects",
+        "providerId": "292067",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-15372",
+        "name": "Erik Gustafsson",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/64-gustafson-erik-37-ep.webp",
+        "answers": [
+          "Erik Gustafsson",
+          "Gustafsson"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Erik Gustafsson",
+        "profileUrl": "https://www.eliteprospects.com/player/15372/erik-gustafsson",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/15372/erik-gustafsson",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/64-gustafson-erik-37-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "15372",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-350001",
+        "name": "Andre Lee",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/47-lee-andre-13-ep.webp",
+        "answers": [
+          "Andre Lee",
+          "Lee"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Andre Lee",
+        "profileUrl": "https://www.eliteprospects.com/player/350001/andre-lee",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/350001/andre-lee",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/47-lee-andre-13-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "350001",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-192301",
+        "name": "Dylan Gambrell",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/18-gambrell%2C-dylan-%282%29-ep.jpg",
+        "answers": [
+          "Dylan Gambrell",
+          "Gambrell"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Dylan Gambrell",
+        "profileUrl": "https://www.eliteprospects.com/player/192301/dylan-gambrell",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/192301/dylan-gambrell",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/18-gambrell%2C-dylan-%282%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "192301",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-574619",
+        "name": "Viking Gustafsson Nyberg",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/39os.webp",
+        "answers": [
+          "Viking Gustafsson Nyberg",
+          "Nyberg",
+          "Gustafsson Nyberg"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Viking Gustafsson Nyberg",
+        "profileUrl": "https://www.eliteprospects.com/player/574619/viking-gustafsson-nyberg",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/574619/viking-gustafsson-nyberg",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/39os.webp",
+        "provider": "EliteProspects",
+        "providerId": "574619",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-291904",
+        "name": "Matt Kiersted",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/3-kiersted%2C-matt-%2812%29.jpg",
+        "answers": [
+          "Matt Kiersted",
+          "Kiersted"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Matt Kiersted",
+        "profileUrl": "https://www.eliteprospects.com/player/291904/matt-kiersted",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/291904/matt-kiersted",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/3-kiersted%2C-matt-%2812%29.jpg",
+        "provider": "EliteProspects",
+        "providerId": "291904",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-559551",
+        "name": "David Spacek",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/30y.webp",
+        "answers": [
+          "David Spacek",
+          "Spacek"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "David Spacek",
+        "profileUrl": "https://www.eliteprospects.com/player/559551/david-spacek",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/559551/david-spacek",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/30y.webp",
+        "provider": "EliteProspects",
+        "providerId": "559551",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-647942",
+        "name": "Owen Beck",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/62-beck%2C-owen-%2847%29-ep.webp",
+        "answers": [
+          "Owen Beck",
+          "Beck"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Owen Beck",
+        "profileUrl": "https://www.eliteprospects.com/player/647942/owen-beck",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/647942/owen-beck",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/62-beck%2C-owen-%2847%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "647942",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-703646",
+        "name": "David Reinbacher",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/64-reinbacher-david-182-ep.webp",
+        "answers": [
+          "David Reinbacher",
+          "Reinbacher"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "David Reinbacher",
+        "profileUrl": "https://www.eliteprospects.com/player/703646/david-reinbacher",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/703646/david-reinbacher",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/64-reinbacher-david-182-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "703646",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-592160",
+        "name": "Vitali Pinchuk",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/01b94-5097d6b3-a406-4e01-89f4-357934658b9d.webp",
+        "answers": [
+          "Vitali Pinchuk",
+          "Pinchuk"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Vitali Pinchuk",
+        "profileUrl": "https://www.eliteprospects.com/player/592160/vitali-pinchuk",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/592160/vitali-pinchuk",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/01b94-5097d6b3-a406-4e01-89f4-357934658b9d.webp",
+        "provider": "EliteProspects",
+        "providerId": "592160",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-425657",
+        "name": "William Trudeau",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/_wrb9877.jpg",
+        "answers": [
+          "William Trudeau",
+          "Trudeau"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "William Trudeau",
+        "profileUrl": "https://www.eliteprospects.com/player/425657/william-trudeau",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/425657/william-trudeau",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/_wrb9877.jpg",
+        "provider": "EliteProspects",
+        "providerId": "425657",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-640282",
+        "name": "Amadeus Lombardi",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/78-lombardi%2C-amadeus-%2831%29-ep.webp",
+        "answers": [
+          "Amadeus Lombardi",
+          "Lombardi"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Amadeus Lombardi",
+        "profileUrl": "https://www.eliteprospects.com/player/640282/amadeus-lombardi",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/640282/amadeus-lombardi",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/78-lombardi%2C-amadeus-%2831%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "640282",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-835541",
+        "name": "Anton Silayev",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/f2c05598a189461161ff6735d7428b82-cropped.webp",
+        "answers": [
+          "Anton Silayev",
+          "Silayev"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Anton Silayev",
+        "profileUrl": "https://www.eliteprospects.com/player/835541/anton-silayev",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/835541/anton-silayev",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/f2c05598a189461161ff6735d7428b82-cropped.webp",
+        "provider": "EliteProspects",
+        "providerId": "835541",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-557184",
+        "name": "Topias Vilén",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/38-vilen%2C-topias-%2844%29-ep.webp",
+        "answers": [
+          "Topias Vilén",
+          "Topias Vilen",
+          "Vilén",
+          "Vilen"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Topias Vilén",
+        "profileUrl": "https://www.eliteprospects.com/player/557184/topias-vilen",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/557184/topias-vilen",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/38-vilen%2C-topias-%2844%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "557184",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-296327",
+        "name": "Mitchell Chaffee",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/41-chaffee%2C-mitchell-%286%29-ep.jpg",
+        "answers": [
+          "Mitchell Chaffee",
+          "Chaffee"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Mitchell Chaffee",
+        "profileUrl": "https://www.eliteprospects.com/player/296327/mitchell-chaffee",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/296327/mitchell-chaffee",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/41-chaffee%2C-mitchell-%286%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "296327",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-769966",
+        "name": "Victor Eklund",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/victor-eklund-769966-20261106.webp",
+        "answers": [
+          "Victor Eklund",
+          "Eklund"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Victor Eklund",
+        "profileUrl": "https://www.eliteprospects.com/player/769966/victor-eklund",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/769966/victor-eklund",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/victor-eklund-769966-20261106.webp",
+        "provider": "EliteProspects",
+        "providerId": "769966",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-147720",
+        "name": "Pierre Engvall",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/18-engvall%2C-pierre-%2811%29-ep.webp",
+        "answers": [
+          "Pierre Engvall",
+          "Engvall"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Pierre Engvall",
+        "profileUrl": "https://www.eliteprospects.com/player/147720/pierre-engvall",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/147720/pierre-engvall",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/18-engvall%2C-pierre-%2811%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "147720",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-630047",
+        "name": "Quinn Finley",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/10-finley%2C-quinn-%2843%29-ep.webp",
+        "answers": [
+          "Quinn Finley",
+          "Finley"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Quinn Finley",
+        "profileUrl": "https://www.eliteprospects.com/player/630047/quinn-finley",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/630047/quinn-finley",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/10-finley%2C-quinn-%2843%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "630047",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-711887",
+        "name": "Joshua Kotai",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/56bfa-5726f523-92f0-4b38-8659-ffd1625d0faa.webp",
+        "answers": [
+          "Joshua Kotai",
+          "Kotai"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Joshua Kotai",
+        "profileUrl": "https://www.eliteprospects.com/player/711887/joshua-kotai",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/711887/joshua-kotai",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/56bfa-5726f523-92f0-4b38-8659-ffd1625d0faa.webp",
+        "provider": "EliteProspects",
+        "providerId": "711887",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-201481",
+        "name": "Marc Del Gaizo",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/2-del-gaizo%2C-marc-%287%29.jpg",
+        "answers": [
+          "Marc Del Gaizo",
+          "Gaizo",
+          "Del Gaizo"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Marc Del Gaizo",
+        "profileUrl": "https://www.eliteprospects.com/player/201481/marc-del-gaizo",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/201481/marc-del-gaizo",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/2-del-gaizo%2C-marc-%287%29.jpg",
+        "provider": "EliteProspects",
+        "providerId": "201481",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-512166",
+        "name": "Noah Laba",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/42-laba%2C-noah-%2850%29-ep.jpg",
+        "answers": [
+          "Noah Laba",
+          "Laba"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Noah Laba",
+        "profileUrl": "https://www.eliteprospects.com/player/512166/noah-laba",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/512166/noah-laba",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/42-laba%2C-noah-%2850%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "512166",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-201892",
+        "name": "Scott Morrow",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/60-morrow-scott-88-ep.webp",
+        "answers": [
+          "Scott Morrow",
+          "Morrow"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Scott Morrow",
+        "profileUrl": "https://www.eliteprospects.com/player/201892/scott-morrow",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/201892/scott-morrow",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/60-morrow-scott-88-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "201892",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-876994",
+        "name": "Alberts Šmits",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/bb261003bb027.webp",
+        "answers": [
+          "Alberts Šmits",
+          "Alberts Smits",
+          "Šmits",
+          "Smits"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Alberts Šmits",
+        "profileUrl": "https://www.eliteprospects.com/player/876994/alberts-%C5%A0mits",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/876994/alberts-%C5%A0mits",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/bb261003bb027.webp",
+        "provider": "EliteProspects",
+        "providerId": "876994",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-188193",
+        "name": "Hayden Hodgson",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/ep_ss_29_hodgson%2C_hayden.jpg",
+        "answers": [
+          "Hayden Hodgson",
+          "Hodgson"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Hayden Hodgson",
+        "profileUrl": "https://www.eliteprospects.com/player/188193/hayden-hodgson",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/188193/hayden-hodgson",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/ep_ss_29_hodgson%2C_hayden.jpg",
+        "provider": "EliteProspects",
+        "providerId": "188193",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-526085",
+        "name": "Jackson Parsons",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/32-parsons%2C-jackson-%2825%29-ep.webp",
+        "answers": [
+          "Jackson Parsons",
+          "Parsons"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Jackson Parsons",
+        "profileUrl": "https://www.eliteprospects.com/player/526085/jackson-parsons",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/526085/jackson-parsons",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/32-parsons%2C-jackson-%2825%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "526085",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-418531",
+        "name": "Philip Tomasino",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/53-tomasino%2C-philip-%2811%29-ep.jpg",
+        "answers": [
+          "Philip Tomasino",
+          "Tomasino"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Philip Tomasino",
+        "profileUrl": "https://www.eliteprospects.com/player/418531/philip-tomasino",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/418531/philip-tomasino",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/53-tomasino%2C-philip-%2811%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "418531",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-590255",
+        "name": "Oliver Bonk",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/bb260415bb015.webp",
+        "answers": [
+          "Oliver Bonk",
+          "Bonk"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Oliver Bonk",
+        "profileUrl": "https://www.eliteprospects.com/player/590255/oliver-bonk",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/590255/oliver-bonk",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/bb260415bb015.webp",
+        "provider": "EliteProspects",
+        "providerId": "590255",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-559522",
+        "name": "David Jiříček",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/792ea-bd44b5b2-6b5d-4fc6-9dcb-c0b0946f98af.webp",
+        "answers": [
+          "David Jiříček",
+          "David Jiricek",
+          "Jiříček",
+          "Jiricek"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "David Jiříček",
+        "profileUrl": "https://www.eliteprospects.com/player/559522/david-ji%C5%99icek",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/559522/david-ji%C5%99icek",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/792ea-bd44b5b2-6b5d-4fc6-9dcb-c0b0946f98af.webp",
+        "provider": "EliteProspects",
+        "providerId": "559522",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-566424",
+        "name": "Cole Knuble",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/22-knuble%2C-cole-%2828%29-ep.jpg",
+        "answers": [
+          "Cole Knuble",
+          "Knuble"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Cole Knuble",
+        "profileUrl": "https://www.eliteprospects.com/player/566424/cole-knuble",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/566424/cole-knuble",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/22-knuble%2C-cole-%2828%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "566424",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-568347",
+        "name": "Aleksei Kolosov",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/35-kolosov%2C-aleksei-%2835%29-ep.webp",
+        "answers": [
+          "Aleksei Kolosov",
+          "Kolosov"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Aleksei Kolosov",
+        "profileUrl": "https://www.eliteprospects.com/player/568347/aleksei-kolosov",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/568347/aleksei-kolosov",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/35-kolosov%2C-aleksei-%2835%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "568347",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-726243",
+        "name": "Porter Martone",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/22-martone%2C-porter-%2869%29-ep.webp",
+        "answers": [
+          "Porter Martone",
+          "Martone"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Porter Martone",
+        "profileUrl": "https://www.eliteprospects.com/player/726243/porter-martone",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/726243/porter-martone",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/22-martone%2C-porter-%2869%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "726243",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-406413",
+        "name": "Atley Calvert",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/23---atley-calvert-mjw-113022-%283%29.jpg",
+        "answers": [
+          "Atley Calvert",
+          "Calvert"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Atley Calvert",
+        "profileUrl": "https://www.eliteprospects.com/player/406413/atley-calvert",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/406413/atley-calvert",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/23---atley-calvert-mjw-113022-%283%29.jpg",
+        "provider": "EliteProspects",
+        "providerId": "406413",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-707283",
+        "name": "Sergei Murashov",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/1-murashov-sergei-64-ep.webp",
+        "answers": [
+          "Sergei Murashov",
+          "Murashov"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Sergei Murashov",
+        "profileUrl": "https://www.eliteprospects.com/player/707283/sergei-murashov",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/707283/sergei-murashov",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/1-murashov-sergei-64-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "707283",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-646097",
+        "name": "Bill Zonnon",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/23-zonnon-bill-11-ep.webp",
+        "answers": [
+          "Bill Zonnon",
+          "Zonnon"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Bill Zonnon",
+        "profileUrl": "https://www.eliteprospects.com/player/646097/bill-zonnon",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/646097/bill-zonnon",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/23-zonnon-bill-11-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "646097",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-529803",
+        "name": "Luca Cagnoni",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/73---luca-cagnoni-por-111023-%2844%29.jpg",
+        "answers": [
+          "Luca Cagnoni",
+          "Cagnoni"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Luca Cagnoni",
+        "profileUrl": "https://www.eliteprospects.com/player/529803/luca-cagnoni",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/529803/luca-cagnoni",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/73---luca-cagnoni-por-111023-%2844%29.jpg",
+        "provider": "EliteProspects",
+        "providerId": "529803",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-11109",
+        "name": "Logan Couture",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/2c627-2338f5ab-aeef-4301-9fba-355eafb1645e.webp",
+        "answers": [
+          "Logan Couture",
+          "Couture"
+        ],
+        "isAllStar": true
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Logan Couture",
+        "profileUrl": "https://www.eliteprospects.com/player/11109/logan-couture",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/11109/logan-couture",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/2c627-2338f5ab-aeef-4301-9fba-355eafb1645e.webp",
+        "provider": "EliteProspects",
+        "providerId": "11109",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed",
+        "eligibilitySourceUrl": "https://en.wikipedia.org/wiki/2012_National_Hockey_League_All-Star_Game"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-603638",
+        "name": "Cameron Lund",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/11-lund%2C-cam-%2836%29-ep.webp",
+        "answers": [
+          "Cameron Lund",
+          "Lund"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Cameron Lund",
+        "profileUrl": "https://www.eliteprospects.com/player/603638/cameron-lund",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/603638/cameron-lund",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/11-lund%2C-cam-%2836%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "603638",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-689912",
+        "name": "Ivar Stenberg",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/img_7909.webp",
+        "answers": [
+          "Ivar Stenberg",
+          "Stenberg"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Ivar Stenberg",
+        "profileUrl": "https://www.eliteprospects.com/player/689912/ivar-stenberg",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/689912/ivar-stenberg",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/img_7909.webp",
+        "provider": "EliteProspects",
+        "providerId": "689912",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-565465",
+        "name": "Jagger Firkus",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/27---jagger-firkus-mjw-113022-%2851%29.webp",
+        "answers": [
+          "Jagger Firkus",
+          "Firkus"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Jagger Firkus",
+        "profileUrl": "https://www.eliteprospects.com/player/565465/jagger-firkus",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/565465/jagger-firkus",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/27---jagger-firkus-mjw-113022-%2851%29.webp",
+        "provider": "EliteProspects",
+        "providerId": "565465",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-729161",
+        "name": "Oscar Fisker Mølgaard",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/78-fisker-mogaard%2C-oscar-%28292%29-ep.webp",
+        "answers": [
+          "Oscar Fisker Mølgaard",
+          "Oscar Fisker Molgaard",
+          "Mølgaard",
+          "Molgaard"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Oscar Fisker Mølgaard",
+        "profileUrl": "https://www.eliteprospects.com/player/729161/oscar-fisker-molgaard",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/729161/oscar-fisker-molgaard",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/78-fisker-mogaard%2C-oscar-%28292%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "729161",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-530727",
+        "name": "Ville Ottavainen",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/4-ottavainen%2C-ville-%2814%29-fep.webp",
+        "answers": [
+          "Ville Ottavainen",
+          "Ottavainen"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Ville Ottavainen",
+        "profileUrl": "https://www.eliteprospects.com/player/530727/ville-ottavainen",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/530727/ville-ottavainen",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/4-ottavainen%2C-ville-%2814%29-fep.webp",
+        "provider": "EliteProspects",
+        "providerId": "530727",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-157256",
+        "name": "Dillon Dubé",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/29-dube%2C-dillon-%287%29-ep.jpg",
+        "answers": [
+          "Dillon Dubé",
+          "Dillon Dube",
+          "Dubé",
+          "Dube"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Dillon Dubé",
+        "profileUrl": "https://www.eliteprospects.com/player/157256/dillon-dube",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/157256/dillon-dube",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/29-dube%2C-dillon-%287%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "157256",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-640621",
+        "name": "Aleksanteri Kaskimäki",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/sm6.webp",
+        "answers": [
+          "Aleksanteri Kaskimäki",
+          "Aleksanteri Kaskimaki",
+          "Kaskimäki",
+          "Kaskimaki"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Aleksanteri Kaskimäki",
+        "profileUrl": "https://www.eliteprospects.com/player/640621/aleksanteri-kaskimaki",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/640621/aleksanteri-kaskimaki",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/sm6.webp",
+        "provider": "EliteProspects",
+        "providerId": "640621",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-255979",
+        "name": "Charle-Edouard D'Astous",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/51-d-astous%2C-charle-edouard-%2836%29-ep.jpg",
+        "answers": [
+          "Charle-Edouard D'Astous",
+          "Charle-Édouard D'Astous",
+          "D'Astous"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Charle-Édouard D'Astous",
+        "profileUrl": "https://www.eliteprospects.com/player/255979/charle-edouard-d-astous",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/255979/charle-edouard-d-astous",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/51-d-astous%2C-charle-edouard-%2836%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "255979",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-571034",
+        "name": "Conor Geekie",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/14-geekie%2C-conor-%2827%29-ep.jpg",
+        "answers": [
+          "Conor Geekie",
+          "Geekie"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Conor Geekie",
+        "profileUrl": "https://www.eliteprospects.com/player/571034/conor-geekie",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/571034/conor-geekie",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/14-geekie%2C-conor-%2827%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "571034",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-911102",
+        "name": "Sam O'Reilly",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/bb261118bb032.webp",
+        "answers": [
+          "Sam O'Reilly",
+          "O'Reilly"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Sam O'Reilly",
+        "profileUrl": "https://www.eliteprospects.com/player/911102/sam-o-reilly",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/911102/sam-o-reilly",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/bb261118bb032.webp",
+        "provider": "EliteProspects",
+        "providerId": "911102",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-265409",
+        "name": "Mads Søgaard",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/mads_soegaard.webp",
+        "answers": [
+          "Mads Søgaard",
+          "Mads Sogaard",
+          "Søgaard",
+          "Sogaard"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Mads Søgaard",
+        "profileUrl": "https://www.eliteprospects.com/player/265409/mads-sogaard",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/265409/mads-sogaard",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/mads_soegaard.webp",
+        "provider": "EliteProspects",
+        "providerId": "265409",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-296187",
+        "name": "Lucas Mercuri",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/d915d2897089835dbd47de8511c02688-cropped.jpeg",
+        "answers": [
+          "Lucas Mercuri",
+          "Mercuri"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Lucas Mercuri",
+        "profileUrl": "https://www.eliteprospects.com/player/296187/lucas-mercuri",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/296187/lucas-mercuri",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/d915d2897089835dbd47de8511c02688-cropped.jpeg",
+        "provider": "EliteProspects",
+        "providerId": "296187",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-880423",
+        "name": "Ben Danford",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/bb260920bb114.webp",
+        "answers": [
+          "Ben Danford",
+          "Danford"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Ben Danford",
+        "profileUrl": "https://www.eliteprospects.com/player/880423/ben-danford",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/880423/ben-danford",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/bb260920bb114.webp",
+        "provider": "EliteProspects",
+        "providerId": "880423",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-576982",
+        "name": "Gavin McKenna",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/mckenna%2C-gavin.webp",
+        "answers": [
+          "Gavin McKenna",
+          "McKenna"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Gavin McKenna",
+        "profileUrl": "https://www.eliteprospects.com/player/576982/gavin-mckenna",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/576982/gavin-mckenna",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/mckenna%2C-gavin.webp",
+        "provider": "EliteProspects",
+        "providerId": "576982",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-56311",
+        "name": "Dakota Mermis",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/36-mermis%2C-dakota-%2832%29-ep.jpg",
+        "answers": [
+          "Dakota Mermis",
+          "Mermis"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Dakota Mermis",
+        "profileUrl": "https://www.eliteprospects.com/player/56311/dakota-mermis",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/56311/dakota-mermis",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/36-mermis%2C-dakota-%2832%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "56311",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-254623",
+        "name": "Marshall Rifai",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/83-rifai%2C-marshall-%2815%29-ep.jpg",
+        "answers": [
+          "Marshall Rifai",
+          "Rifai"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Marshall Rifai",
+        "profileUrl": "https://www.eliteprospects.com/player/254623/marshall-rifai",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/254623/marshall-rifai",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/83-rifai%2C-marshall-%2815%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "254623",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-285385",
+        "name": "Cade Webber",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/31f00-4acb7b16-cba9-41d8-a86b-6ea9eac9886a.webp",
+        "answers": [
+          "Cade Webber",
+          "Webber"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Cade Webber",
+        "profileUrl": "https://www.eliteprospects.com/player/285385/cade-webber",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/285385/cade-webber",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/31f00-4acb7b16-cba9-41d8-a86b-6ea9eac9886a.webp",
+        "provider": "EliteProspects",
+        "providerId": "285385",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-290353",
+        "name": "Arshdeep Bains",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/13-bains%2C-arshdeep-%283%29-ep.jpg",
+        "answers": [
+          "Arshdeep Bains",
+          "Bains"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Arshdeep Bains",
+        "profileUrl": "https://www.eliteprospects.com/player/290353/arshdeep-bains",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/290353/arshdeep-bains",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/13-bains%2C-arshdeep-%283%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "290353",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-213397",
+        "name": "Guillaume Brisebois",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/13578685d21ff3212183d642629c424a-cropped.webp",
+        "answers": [
+          "Guillaume Brisebois",
+          "Brisebois"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Guillaume Brisebois",
+        "profileUrl": "https://www.eliteprospects.com/player/213397/guillaume-brisebois",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/213397/guillaume-brisebois",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/13578685d21ff3212183d642629c424a-cropped.webp",
+        "provider": "EliteProspects",
+        "providerId": "213397",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-299556",
+        "name": "Cameron Crotty",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/52.jpg",
+        "answers": [
+          "Cameron Crotty",
+          "Crotty"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Cameron Crotty",
+        "profileUrl": "https://www.eliteprospects.com/player/299556/cameron-crotty",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/299556/cameron-crotty",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/52.jpg",
+        "provider": "EliteProspects",
+        "providerId": "299556",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-699365",
+        "name": "Kirill Kudryavtsev",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/29-kudryavtsev%2C-kirill-%2847%29-epaa.webp",
+        "answers": [
+          "Kirill Kudryavtsev",
+          "Kudryavtsev"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Kirill Kudryavtsev",
+        "profileUrl": "https://www.eliteprospects.com/player/699365/kirill-kudryavtsev",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/699365/kirill-kudryavtsev",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/29-kudryavtsev%2C-kirill-%2847%29-epaa.webp",
+        "provider": "EliteProspects",
+        "providerId": "699365",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-649220",
+        "name": "Jonathan Lekkerimäki",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/f7b0e-588ad590-357f-423e-962f-2ce082439dbd.webp",
+        "answers": [
+          "Jonathan Lekkerimäki",
+          "Jonathan Lekkerimaki",
+          "Lekkerimäki",
+          "Lekkerimaki"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Jonathan Lekkerimäki",
+        "profileUrl": "https://www.eliteprospects.com/player/649220/jonathan-lekkerimaki",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/649220/jonathan-lekkerimaki",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/f7b0e-588ad590-357f-423e-962f-2ce082439dbd.webp",
+        "provider": "EliteProspects",
+        "providerId": "649220",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-499423",
+        "name": "Leevi Meriläinen",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/leevimarilainencanucks.webp",
+        "answers": [
+          "Leevi Meriläinen",
+          "Leevi Merilainen",
+          "Meriläinen",
+          "Merilainen"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Leevi Meriläinen",
+        "profileUrl": "https://www.eliteprospects.com/player/499423/leevi-merilainen",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/499423/leevi-merilainen",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/leevimarilainencanucks.webp",
+        "provider": "EliteProspects",
+        "providerId": "499423",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-475179",
+        "name": "Ty Mueller",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/ty_mueller.jpeg",
+        "answers": [
+          "Ty Mueller",
+          "Mueller"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Ty Mueller",
+        "profileUrl": "https://www.eliteprospects.com/player/475179/ty-mueller",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/475179/ty-mueller",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/ty_mueller.jpeg",
+        "provider": "EliteProspects",
+        "providerId": "475179",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-282350",
+        "name": "Chase Wouters",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/44-wouters%2C-chase-%2813%29-ep.jpg",
+        "answers": [
+          "Chase Wouters",
+          "Wouters"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Chase Wouters",
+        "profileUrl": "https://www.eliteprospects.com/player/282350/chase-wouters",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/282350/chase-wouters",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/44-wouters%2C-chase-%2813%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "282350",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-582646",
+        "name": "Braeden Bowman",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/42-bowman-braeden-5-ep.webp",
+        "answers": [
+          "Braeden Bowman",
+          "Bowman"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Braeden Bowman",
+        "profileUrl": "https://www.eliteprospects.com/player/582646/braeden-bowman",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/582646/braeden-bowman",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/42-bowman-braeden-5-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "582646",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-247901",
+        "name": "Dylan Coghlan",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/bb260521bb103.jpg",
+        "answers": [
+          "Dylan Coghlan",
+          "Coghlan"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Dylan Coghlan",
+        "profileUrl": "https://www.eliteprospects.com/player/247901/dylan-coghlan",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/247901/dylan-coghlan",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/bb260521bb103.jpg",
+        "provider": "EliteProspects",
+        "providerId": "247901",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-597781",
+        "name": "Trevor Connelly",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/24-connelly-trevor-4-ep.webp",
+        "answers": [
+          "Trevor Connelly",
+          "Connelly"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Trevor Connelly",
+        "profileUrl": "https://www.eliteprospects.com/player/597781/trevor-connelly",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/597781/trevor-connelly",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/24-connelly-trevor-4-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "597781",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-335712",
+        "name": "Raphaël Lavoie",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/36-lavoie%2C-raphael-%2867%29-ep.webp",
+        "answers": [
+          "Raphaël Lavoie",
+          "Raphael Lavoie",
+          "Lavoie"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Raphaël Lavoie",
+        "profileUrl": "https://www.eliteprospects.com/player/335712/raphael-lavoie",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/335712/raphael-lavoie",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/36-lavoie%2C-raphael-%2867%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "335712",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-220099",
+        "name": "Jonas Røndbjerg",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/5f8c5-62e981b4-748a-4a4a-adc5-41f152838eeb.webp",
+        "answers": [
+          "Jonas Røndbjerg",
+          "Jonas Rondbjerg",
+          "Røndbjerg",
+          "Rondbjerg"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Jonas Røndbjerg",
+        "profileUrl": "https://www.eliteprospects.com/player/220099/jonas-rondbjerg",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/220099/jonas-rondbjerg",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/5f8c5-62e981b4-748a-4a4a-adc5-41f152838eeb.webp",
+        "provider": "EliteProspects",
+        "providerId": "220099",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-505754",
+        "name": "Kai Uchacz",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/19---kai-uchacz-rd-110823-%28246%29.jpg",
+        "answers": [
+          "Kai Uchacz",
+          "Uchacz"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Kai Uchacz",
+        "profileUrl": "https://www.eliteprospects.com/player/505754/kai-uchacz",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/505754/kai-uchacz",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/19---kai-uchacz-rd-110823-%28246%29.jpg",
+        "provider": "EliteProspects",
+        "providerId": "505754",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-597819",
+        "name": "Cole Hutson",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/bb260319bb145.webp",
+        "answers": [
+          "Cole Hutson",
+          "Hutson"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Cole Hutson",
+        "profileUrl": "https://www.eliteprospects.com/player/597819/cole-hutson",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/597819/cole-hutson",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/bb260319bb145.webp",
+        "provider": "EliteProspects",
+        "providerId": "597819",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-949987",
+        "name": "Ilya Protas",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/bb261017zj053.webp",
+        "answers": [
+          "Ilya Protas",
+          "Protas"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Ilya Protas",
+        "profileUrl": "https://www.eliteprospects.com/player/949987/ilya-protas",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/949987/ilya-protas",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/bb261017zj053.webp",
+        "provider": "EliteProspects",
+        "providerId": "949987",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-391046",
+        "name": "Tyrel Bauer",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/tyrel-bauer-391046-20261028.webp",
+        "answers": [
+          "Tyrel Bauer",
+          "Bauer"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Tyrel Bauer",
+        "profileUrl": "https://www.eliteprospects.com/player/391046/tyrel-bauer",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/391046/tyrel-bauer",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/tyrel-bauer-391046-20261028.webp",
+        "provider": "EliteProspects",
+        "providerId": "391046",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-954359",
+        "name": "Viggo Björck",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/bb261023bb162.webp",
+        "answers": [
+          "Viggo Björck",
+          "Viggo Bjorck",
+          "Björck",
+          "Bjorck"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Viggo Björck",
+        "profileUrl": "https://www.eliteprospects.com/player/954359/viggo-bjorck",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/954359/viggo-bjorck",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/bb261023bb162.webp",
+        "provider": "EliteProspects",
+        "providerId": "954359",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-359000",
+        "name": "Nico Daws",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/50-daws%2C-nico-%2835%29-ep.webp",
+        "answers": [
+          "Nico Daws",
+          "Daws"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Nico Daws",
+        "profileUrl": "https://www.eliteprospects.com/player/359000/nico-daws",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/359000/nico-daws",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/50-daws%2C-nico-%2835%29-ep.webp",
+        "provider": "EliteProspects",
+        "providerId": "359000",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-445218",
+        "name": "Henry Thrun",
+        "headshotUrl": "https://files.eliteprospects.com/layout/players/3-thrun%2C-henry-%2846%29-ep.jpg",
+        "answers": [
+          "Henry Thrun",
+          "Thrun"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Henry Thrun",
+        "profileUrl": "https://www.eliteprospects.com/player/445218/henry-thrun",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/445218/henry-thrun",
+        "observedImageUrl": "https://files.eliteprospects.com/layout/players/3-thrun%2C-henry-%2846%29-ep.jpg",
+        "provider": "EliteProspects",
+        "providerId": "445218",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "ep-565757",
+        "name": "Brayden Yager",
+        "headshotUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/29---brayden-yager-mj-110224.-%2894%29.webp",
+        "answers": [
+          "Brayden Yager",
+          "Yager"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-24",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Brayden Yager",
+        "profileUrl": "https://www.eliteprospects.com/player/565757/brayden-yager",
+        "imageSourceUrl": "https://www.eliteprospects.com/player/565757/brayden-yager",
+        "observedImageUrl": "https://dmo80yt5fpxz.cloudfront.net/players/medium/29---brayden-yager-mj-110224.-%2894%29.webp",
+        "provider": "EliteProspects",
+        "providerId": "565757",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    }
+  ]
+}

@@ -27,7 +27,8 @@ class DynamoQuizRepository(
         leagues: Set<League>,
         type: QuizType,
         difficulty: QuizDifficulty,
-        teamIds: Set<String>
+        teamIds: Set<String>,
+        year: Int?
     ): List<Question> {
         require(type == QuizType.LOGO) {
             "FACE quizzes are only supported with local question storage."
@@ -37,7 +38,7 @@ class DynamoQuizRepository(
         }
     }
 
-    override fun getFaceTeamOptions(leagues: Set<League>): List<FaceTeamOption> {
+    override fun getFaceTeamOptions(leagues: Set<League>, year: Int?): List<FaceTeamOption> {
         return emptyList()
     }
 

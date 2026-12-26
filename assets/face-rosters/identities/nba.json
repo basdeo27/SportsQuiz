@@ -1,0 +1,2232 @@
+{
+  "league": "NBA",
+  "reviewedOn": "2026-12-25",
+  "verificationStandard": "NBA.com player profile, labelled headshot and matching NBA ID. Live image availability and visual review pending.",
+  "entries": [
+    {
+      "player": {
+        "id": "nba-1643572",
+        "name": "Rafael Castro",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643572.png",
+        "answers": [
+          "Rafael Castro",
+          "Castro"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Rafael Castro",
+        "profileUrl": "https://www.nba.com/player/1643572/rafael-castro",
+        "imageSourceUrl": "https://www.nba.com/player/1643572/rafael-castro",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643572.png",
+        "provider": "NBA",
+        "providerId": "1643572",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643544",
+        "name": "Zuby Ejiofor",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643544.png",
+        "answers": [
+          "Zuby Ejiofor",
+          "Ejiofor"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Zuby Ejiofor",
+        "profileUrl": "https://www.nba.com/player/1643544/zuby-ejiofor",
+        "imageSourceUrl": "https://www.nba.com/player/1643544/zuby-ejiofor",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643544.png",
+        "provider": "NBA",
+        "providerId": "1643544",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643412",
+        "name": "Kingston Flemings",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643412.png",
+        "answers": [
+          "Kingston Flemings",
+          "Flemings"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Kingston Flemings",
+        "profileUrl": "https://www.nba.com/player/1643412/kingston-flemings",
+        "imageSourceUrl": "https://www.nba.com/player/1643412/kingston-flemings",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643412.png",
+        "provider": "NBA",
+        "providerId": "1643412",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643539",
+        "name": "Henri Veesaar",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643539.png",
+        "answers": [
+          "Henri Veesaar",
+          "Veesaar"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Henri Veesaar",
+        "profileUrl": "https://www.nba.com/player/1643539/henri-veesaar",
+        "imageSourceUrl": "https://www.nba.com/player/1643539/henri-veesaar",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643539.png",
+        "provider": "NBA",
+        "providerId": "1643539",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643416",
+        "name": "Chris Cenac Jr.",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643416.png",
+        "answers": [
+          "Chris Cenac Jr.",
+          "Chris Cenac",
+          "Cenac"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Chris Cenac Jr.",
+        "profileUrl": "https://www.nba.com/player/1643416/chris-cenac-jr",
+        "imageSourceUrl": "https://www.nba.com/player/1643416/chris-cenac-jr",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643416.png",
+        "provider": "NBA",
+        "providerId": "1643416",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1641759",
+        "name": "Dillon Mitchell",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641759.png",
+        "answers": [
+          "Dillon Mitchell",
+          "Mitchell"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Dillon Mitchell",
+        "profileUrl": "https://www.nba.com/player/1641759/dillon-mitchell",
+        "imageSourceUrl": "https://www.nba.com/player/1641759/dillon-mitchell",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641759.png",
+        "provider": "NBA",
+        "providerId": "1641759",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643548",
+        "name": "Tyler Bilodeau",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643548.png",
+        "answers": [
+          "Tyler Bilodeau",
+          "Bilodeau"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Tyler Bilodeau",
+        "profileUrl": "https://www.nba.com/player/1643548/tyler-bilodeau",
+        "imageSourceUrl": "https://www.nba.com/player/1643548/tyler-bilodeau",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643548.png",
+        "provider": "NBA",
+        "providerId": "1643548",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643414",
+        "name": "Mikel Brown Jr.",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643414.png",
+        "answers": [
+          "Mikel Brown Jr.",
+          "Mikel Brown",
+          "Brown"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Mikel Brown Jr.",
+        "profileUrl": "https://www.nba.com/player/1643414/mikel-brown-jr",
+        "imageSourceUrl": "https://www.nba.com/player/1643414/mikel-brown-jr",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643414.png",
+        "provider": "NBA",
+        "providerId": "1643414",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643538",
+        "name": "Joshua Jefferson",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643538.png",
+        "answers": [
+          "Joshua Jefferson",
+          "Jefferson"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Joshua Jefferson",
+        "profileUrl": "https://www.nba.com/player/1643538/joshua-jefferson",
+        "imageSourceUrl": "https://www.nba.com/player/1643538/joshua-jefferson",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643538.png",
+        "provider": "NBA",
+        "providerId": "1643538",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1641761",
+        "name": "Grant Nelson",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641761.png",
+        "answers": [
+          "Grant Nelson",
+          "Nelson"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Grant Nelson",
+        "profileUrl": "https://www.nba.com/player/1641761/grant-nelson",
+        "imageSourceUrl": "https://www.nba.com/player/1641761/grant-nelson",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641761.png",
+        "provider": "NBA",
+        "providerId": "1641761",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1642369",
+        "name": "Michael Ajayi",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642369.png",
+        "answers": [
+          "Michael Ajayi",
+          "Ajayi"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Michael Ajayi",
+        "profileUrl": "https://www.nba.com/player/1642369/michael-ajayi",
+        "imageSourceUrl": "https://www.nba.com/player/1642369/michael-ajayi",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642369.png",
+        "provider": "NBA",
+        "providerId": "1642369",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643515",
+        "name": "Christian Anderson",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643515.png",
+        "answers": [
+          "Christian Anderson",
+          "Christian Anderson Jr.",
+          "Anderson"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Christian Anderson",
+        "profileUrl": "https://www.nba.com/player/1643515/christian-anderson",
+        "imageSourceUrl": "https://www.nba.com/player/1643515/christian-anderson",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643515.png",
+        "provider": "NBA",
+        "providerId": "1643515",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643573",
+        "name": "Kylan Boswell",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643573.png",
+        "answers": [
+          "Kylan Boswell",
+          "Boswell"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Kylan Boswell",
+        "profileUrl": "https://www.nba.com/player/1643573/kylan-boswell",
+        "imageSourceUrl": "https://www.nba.com/player/1643573/kylan-boswell",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643573.png",
+        "provider": "NBA",
+        "providerId": "1643573",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643419",
+        "name": "Hannes Steinbach",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643419.png",
+        "answers": [
+          "Hannes Steinbach",
+          "Steinbach"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Hannes Steinbach",
+        "profileUrl": "https://www.nba.com/player/1643419/hannes-steinbach",
+        "imageSourceUrl": "https://www.nba.com/player/1643419/hannes-steinbach",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643419.png",
+        "provider": "NBA",
+        "providerId": "1643419",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643591",
+        "name": "Tobe Awaka",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643591.png",
+        "answers": [
+          "Tobe Awaka",
+          "Awaka"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Tobe Awaka",
+        "profileUrl": "https://www.nba.com/player/1643591/tobe-awaka",
+        "imageSourceUrl": "https://www.nba.com/player/1643591/tobe-awaka",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643591.png",
+        "provider": "NBA",
+        "providerId": "1643591",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1641809",
+        "name": "Drew Peterson",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641809.png",
+        "answers": [
+          "Drew Peterson",
+          "Peterson"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Drew Peterson",
+        "profileUrl": "https://www.nba.com/player/1641809/drew-peterson/",
+        "imageSourceUrl": "https://www.nba.com/player/1641809/drew-peterson/",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641809.png",
+        "provider": "NBA",
+        "providerId": "1641809",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643637",
+        "name": "Jaylin Sellers",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643637.png",
+        "answers": [
+          "Jaylin Sellers",
+          "Sellers"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Jaylin Sellers",
+        "profileUrl": "https://www.nba.com/player/1643637/jaylin-sellers",
+        "imageSourceUrl": "https://www.nba.com/player/1643637/jaylin-sellers",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643637.png",
+        "provider": "NBA",
+        "providerId": "1643637",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643517",
+        "name": "Dailyn Swain",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643517.png",
+        "answers": [
+          "Dailyn Swain",
+          "Swain"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Dailyn Swain",
+        "profileUrl": "https://www.nba.com/player/1643517/dailyn-swain",
+        "imageSourceUrl": "https://www.nba.com/player/1643517/dailyn-swain",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643517.png",
+        "provider": "NBA",
+        "providerId": "1643517",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643410",
+        "name": "Caleb Wilson",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643410.png",
+        "answers": [
+          "Caleb Wilson",
+          "Wilson"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Caleb Wilson",
+        "profileUrl": "https://www.nba.com/player/1643410/caleb-wilson",
+        "imageSourceUrl": "https://www.nba.com/player/1643410/caleb-wilson",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643410.png",
+        "provider": "NBA",
+        "providerId": "1643410",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643113",
+        "name": "Zack Austin",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643113.png",
+        "answers": [
+          "Zack Austin",
+          "Austin"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Zack Austin",
+        "profileUrl": "https://www.nba.com/player/1643113/zack-austin",
+        "imageSourceUrl": "https://www.nba.com/player/1643113/zack-austin",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643113.png",
+        "provider": "NBA",
+        "providerId": "1643113",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1631215",
+        "name": "Khalifa Diop",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631215.png",
+        "answers": [
+          "Khalifa Diop",
+          "Diop"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Khalifa Diop",
+        "profileUrl": "https://www.nba.com/player/1631215/khalifa-diop",
+        "imageSourceUrl": "https://www.nba.com/player/1631215/khalifa-diop",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631215.png",
+        "provider": "NBA",
+        "providerId": "1631215",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1626209",
+        "name": "Mario Hezonja",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626209.png",
+        "answers": [
+          "Mario Hezonja",
+          "Hezonja"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Mario Hezonja",
+        "profileUrl": "https://www.nba.com/player/1626209/mario-hezonja",
+        "imageSourceUrl": "https://www.nba.com/player/1626209/mario-hezonja",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626209.png",
+        "provider": "NBA",
+        "providerId": "1626209",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1641807",
+        "name": "Norchad Omier",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641807.png",
+        "answers": [
+          "Norchad Omier",
+          "Omier"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Norchad Omier",
+        "profileUrl": "https://www.nba.com/player/1641807/norchad-omier",
+        "imageSourceUrl": "https://www.nba.com/player/1641807/norchad-omier",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641807.png",
+        "provider": "NBA",
+        "providerId": "1641807",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643509",
+        "name": "Meleek Thomas",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643509.png",
+        "answers": [
+          "Meleek Thomas",
+          "Thomas"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Meleek Thomas",
+        "profileUrl": "https://www.nba.com/player/1643509/meleek-thomas",
+        "imageSourceUrl": "https://www.nba.com/player/1643509/meleek-thomas",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643509.png",
+        "provider": "NBA",
+        "providerId": "1643509",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643640",
+        "name": "Ernest Udeh Jr.",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643640.png",
+        "answers": [
+          "Ernest Udeh Jr.",
+          "Ernest Udeh",
+          "Udeh"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Ernest Udeh Jr.",
+        "profileUrl": "https://www.nba.com/player/1643640/ernest-udeh-jr",
+        "imageSourceUrl": "https://www.nba.com/player/1643640/ernest-udeh-jr",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643640.png",
+        "provider": "NBA",
+        "providerId": "1643640",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1641844",
+        "name": "Tarik Biberović",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641844.png",
+        "answers": [
+          "Tarik Biberović",
+          "Biberović",
+          "Tarik Biberovic",
+          "Biberovic"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Tarik Biberović",
+        "profileUrl": "https://www.nba.com/player/1641844/tarik-biberovic",
+        "imageSourceUrl": "https://www.nba.com/player/1641844/tarik-biberovic",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641844.png",
+        "provider": "NBA",
+        "providerId": "1641844",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643547",
+        "name": "Sergio de Larrea",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643547.png",
+        "answers": [
+          "Sergio de Larrea",
+          "Larrea",
+          "de Larrea"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Sergio de Larrea",
+        "profileUrl": "https://www.nba.com/player/1643547/sergio-de-larrea",
+        "imageSourceUrl": "https://www.nba.com/player/1643547/sergio-de-larrea",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643547.png",
+        "provider": "NBA",
+        "providerId": "1643547",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643516",
+        "name": "Morez Johnson Jr.",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643516.png",
+        "answers": [
+          "Morez Johnson Jr.",
+          "Morez Johnson",
+          "Johnson"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Morez Johnson Jr.",
+        "profileUrl": "https://www.nba.com/player/1643516/morez-johnson-jr",
+        "imageSourceUrl": "https://www.nba.com/player/1643516/morez-johnson-jr",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643516.png",
+        "provider": "NBA",
+        "providerId": "1643516",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643588",
+        "name": "Tobi Lawal",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643588.png",
+        "answers": [
+          "Tobi Lawal",
+          "Lawal"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Tobi Lawal",
+        "profileUrl": "https://www.nba.com/player/1643588/tobi-lawal",
+        "imageSourceUrl": "https://www.nba.com/player/1643588/tobi-lawal",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643588.png",
+        "provider": "NBA",
+        "providerId": "1643588",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1642350",
+        "name": "Trevon Brazile",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642350.png",
+        "answers": [
+          "Trevon Brazile",
+          "Brazile"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Trevon Brazile",
+        "profileUrl": "https://www.nba.com/player/1642350/trevon-brazile",
+        "imageSourceUrl": "https://www.nba.com/player/1642350/trevon-brazile",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642350.png",
+        "provider": "NBA",
+        "providerId": "1642350",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643813",
+        "name": "Alpha Diallo",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643813.png",
+        "answers": [
+          "Alpha Diallo",
+          "Diallo"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Alpha Diallo",
+        "profileUrl": "https://www.nba.com/player/1643813/alpha-diallo",
+        "imageSourceUrl": "https://www.nba.com/player/1643813/alpha-diallo",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643813.png",
+        "provider": "NBA",
+        "providerId": "1643813",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643624",
+        "name": "Bryce Hopkins",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643624.png",
+        "answers": [
+          "Bryce Hopkins",
+          "Hopkins"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Bryce Hopkins",
+        "profileUrl": "https://www.nba.com/player/1643624/bryce-hopkins",
+        "imageSourceUrl": "https://www.nba.com/player/1643624/bryce-hopkins",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643624.png",
+        "provider": "NBA",
+        "providerId": "1643624",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643536",
+        "name": "Ebuka Okorie",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643536.png",
+        "answers": [
+          "Ebuka Okorie",
+          "Okorie"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Ebuka Okorie",
+        "profileUrl": "https://www.nba.com/player/1643536/ebuka-okorie",
+        "imageSourceUrl": "https://www.nba.com/player/1643536/ebuka-okorie",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643536.png",
+        "provider": "NBA",
+        "providerId": "1643536",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1642391",
+        "name": "Ugonna Onyenso",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642391.png",
+        "answers": [
+          "Ugonna Onyenso",
+          "Onyenso"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Ugonna Onyenso",
+        "profileUrl": "https://www.nba.com/player/1642391/ugonna-onyenso",
+        "imageSourceUrl": "https://www.nba.com/player/1642391/ugonna-onyenso",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642391.png",
+        "provider": "NBA",
+        "providerId": "1642391",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643633",
+        "name": "Graham Ike",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643633.png",
+        "answers": [
+          "Graham Ike",
+          "Ike"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Graham Ike",
+        "profileUrl": "https://www.nba.com/player/1643633/graham-ike",
+        "imageSourceUrl": "https://www.nba.com/player/1643633/graham-ike",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643633.png",
+        "provider": "NBA",
+        "providerId": "1643633",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1642865",
+        "name": "Yaxel Lendeborg",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642865.png",
+        "answers": [
+          "Yaxel Lendeborg",
+          "Lendeborg"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Yaxel Lendeborg",
+        "profileUrl": "https://www.nba.com/player/1642865/yaxel-lendeborg",
+        "imageSourceUrl": "https://www.nba.com/player/1642865/yaxel-lendeborg",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642865.png",
+        "provider": "NBA",
+        "providerId": "1642865",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1627777",
+        "name": "Georges Niang",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627777.png",
+        "answers": [
+          "Georges Niang",
+          "Niang"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Georges Niang",
+        "profileUrl": "https://www.nba.com/player/1627777/georges-niang",
+        "imageSourceUrl": "https://www.nba.com/player/1627777/georges-niang",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627777.png",
+        "provider": "NBA",
+        "providerId": "1627777",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643595",
+        "name": "Quadir Copeland",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643595.png",
+        "answers": [
+          "Quadir Copeland",
+          "Copeland"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Quadir Copeland",
+        "profileUrl": "https://www.nba.com/player/1643595/quadir-copeland",
+        "imageSourceUrl": "https://www.nba.com/player/1643595/quadir-copeland",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643595.png",
+        "provider": "NBA",
+        "providerId": "1643595",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643570",
+        "name": "Bruce Thornton",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643570.png",
+        "answers": [
+          "Bruce Thornton",
+          "Thornton"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Bruce Thornton",
+        "profileUrl": "https://www.nba.com/player/1643570/bruce-thornton",
+        "imageSourceUrl": "https://www.nba.com/player/1643570/bruce-thornton",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643570.png",
+        "provider": "NBA",
+        "providerId": "1643570",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643552",
+        "name": "Braden Smith",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643552.png",
+        "answers": [
+          "Braden Smith",
+          "Smith"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Braden Smith",
+        "profileUrl": "https://www.nba.com/player/1643552/braden-smith",
+        "imageSourceUrl": "https://www.nba.com/player/1643552/braden-smith",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643552.png",
+        "provider": "NBA",
+        "providerId": "1643552",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643568",
+        "name": "Nick Martinelli",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643568.png",
+        "answers": [
+          "Nick Martinelli",
+          "Martinelli"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Nick Martinelli",
+        "profileUrl": "https://www.nba.com/player/1643568/nick-martinelli",
+        "imageSourceUrl": "https://www.nba.com/player/1643568/nick-martinelli",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643568.png",
+        "provider": "NBA",
+        "providerId": "1643568",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1642394",
+        "name": "Baba Miller",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642394.png",
+        "answers": [
+          "Baba Miller",
+          "Miller"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Baba Miller",
+        "profileUrl": "https://www.nba.com/player/1642394/baba-miller",
+        "imageSourceUrl": "https://www.nba.com/player/1642394/baba-miller",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642394.png",
+        "provider": "NBA",
+        "providerId": "1642394",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643413",
+        "name": "Keaton Wagler",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643413.png",
+        "answers": [
+          "Keaton Wagler",
+          "Wagler"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Keaton Wagler",
+        "profileUrl": "https://www.nba.com/player/1643413/keaton-wagler",
+        "imageSourceUrl": "https://www.nba.com/player/1643413/keaton-wagler",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643413.png",
+        "provider": "NBA",
+        "providerId": "1643413",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643418",
+        "name": "Cameron Carr",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643418.png",
+        "answers": [
+          "Cameron Carr",
+          "Carr"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Cameron Carr",
+        "profileUrl": "https://www.nba.com/player/1643418/cameron-carr",
+        "imageSourceUrl": "https://www.nba.com/player/1643418/cameron-carr",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643418.png",
+        "provider": "NBA",
+        "providerId": "1643418",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643721",
+        "name": "Carson Cooper",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643721.png",
+        "answers": [
+          "Carson Cooper",
+          "Cooper"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Carson Cooper",
+        "profileUrl": "https://www.nba.com/player/1643721/carson-cooper",
+        "imageSourceUrl": "https://www.nba.com/player/1643721/carson-cooper",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643721.png",
+        "provider": "NBA",
+        "providerId": "1643721",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1641751",
+        "name": "Arthur Kaluma",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641751.png",
+        "answers": [
+          "Arthur Kaluma",
+          "Kaluma"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Arthur Kaluma",
+        "profileUrl": "https://www.nba.com/player/1641751/arthur-kaluma",
+        "imageSourceUrl": "https://www.nba.com/player/1641751/arthur-kaluma",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641751.png",
+        "provider": "NBA",
+        "providerId": "1641751",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643409",
+        "name": "Cameron Boozer",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643409.png",
+        "answers": [
+          "Cameron Boozer",
+          "Boozer"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Cameron Boozer",
+        "profileUrl": "https://www.nba.com/player/1643409/cameron-boozer",
+        "imageSourceUrl": "https://www.nba.com/player/1643409/cameron-boozer",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643409.png",
+        "provider": "NBA",
+        "providerId": "1643409",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643510",
+        "name": "Karim López",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643510.png",
+        "answers": [
+          "Karim López",
+          "López",
+          "Karim Lopez",
+          "Lopez"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Karim López",
+        "profileUrl": "https://www.nba.com/player/1643510/karim-lopez",
+        "imageSourceUrl": "https://www.nba.com/player/1643510/karim-lopez",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643510.png",
+        "provider": "NBA",
+        "providerId": "1643510",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643563",
+        "name": "Richie Saunders",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643563.png",
+        "answers": [
+          "Richie Saunders",
+          "Saunders"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Richie Saunders",
+        "profileUrl": "https://www.nba.com/player/1643563/richie-saunders",
+        "imageSourceUrl": "https://www.nba.com/player/1643563/richie-saunders",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643563.png",
+        "provider": "NBA",
+        "providerId": "1643563",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643553",
+        "name": "Ryan Conwell",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643553.png",
+        "answers": [
+          "Ryan Conwell",
+          "Conwell"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Ryan Conwell",
+        "profileUrl": "https://www.nba.com/player/1643553/ryan-conwell",
+        "imageSourceUrl": "https://www.nba.com/player/1643553/ryan-conwell",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643553.png",
+        "provider": "NBA",
+        "providerId": "1643553",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643621",
+        "name": "Tre Donaldson",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643621.png",
+        "answers": [
+          "Tre Donaldson",
+          "Donaldson"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Tre Donaldson",
+        "profileUrl": "https://www.nba.com/player/1643621/tre-donaldson",
+        "imageSourceUrl": "https://www.nba.com/player/1643621/tre-donaldson",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643621.png",
+        "provider": "NBA",
+        "providerId": "1643621",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643417",
+        "name": "Nate Ament",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643417.png",
+        "answers": [
+          "Nate Ament",
+          "Ament"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Nate Ament",
+        "profileUrl": "https://www.nba.com/player/1643417/nate-ament",
+        "imageSourceUrl": "https://www.nba.com/player/1643417/nate-ament",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643417.png",
+        "provider": "NBA",
+        "providerId": "1643417",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643415",
+        "name": "Brayden Burries",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643415.png",
+        "answers": [
+          "Brayden Burries",
+          "Burries"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Brayden Burries",
+        "profileUrl": "https://www.nba.com/player/1643415/brayden-burries",
+        "imageSourceUrl": "https://www.nba.com/player/1643415/brayden-burries",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643415.png",
+        "provider": "NBA",
+        "providerId": "1643415",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1642881",
+        "name": "Bogoljub Marković",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642881.png",
+        "answers": [
+          "Bogoljub Marković",
+          "Marković",
+          "Bogoljub Markovic",
+          "Markovic"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Bogoljub Marković",
+        "profileUrl": "https://www.nba.com/player/1642881/bogoljub-markovic",
+        "imageSourceUrl": "https://www.nba.com/player/1642881/bogoljub-markovic",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642881.png",
+        "provider": "NBA",
+        "providerId": "1642881",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1642912",
+        "name": "Isaiah Evans",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642912.png",
+        "answers": [
+          "Isaiah Evans",
+          "Evans"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Isaiah Evans",
+        "profileUrl": "https://www.nba.com/player/1642912/isaiah-evans",
+        "imageSourceUrl": "https://www.nba.com/player/1642912/isaiah-evans",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642912.png",
+        "provider": "NBA",
+        "providerId": "1642912",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1626168",
+        "name": "Trey Lyles",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626168.png",
+        "answers": [
+          "Trey Lyles",
+          "Lyles"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Trey Lyles",
+        "profileUrl": "https://www.nba.com/player/1626168/trey-lyles",
+        "imageSourceUrl": "https://www.nba.com/player/1626168/trey-lyles",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626168.png",
+        "provider": "NBA",
+        "providerId": "1626168",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643738",
+        "name": "Malik Dia",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643738.png",
+        "answers": [
+          "Malik Dia",
+          "Dia"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Malik Dia",
+        "profileUrl": "https://www.nba.com/player/1643738/malik-dia",
+        "imageSourceUrl": "https://www.nba.com/player/1643738/malik-dia",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643738.png",
+        "provider": "NBA",
+        "providerId": "1643738",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643555",
+        "name": "Jaron Pierre Jr.",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643555.png",
+        "answers": [
+          "Jaron Pierre Jr.",
+          "Jaron Pierre",
+          "Pierre"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Jaron Pierre Jr.",
+        "profileUrl": "https://www.nba.com/player/1643555/jaron-pierre-jr",
+        "imageSourceUrl": "https://www.nba.com/player/1643555/jaron-pierre-jr",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643555.png",
+        "provider": "NBA",
+        "providerId": "1643555",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1642882",
+        "name": "Julian Reese",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642882.png",
+        "answers": [
+          "Julian Reese",
+          "Reese"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Julian Reese",
+        "profileUrl": "https://www.nba.com/player/1642882/julian-reese",
+        "imageSourceUrl": "https://www.nba.com/player/1642882/julian-reese",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642882.png",
+        "provider": "NBA",
+        "providerId": "1642882",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643022",
+        "name": "Jaden Akins",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643022.png",
+        "answers": [
+          "Jaden Akins",
+          "Akins"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Jaden Akins",
+        "profileUrl": "https://www.nba.com/player/1643022/jaden-akins",
+        "imageSourceUrl": "https://www.nba.com/player/1643022/jaden-akins",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643022.png",
+        "provider": "NBA",
+        "providerId": "1643022",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643589",
+        "name": "Tyler Nickel",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643589.png",
+        "answers": [
+          "Tyler Nickel",
+          "Nickel"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Tyler Nickel",
+        "profileUrl": "https://www.nba.com/player/1643589/tyler-nickel",
+        "imageSourceUrl": "https://www.nba.com/player/1643589/tyler-nickel",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643589.png",
+        "provider": "NBA",
+        "providerId": "1643589",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1630164",
+        "name": "James Wiseman",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630164.png",
+        "answers": [
+          "James Wiseman",
+          "Wiseman"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "James Wiseman",
+        "profileUrl": "https://www.nba.com/player/1630164/james-wiseman",
+        "imageSourceUrl": "https://www.nba.com/player/1630164/james-wiseman",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630164.png",
+        "provider": "NBA",
+        "providerId": "1630164",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643717",
+        "name": "Josh Dix",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643717.png",
+        "answers": [
+          "Josh Dix",
+          "Dix"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Josh Dix",
+        "profileUrl": "https://www.nba.com/player/1643717/josh-dix",
+        "imageSourceUrl": "https://www.nba.com/player/1643717/josh-dix",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643717.png",
+        "provider": "NBA",
+        "providerId": "1643717",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643530",
+        "name": "Aday Mara",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643530.png",
+        "answers": [
+          "Aday Mara",
+          "Mara"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Aday Mara",
+        "profileUrl": "https://www.nba.com/player/1643530/aday-mara",
+        "imageSourceUrl": "https://www.nba.com/player/1643530/aday-mara",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643530.png",
+        "provider": "NBA",
+        "providerId": "1643530",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1642892",
+        "name": "Bennett Stirtz",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642892.png",
+        "answers": [
+          "Bennett Stirtz",
+          "Stirtz"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Bennett Stirtz",
+        "profileUrl": "https://www.nba.com/player/1642892/bennett-stirtz",
+        "imageSourceUrl": "https://www.nba.com/player/1642892/bennett-stirtz",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642892.png",
+        "provider": "NBA",
+        "providerId": "1642892",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643593",
+        "name": "Izaiyah Nelson",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643593.png",
+        "answers": [
+          "Izaiyah Nelson",
+          "Nelson"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Izaiyah Nelson",
+        "profileUrl": "https://www.nba.com/player/1643593/izaiyah-nelson",
+        "imageSourceUrl": "https://www.nba.com/player/1643593/izaiyah-nelson",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643593.png",
+        "provider": "NBA",
+        "providerId": "1643593",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1629605",
+        "name": "Tacko Fall",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629605.png",
+        "answers": [
+          "Tacko Fall",
+          "Fall"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Tacko Fall",
+        "profileUrl": "https://www.nba.com/player/1629605/tacko-fall",
+        "imageSourceUrl": "https://www.nba.com/player/1629605/tacko-fall",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629605.png",
+        "provider": "NBA",
+        "providerId": "1629605",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1642889",
+        "name": "Labaron Philon Jr.",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642889.png",
+        "answers": [
+          "Labaron Philon Jr.",
+          "Labaron Philon",
+          "Philon"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Labaron Philon Jr.",
+        "profileUrl": "https://www.nba.com/player/1642889/labaron-philon-jr",
+        "imageSourceUrl": "https://www.nba.com/player/1642889/labaron-philon-jr",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642889.png",
+        "provider": "NBA",
+        "providerId": "1642889",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643520",
+        "name": "Koa Peat",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643520.png",
+        "answers": [
+          "Koa Peat",
+          "Peat"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Koa Peat",
+        "profileUrl": "https://www.nba.com/player/1643520/koa-peat",
+        "imageSourceUrl": "https://www.nba.com/player/1643520/koa-peat",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643520.png",
+        "provider": "NBA",
+        "providerId": "1643520",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1641871",
+        "name": "Duop Reath",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641871.png",
+        "answers": [
+          "Duop Reath",
+          "Reath"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Duop Reath",
+        "profileUrl": "https://www.nba.com/player/1641871/duop-reath",
+        "imageSourceUrl": "https://www.nba.com/player/1641871/duop-reath",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641871.png",
+        "provider": "NBA",
+        "providerId": "1641871",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643257",
+        "name": "Jayson Kent",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643257.png",
+        "answers": [
+          "Jayson Kent",
+          "Kent"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Jayson Kent",
+        "profileUrl": "https://www.nba.com/player/1643257/jayson-kent",
+        "imageSourceUrl": "https://www.nba.com/player/1643257/jayson-kent",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643257.png",
+        "provider": "NBA",
+        "providerId": "1643257",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643411",
+        "name": "Darius Acuff Jr.",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643411.png",
+        "answers": [
+          "Darius Acuff Jr.",
+          "Darius Acuff",
+          "Acuff"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Darius Acuff Jr.",
+        "profileUrl": "https://www.nba.com/player/1643411/darius-acuff-jr",
+        "imageSourceUrl": "https://www.nba.com/player/1643411/darius-acuff-jr",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643411.png",
+        "provider": "NBA",
+        "providerId": "1643411",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1642284",
+        "name": "Alex Karaban",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642284.png",
+        "answers": [
+          "Alex Karaban",
+          "Karaban"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Alex Karaban",
+        "profileUrl": "https://www.nba.com/player/1642284/alex-karaban",
+        "imageSourceUrl": "https://www.nba.com/player/1642284/alex-karaban",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642284.png",
+        "provider": "NBA",
+        "providerId": "1642284",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1642951",
+        "name": "Sean Pedulla",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642951.png",
+        "answers": [
+          "Sean Pedulla",
+          "Pedulla"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Sean Pedulla",
+        "profileUrl": "https://www.nba.com/player/1642951/sean-pedulla",
+        "imageSourceUrl": "https://www.nba.com/player/1642951/sean-pedulla",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642951.png",
+        "provider": "NBA",
+        "providerId": "1642951",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643567",
+        "name": "Emanuel Sharp",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643567.png",
+        "answers": [
+          "Emanuel Sharp",
+          "Sharp"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Emanuel Sharp",
+        "profileUrl": "https://www.nba.com/player/1643567/emanuel-sharp",
+        "imageSourceUrl": "https://www.nba.com/player/1643567/emanuel-sharp",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643567.png",
+        "provider": "NBA",
+        "providerId": "1643567",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1627732",
+        "name": "Ben Simmons",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627732.png",
+        "answers": [
+          "Ben Simmons",
+          "Simmons"
+        ],
+        "isAllStar": true
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Ben Simmons",
+        "profileUrl": "https://www.nba.com/player/1627732/ben-simmons",
+        "imageSourceUrl": "https://www.nba.com/player/1627732/ben-simmons",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627732.png",
+        "provider": "NBA",
+        "providerId": "1627732",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed",
+        "eligibilitySourceUrl": "https://www.nba.com/player/1627732/ben-simmons/bio"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643576",
+        "name": "Maliq Brown",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643576.png",
+        "answers": [
+          "Maliq Brown",
+          "Brown"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Maliq Brown",
+        "profileUrl": "https://www.nba.com/player/1643576/maliq-brown",
+        "imageSourceUrl": "https://www.nba.com/player/1643576/maliq-brown",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643576.png",
+        "provider": "NBA",
+        "providerId": "1643576",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643551",
+        "name": "Ja'Kobi Gillespie",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643551.png",
+        "answers": [
+          "Ja'Kobi Gillespie",
+          "Gillespie"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Ja'Kobi Gillespie",
+        "profileUrl": "https://www.nba.com/player/1643551/jakobi-gillespie",
+        "imageSourceUrl": "https://www.nba.com/player/1643551/jakobi-gillespie",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643551.png",
+        "provider": "NBA",
+        "providerId": "1643551",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643519",
+        "name": "Jayden Quaintance",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643519.png",
+        "answers": [
+          "Jayden Quaintance",
+          "Quaintance"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Jayden Quaintance",
+        "profileUrl": "https://www.nba.com/player/1643519/jayden-quaintance",
+        "imageSourceUrl": "https://www.nba.com/player/1643519/jayden-quaintance",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643519.png",
+        "provider": "NBA",
+        "providerId": "1643519",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643542",
+        "name": "Tarris Reed Jr.",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643542.png",
+        "answers": [
+          "Tarris Reed Jr.",
+          "Tarris Reed",
+          "Reed"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Tarris Reed Jr.",
+        "profileUrl": "https://www.nba.com/player/1643542/tarris-reed-jr",
+        "imageSourceUrl": "https://www.nba.com/player/1643542/tarris-reed-jr",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643542.png",
+        "provider": "NBA",
+        "providerId": "1643542",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1642927",
+        "name": "Nate Bittle",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642927.png",
+        "answers": [
+          "Nate Bittle",
+          "Bittle"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Nate Bittle",
+        "profileUrl": "https://www.nba.com/player/1642927/nate-bittle",
+        "imageSourceUrl": "https://www.nba.com/player/1642927/nate-bittle",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642927.png",
+        "provider": "NBA",
+        "providerId": "1642927",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643558",
+        "name": "Jaden Bradley",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643558.png",
+        "answers": [
+          "Jaden Bradley",
+          "Bradley"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Jaden Bradley",
+        "profileUrl": "https://www.nba.com/player/1643558/jaden-bradley",
+        "imageSourceUrl": "https://www.nba.com/player/1643558/jaden-bradley",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643558.png",
+        "provider": "NBA",
+        "providerId": "1643558",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643512",
+        "name": "Allen Graves",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643512.png",
+        "answers": [
+          "Allen Graves",
+          "Graves"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Allen Graves",
+        "profileUrl": "https://www.nba.com/player/1643512/allen-graves",
+        "imageSourceUrl": "https://www.nba.com/player/1643512/allen-graves",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643512.png",
+        "provider": "NBA",
+        "providerId": "1643512",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1642615",
+        "name": "Tyreke Key",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642615.png",
+        "answers": [
+          "Tyreke Key",
+          "Key"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Tyreke Key",
+        "profileUrl": "https://www.nba.com/player/1642615/tyreke-key",
+        "imageSourceUrl": "https://www.nba.com/player/1642615/tyreke-key",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642615.png",
+        "provider": "NBA",
+        "providerId": "1642615",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1641869",
+        "name": "Malachi Smith",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641869.png",
+        "answers": [
+          "Malachi Smith",
+          "Smith"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Malachi Smith",
+        "profileUrl": "https://www.nba.com/player/1641869/malachi-smith",
+        "imageSourceUrl": "https://www.nba.com/player/1641869/malachi-smith",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641869.png",
+        "provider": "NBA",
+        "providerId": "1641869",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643265",
+        "name": "Jonas Aidoo",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643265.png",
+        "answers": [
+          "Jonas Aidoo",
+          "Aidoo"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Jonas Aidoo",
+        "profileUrl": "https://www.nba.com/player/1643265/jonas-aidoo",
+        "imageSourceUrl": "https://www.nba.com/player/1643265/jonas-aidoo",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643265.png",
+        "provider": "NBA",
+        "providerId": "1643265",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1628964",
+        "name": "Mo Bamba",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628964.png",
+        "answers": [
+          "Mo Bamba",
+          "Bamba"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Mo Bamba",
+        "profileUrl": "https://www.nba.com/player/1628964/mo-bamba",
+        "imageSourceUrl": "https://www.nba.com/player/1628964/mo-bamba",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628964.png",
+        "provider": "NBA",
+        "providerId": "1628964",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643408",
+        "name": "Darryn Peterson",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643408.png",
+        "answers": [
+          "Darryn Peterson",
+          "Peterson"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Darryn Peterson",
+        "profileUrl": "https://www.nba.com/player/1643408/darryn-peterson",
+        "imageSourceUrl": "https://www.nba.com/player/1643408/darryn-peterson",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643408.png",
+        "provider": "NBA",
+        "providerId": "1643408",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1630560",
+        "name": "Cam Thomas",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630560.png",
+        "answers": [
+          "Cam Thomas",
+          "Thomas"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Cam Thomas",
+        "profileUrl": "https://www.nba.com/player/1630560/cam-thomas",
+        "imageSourceUrl": "https://www.nba.com/player/1630560/cam-thomas",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630560.png",
+        "provider": "NBA",
+        "providerId": "1630560",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643407",
+        "name": "AJ Dybantsa",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643407.png",
+        "answers": [
+          "AJ Dybantsa",
+          "Dybantsa"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "AJ Dybantsa",
+        "profileUrl": "https://www.nba.com/player/1643407/aj-dybantsa",
+        "imageSourceUrl": "https://www.nba.com/player/1643407/aj-dybantsa",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643407.png",
+        "provider": "NBA",
+        "providerId": "1643407",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1643590",
+        "name": "Felix Okpara",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643590.png",
+        "answers": [
+          "Felix Okpara",
+          "Okpara"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "Felix Okpara",
+        "profileUrl": "https://www.nba.com/player/1643590/felix-okpara",
+        "imageSourceUrl": "https://www.nba.com/player/1643590/felix-okpara",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643590.png",
+        "provider": "NBA",
+        "providerId": "1643590",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    },
+    {
+      "player": {
+        "id": "nba-1642578",
+        "name": "John Ukomadu",
+        "headshotUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642578.png",
+        "answers": [
+          "John Ukomadu",
+          "Ukomadu"
+        ],
+        "isAllStar": false
+      },
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "method": "indexed-profile-portrait",
+        "sourcePlayerName": "John Ukomadu",
+        "profileUrl": "https://www.nba.com/player/1642578/john-ukomadu",
+        "imageSourceUrl": "https://www.nba.com/player/1642578/john-ukomadu",
+        "observedImageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642578.png",
+        "provider": "NBA",
+        "providerId": "1642578",
+        "assetHttpChecked": false,
+        "visualReview": "not-performed"
+      }
+    }
+  ]
+}

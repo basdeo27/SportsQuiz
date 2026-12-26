@@ -28,9 +28,12 @@ class QuizController(private val quizService: QuizService, private val identitie
     }
 
     @GetMapping("/teams")
-    fun getTeams(@RequestParam(required = false) leagues: Set<League>?): List<FaceTeamOption> {
-        return quizService.getFaceTeamOptions(leagues ?: emptySet())
+    fun getTeams(@RequestParam(required = false) leagues: Set<League>?, @RequestParam(required = false) year: Int?): List<FaceTeamOption> {
+        return quizService.getFaceTeamOptions(leagues ?: emptySet(), year)
     }
+
+    @GetMapping("/face-seasons")
+    fun getFaceSeasons(): List<FaceSeasonOption> = quizService.getFaceSeasons()
 
     @GetMapping("/leagues")
     fun getAvailableLeagues(): Map<QuizType, List<League>> {

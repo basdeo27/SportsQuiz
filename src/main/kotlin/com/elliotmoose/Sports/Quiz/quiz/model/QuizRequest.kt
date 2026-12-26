@@ -9,5 +9,6 @@ data class QuizRequest(
     val difficulty: QuizDifficulty = QuizDifficulty.EASY,
     val type: QuizType = QuizType.LOGO,
     val teamIds: Set<String> = emptySet(),
-    val accountId: String? = null
+    val accountId: String? = null,
+    val year: Int? = null
 )

@@ -24,7 +24,7 @@ class DynamoResultRepository(
 
     override fun saveResult(result: QuizResult) {
         logger.info("DynamoDB PUT: saving result for userId=${result.userId} quizId=${result.quizId} table=${properties.resultsTableName}")
-        val item = mapOf(
+        val item = mutableMapOf(
             "userId" to AttributeValue.builder().s(result.userId).build(),
             "completedAtMillis" to AttributeValue.builder().n(result.completedAtMillis.toString()).build(),
             "quizId" to AttributeValue.builder().s(result.quizId).build(),
@@ -38,6 +38,8 @@ class DynamoResultRepository(
             "elapsedSeconds" to AttributeValue.builder().n(result.elapsedSeconds.toString()).build(),
             "score" to AttributeValue.builder().n(result.score.toString()).build()
         )
+
+        result.year?.let { item["year"] = AttributeValue.builder().n(it.toString()).build() }
 
         dynamoDbClient.putItem(
             PutItemRequest.builder()
@@ -78,6 +80,7 @@ class DynamoResultRepository(
             }?.toSet() ?: emptySet()
             QuizResult(
                 quizId = item["quizId"]?.s().orEmpty(),
+                year = item["year"]?.n()?.toIntOrNull(),
                 userId = item["userId"]?.s().orEmpty(),
                 quizType = runCatching { QuizType.valueOf(item["quizType"]?.s().orEmpty()) }.getOrElse { QuizType.LOGO },
                 difficulty = runCatching { QuizDifficulty.valueOf(item["difficulty"]?.s().orEmpty()) }

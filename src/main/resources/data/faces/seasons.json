@@ -1,0 +1,30 @@
+[
+  {
+    "year": 2025,
+    "label": "2025",
+    "directory": "",
+    "leagues": [
+      "NBA",
+      "NHL",
+      "MLB",
+      "NFL",
+      "EPL"
+    ],
+    "complete": true,
+    "notes": "For seasons spanning two years, choose the year the season starts."
+  },
+  {
+    "year": 2026,
+    "label": "2026",
+    "directory": "2026/",
+    "leagues": [
+      "NBA",
+      "NHL",
+      "MLB",
+      "NFL",
+      "EPL"
+    ],
+    "complete": true,
+    "notes": "For seasons spanning two years, choose the year the season starts."
+  }
+]

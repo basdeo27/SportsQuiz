@@ -4,5 +4,6 @@ data class FaceTeamOption(
     val teamId: String,
     val teamName: String,
     val league: League,
-    val playerCount: Int
+    val playerCount: Int,
+    val allStarCount: Int = 0
 )
