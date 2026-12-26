@@ -1,0 +1,56 @@
+name: Production uptime
+
+on:
+  schedule:
+    - cron: '3-59/5 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  uptime:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check homepage, JavaScript bundle and quiz API
+        shell: python
+        run: |
+          import json
+          import re
+          import time
+          from urllib.request import urlopen
+
+          origin = "https://funsportsquiz.com"
+
+          def fetch(path, content_type):
+              start = time.monotonic()
+              with urlopen(origin + path, timeout=10) as response:
+                  mime = response.headers.get_content_type()
+                  if response.status != 200 or content_type not in mime:
+                      raise ValueError(f"{path} returned {response.status} ({mime})")
+                  body = response.read(65536)
+                  if not body.strip():
+                      raise ValueError(f"{path} was empty")
+              print(f"{path} responded in {time.monotonic() - start:.2f}s")
+              return body.decode("utf-8", errors="replace")
+
+          def check():
+              page = fetch("/", "text/html")
+              script = re.search(r'<script[^>]+src="(/assets/[\w.-]+\.js)"', page)
+              if '<div id="root">' not in page or not script:
+                  raise ValueError("Missing app root or JavaScript bundle")
+              fetch(script.group(1), "javascript")
+              leagues = json.loads(fetch("/v0/quiz/leagues", "application/json"))
+              for mode in ("LOGO", "FACE"):
+                  if not isinstance(leagues.get(mode), list) or not leagues[mode]:
+                      raise ValueError(f"No leagues for {mode}")
+
+          for attempt in range(1, 4):
+              try:
+                  check()
+                  break
+              except Exception as error:
+                  print(f"Attempt {attempt} failed: {error}")
+                  if attempt == 3:
+                      raise
+                  time.sleep(15)
