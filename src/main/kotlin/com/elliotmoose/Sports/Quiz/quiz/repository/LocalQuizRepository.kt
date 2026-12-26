@@ -28,6 +28,18 @@ class LocalQuizRepository(private val objectMapper: ObjectMapper) : QuestionRepo
             objectMapper.readValue(it, object : TypeReference<List<FaceSeasonOption>>() {})
         }
     }
+    // Hints follow player IDs across seasons and survive roster regeneration.
+    private val nhlHints by lazy {
+        ClassPathResource("data/faces/hints/nhl.json").inputStream.use {
+            objectMapper.readValue(it, object : TypeReference<Map<String, Map<QuizDifficulty, List<String>>>>() {})
+        }
+    }
+
+    private fun faceHints(league: League, face: FaceEntry): Map<QuizDifficulty, List<String>> {
+        if (league == League.NHL) nhlHints[face.id]?.let { return it }
+        return HintUtils.buildFaceHints(face.team)
+    }
+
     private val facesByYear = java.util.concurrent.ConcurrentHashMap<Int, Map<League, List<FaceEntry>>>()
 
     override fun getFaceSeasons(): List<FaceSeasonOption> = seasons.sortedByDescending { it.year }
@@ -95,7 +107,7 @@ class LocalQuizRepository(private val objectMapper: ObjectMapper) : QuestionRepo
                             logoUrl = face.headshotUrl,
                             fullName = face.name,
                             teamId = face.teamId,
-                            hints = HintUtils.buildFaceHints(face.team),
+                            hints = faceHints(league, face),
                             correctAnswers = (face.answers + face.name).toSet()
                         )
                     }

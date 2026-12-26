@@ -1,0 +1,26 @@
+.ops { width: min(1120px, 94%); margin: auto; padding: 24px 0 64px; display: grid; gap: 18px; grid-template-columns: minmax(0,1fr); }
+.ops header, .ops-title { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+.ops header { border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 16px; }
+.ops header a { font: 32px "Bebas Neue", sans-serif; color: var(--text); text-decoration: none; }
+.ops header span, .ops a { color: var(--accent); }
+.ops small, .ops p { color: var(--muted); font-size: 13px; line-height: 1.6; }
+.ops small { font-weight: 600; text-transform: uppercase; letter-spacing: .08em; font-size: 11px; }
+.ops section { background: var(--surface); border-radius: var(--radius); border: 1px solid var(--line); padding: clamp(14px,2vw,24px); min-width: 0; }
+.ops button, .ops select { cursor: pointer; background: var(--surface-raised); color: var(--text); border: 1px solid var(--line); border-radius: 9px; font-size: 14px; padding: 10px 13px; margin-right: 4px; }
+.ops button:hover { border-color: var(--accent); }
+.ops button[aria-pressed=true] { background: var(--accent); color: var(--bg); font-weight: 700; }
+.ops-cards, .ops-grid { display: grid; gap: 14px; grid-template-columns: repeat(2,minmax(0,1fr)); }
+.ops-cards { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.ops strong { display: block; margin: 8px 0; font-size: clamp(22px,3vw,36px); letter-spacing: -.04em; }
+.ops h2 { font-size: 26px; }
+.ops-bar { display: grid; grid-template-columns: 9em 1fr auto; align-items: center; gap: 12px; font-size: 14px; margin: 16px 0; }
+.ops meter { width: 100%; height: 14px; }
+.ops meter::-webkit-meter-bar { background: var(--line); border: none; }
+.ops meter::-webkit-meter-optimum-value { background: #70d8bd; border-radius: 8px; }
+.ops-history { display: flex; gap: 3px; margin-top: 12px; }
+.ops-history a { flex: 1; height: 28px; background: var(--accent); border-radius: 3px; }
+.ops-history a[data-result=success] { background: #70d8bd; }
+.ops-history a:hover { opacity: .7; }
+.ops section > p { margin-top: 10px; }
+@media(max-width: 850px) { .ops-cards { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media(max-width: 680px) { .ops-grid { grid-template-columns: minmax(0,1fr); } .ops-cards { gap: 8px; } .ops-history { gap: 1px; } }

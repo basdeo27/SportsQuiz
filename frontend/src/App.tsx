@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState, useCallback } from "react";
+import { PasswordRecovery } from "./PasswordRecovery";
 import { QuizImage } from "./QuizImage";
 import { apiFetch } from "./api";
 import { ResultShare } from "./ResultShare";
@@ -136,6 +137,7 @@ type Screen =
   | "login"
   | "register"
   | "verify-email"
+  | "password-recovery"
   | "account"
   | "mode"
   | "faceScope"
@@ -233,6 +235,7 @@ export default function App() {
   const [authPassword, setAuthPassword] = useState("");
   const [authRestoring, setAuthRestoring] = useState(true);
   const [authLegacyUsername, setAuthLegacyUsername] = useState("");
+  const [resetToken, setResetToken] = useState<string | null>(null);
   const [authLinkLegacy, setAuthLinkLegacy] = useState(false);
   const [authPendingEmail, setAuthPendingEmail] = useState("");
   const [authVerificationToken, setAuthVerificationToken] = useState<string | null>(null);
@@ -310,6 +313,14 @@ export default function App() {
   useEffect(() => {
     let cancelled = false;
     const query = new URLSearchParams(window.location.search);
+    const reset = new URLSearchParams(window.location.hash.slice(1)).get("resetPassword");
+    if (reset !== null) {
+      window.history.replaceState(null, "", window.location.pathname);
+      setResetToken(reset);
+      setScreen("password-recovery");
+      setAuthRestoring(false);
+      return;
+    }
     const verificationToken = query.get("verifyEmail");
     if (verificationToken) {
       query.delete("verifyEmail");
@@ -500,6 +511,7 @@ export default function App() {
   };
 
   const clearAuthFields = () => {
+    setResetToken(null);
     setAuthEmail("");
     setAuthPassword("");
     setAuthNickname("");
@@ -1073,7 +1085,7 @@ export default function App() {
     <div className={`app app--${screen}`}>
       <a className="skip-link" href="#main-content">Skip to content</a>
       <header className="app__header">
-        <button className="brand" onClick={goHome} aria-label="Sports Quiz home">Sports Quiz<span>.</span></button>
+        <button className="brand" onClick={goHome} aria-label="funsportsquiz.com home">funsportsquiz<span>.com</span></button>
         {screen !== "quiz" && screen !== "daily" && (screen !== "home" || leaderboardEnabled) && <nav className="app__nav" aria-label="Main navigation">
           <button aria-current={screen === "home" ? "page" : undefined} onClick={goHome}>Play</button>
           {leaderboardEnabled && <button aria-current={screen === "daily-leaderboard" ? "page" : undefined}
@@ -1219,11 +1231,21 @@ export default function App() {
           </section>
         )}
 
+        {screen === "password-recovery" && (
+          <PasswordRecovery token={resetToken} initialEmail={authEmail} onLogin={(email, changed) => {
+            clearAuthFields();
+            setAuthEmail(email);
+            if (changed) setAuthNotice("Password changed. Log in with your new password.");
+            setScreen("login");
+          }} />
+        )}
+
         {screen === "login" && (
           <section className="card hero">
             <p className="eyebrow">Welcome back</p>
             <h1>{authLinkLegacy ? "Link your email" : "Log in"}</h1>
             {returnToDaily && leaderboardEnabled && <p className="supporting">Log in before starting your ranked attempt. Returning players resume their existing challenge.</p>}
+            {authNotice && <p className="message success" role="status">{authNotice}</p>}
             {authLinkLegacy && <p className="supporting">Link an older username account to an email address to keep your existing scores.</p>}
             <form
               className="quiz__form"
@@ -1250,6 +1272,9 @@ export default function App() {
                 onChange={(e) => setAuthPassword(e.target.value)}
                 disabled={loading}
               />
+              {!authLinkLegacy && <button className="ghost-button" type="button" disabled={loading} onClick={() => {
+                setAuthPassword(""); setAuthNotice(null); setError(null); setResetToken(null); setScreen("password-recovery");
+              }}>Forgot password?</button>}
               <button className="ghost-button" type="button" onClick={() => { setAuthLinkLegacy(!authLinkLegacy); setError(null); }}>
                 {authLinkLegacy ? "Back to email login" : "Link an existing username account"}
               </button>

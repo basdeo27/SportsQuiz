@@ -65,7 +65,10 @@ class EmailVerificationService(
         if (account.email == null || record.credentialFingerprint != hash(account.email)) throw InvalidAccountRequestException("Verification link no longer matches this email.")
         if (password.toByteArray(Charsets.UTF_8).size > 72 || !passwordEncoder.matches(password, account.passwordHash)) throw InvalidCredentialsException()
         // Persist verification first. A delivery retry can complete a previously interrupted verification.
-        val verified = accounts.save(account.copy(emailVerified = true))
+        val verified = account.copy(emailVerified = true)
+        if (!accounts.replaceIfUnchanged(account, verified)) {
+            throw InvalidAccountRequestException("Account details changed. Request a new verification link.")
+        }
         if (tokens.consume(id) == null) throw InvalidAccountRequestException("This verification link has already been used.")
         return verified
     }

@@ -49,3 +49,6 @@ out/
 ### Local audio preparation ###
 /.cache/audio-clips/
 /.venv-audio/
+
+### Local research jobs ###
+/.research/

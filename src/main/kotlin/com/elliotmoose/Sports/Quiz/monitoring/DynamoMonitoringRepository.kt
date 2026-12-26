@@ -14,17 +14,43 @@ import software.amazon.awssdk.services.dynamodb.model.*
 class DynamoMonitoringRepository(private val client: DynamoDbClient, private val properties: MonitoringProperties,
     private val tables: DynamoTables) : MonitoringRepository, ApplicationRunner {
     override fun run(args: ApplicationArguments) { tables.ensureSingleKeyTable(properties.tableName) }
-    override fun completed(id: String, type: CompletionType, date: String, at: Long) {
-        fun update(key: String) = TransactWriteItem.builder().update(Update.builder().tableName(properties.tableName)
-            .key(mapOf("id" to s(key)))
-            .updateExpression("SET trackingSinceMillis = if_not_exists(trackingSinceMillis, :at) ADD #kind :one")
-            .expressionAttributeNames(mapOf("#kind" to type.name))
-            .expressionAttributeValues(mapOf(":at" to n(at), ":one" to n(1))).build()).build()
+    override fun readBuckets(keys: List<String>): Map<String, Map<String, Long>> {
+        val table = properties.tableName
+        val query = KeysAndAttributes.builder().keys(keys.map { mapOf("id" to s(it)) }).build()
+        val result = client.batchGetItem { it.requestItems(mapOf(table to query)) }
+        check(result.unprocessedKeys().isEmpty()) { "Incomplete dashboard read" }
+        return result.responses()[table].orEmpty().associate { row ->
+            row.getValue("id").s() to row.filterValues { it.n() != null }.mapValues { it.value.n().toLong() }
+        }
+    }
+
+    private fun update(key: String, counts: Map<String, Long>, at: Long? = null): Update {
+        val names = counts.keys.withIndex().associate { "#c${it.index}" to it.value }
+        val values = counts.values.withIndex().associate { ":v${it.index}" to n(it.value) }.toMutableMap()
+        val prefix = if (at == null) "" else {
+            values[":at"] = n(at)
+            "SET trackingSinceMillis = if_not_exists(trackingSinceMillis, :at) "
+        }
+        return Update.builder().tableName(properties.tableName).key(mapOf("id" to s(key)))
+            .updateExpression(prefix + "ADD " + names.keys.indices.joinToString(", ") { "#c$it :v$it" })
+            .expressionAttributeNames(names).expressionAttributeValues(values).build()
+    }
+
+    override fun add(key: String, counts: Map<String, Long>) {
+        val change = update(key, counts)
+        client.updateItem { it.tableName(change.tableName()).key(change.key()).updateExpression(change.updateExpression())
+            .expressionAttributeNames(change.expressionAttributeNames()).expressionAttributeValues(change.expressionAttributeValues()) }
+    }
+
+    override fun completed(id: String, type: CompletionType, date: String, at: Long, dimensions: Map<String, Long>) {
+        val counts = dimensions + (type.name to 1L)
+        fun increment(key: String, values: Map<String, Long>) =
+            TransactWriteItem.builder().update(update(key, values, at)).build()
         try {
             client.transactWriteItems(TransactWriteItemsRequest.builder().transactItems(
                 TransactWriteItem.builder().put(Put.builder().tableName(properties.tableName)
                     .item(mapOf("id" to s("EVENT#$id"))).conditionExpression("attribute_not_exists(id)").build()).build(),
-                update("TOTAL"), update("DAY#$date")
+                increment("TOTAL", mapOf(type.name to 1L)), increment("DAY#$date", counts), increment(hourKey(at), counts)
             ).build())
         } catch (ex: TransactionCanceledException) {
             if (ex.cancellationReasons().firstOrNull()?.code() != "ConditionalCheckFailed") throw ex

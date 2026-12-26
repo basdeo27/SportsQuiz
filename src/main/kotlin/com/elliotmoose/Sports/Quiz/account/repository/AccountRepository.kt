@@ -3,6 +3,7 @@ package com.elliotmoose.Sports.Quiz.account.repository
 import com.elliotmoose.Sports.Quiz.account.model.Account
 
 interface AccountRepository {
+    fun replaceIfUnchanged(previous: Account, updated: Account): Boolean
     fun save(account: Account): Account
     fun create(account: Account): Account
     fun claimEmail(account: Account): Account

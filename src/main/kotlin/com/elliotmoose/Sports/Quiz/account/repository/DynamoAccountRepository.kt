@@ -14,6 +14,23 @@ class DynamoAccountRepository(
     private val client: DynamoDbClient,
     private val properties: QuizDynamoProperties
 ) : AccountRepository {
+    override fun replaceIfUnchanged(previous: Account, updated: Account): Boolean = try {
+        val original = toItem(previous)
+        val fields = listOf("passwordHash", "nickname", "email", "emailVerified")
+        val conditions = fields.map {
+            when {
+                it !in original -> "attribute_not_exists(#$it)"
+                it == "emailVerified" && !previous.emailVerified -> "(attribute_not_exists(#$it) OR #$it = :$it)"
+                else -> "#$it = :$it"
+            }
+        }
+        client.putItem { it.tableName(properties.accountsTableName).item(toItem(updated))
+            .conditionExpression(conditions.joinToString(" AND "))
+            .expressionAttributeNames(fields.associateBy { name -> "#$name" })
+            .expressionAttributeValues(original.filterKeys { name -> name in fields }.mapKeys { entry -> ":${entry.key}" }) }
+        true
+    } catch (ex: ConditionalCheckFailedException) { false }
+
     override fun save(account: Account): Account {
         client.putItem { it.tableName(properties.accountsTableName).item(toItem(account)) }
         return account

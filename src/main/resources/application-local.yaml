@@ -1,6 +1,7 @@
 quiz:
   monitoring:
     allow-development-key: true
+    admin-ids: ${QUIZ_MONITORING_ADMIN_IDS:00000000-0000-4000-8000-000000000002}
     api-key: dev-monitoring
   mail:
     mode: local

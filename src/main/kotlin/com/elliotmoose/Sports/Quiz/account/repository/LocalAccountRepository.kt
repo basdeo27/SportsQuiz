@@ -12,6 +12,9 @@ class LocalAccountRepository : AccountRepository {
 
     private val accounts = ConcurrentHashMap<String, Account>()
 
+    override fun replaceIfUnchanged(previous: Account, updated: Account): Boolean =
+        accounts.replace(previous.id, previous, updated)
+
     override fun save(account: Account): Account {
         accounts[account.id] = account
         return account

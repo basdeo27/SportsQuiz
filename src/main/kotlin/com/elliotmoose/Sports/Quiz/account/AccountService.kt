@@ -45,8 +45,8 @@ class AccountService(
             emailVerified = !properties.requireEmailVerification)))
     }
 
-    private fun validatePassword(password: String) {
-        if (password.length < 8 || password.toByteArray(Charsets.UTF_8).size > 72) {
+    fun validatePassword(password: String) {
+        if (password.isBlank() || password.length < 8 || password.toByteArray(Charsets.UTF_8).size > 72) {
             throw InvalidAccountRequestException("Password must be at least 8 characters and at most 72 UTF-8 bytes.")
         }
     }
@@ -63,7 +63,10 @@ class AccountService(
             nickname = request.nickname ?: existing.nickname,
             passwordHash = request.password?.let { passwordEncoder.encode(it) } ?: existing.passwordHash
         )
-        return AccountResponse.from(accountRepository.save(updated))
+        if (!accountRepository.replaceIfUnchanged(existing, updated)) {
+            throw InvalidAccountRequestException("Account details changed. Please sign in again.")
+        }
+        return AccountResponse.from(updated)
     }
 
     fun deleteAccount(id: String) {

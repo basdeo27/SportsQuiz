@@ -134,6 +134,53 @@ without losing their ID or scores. Browser login uses HttpOnly cookies and
 Dynamo-backed sessions, surviving refreshes and backend restarts. Password
 changes revoke existing sessions.
 
+### Forgotten passwords
+
+Select **Forgot password?** on the login screen. The app accepts an account
+email and queues a reset message through the configured mail sender. Accounts
+without a linked email need the existing username migration flow.
+
+- `POST /v0/account/forgot-password` takes `email` and returns the same 202
+  response for valid addresses regardless of account existence. Delivery is
+  limited to one attempt per account per minute. The work queue is in memory,
+  so a restart or delivery error can require a new request.
+- The email link uses a URL fragment that the browser clears on load. Reopen
+  the message if the page is refreshed. Links expire after 30 minutes.
+- `POST /v0/account/reset-password` takes `token` and `password`. Success
+  verifies the linked mailbox, changes the password, invalidates existing
+  sessions and outstanding reset links, and returns 204. Log in again.
+- Local mail stays in memory. Run `./gradlew test --tests '*PasswordRecoveryTest'`
+  to exercise recovery with the local inbox. Production uses the existing SES
+  sender, frontend URL, account table and authentication session table.
+
+### Private dashboard
+
+Sign in on the quiz homepage, then open `/admin`. With the local Spring profile,
+use `admin@localhost.test` / `admin`. The `user` / `user` login remains a regular player. Production has
+no default administrators. To grant access, set the GitHub Actions repository
+variable `QUIZ_MONITORING_ADMIN_IDS` to comma-separated account IDs from the
+signed-in accounts' `GET /v0/account/me` responses and deploy the backend.
+Remove an ID and redeploy to revoke access. An empty variable closes access.
+Only the app shell is public. The dashboard API requires a valid session and
+checks the allowlist on every read. Never put the monitoring key in frontend code.
+
+The application role needs `dynamodb:BatchGetItem` on the monitoring table
+in addition to its existing read and write permissions. The dashboard uses
+`/v0/monitoring/dashboard?range=7d` with 24h, 7d or 30d windows including
+the current partial period. Daily completion totals reuse existing data.
+Scores, leagues, difficulty, hourly counts and traffic start on rollout.
+The production check strip separately reads the latest 60 completed runs
+from the public GitHub Actions API and may be unavailable or rate limited.
+
+Traffic counts app loads outside the admin route. Browser storage holds only
+the last visit date for this metric. The visit endpoint accepts a category,
+so counts are estimates and can be affected by cleared storage or bots.
+API request totals include automated probes, exclude monitoring and OPTIONS,
+and measure server processing time. Traffic and timing counters flush every
+30 seconds and can be lost on abrupt shutdown or failed writes.
+
+### Monitoring API
+
 Basic monitoring records endpoint errors and quiz completions. In local/dev:
 
 ```bash
@@ -196,3 +243,5 @@ no live deployment is performed by changing these files locally.
 We got our images from espn: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams
 
 Face quiz roster years and the 2026 collection workflow are documented in [docs/face-rosters.md](docs/face-rosters.md).
+
+See [Daily quiz research](docs/daily-research.md) for the mock job engine, admin API and roadmap.

@@ -7,4 +7,12 @@ if (!rootElement) {
   throw new Error("Root element not found");
 }
 
-createRoot(rootElement).render(<App />);
+const root = createRoot(rootElement);
+if (location.pathname.replace(/\/$/, "") === "/admin") {
+  document.title = "Site overview · Sports Quiz";
+  import("./Admin").then(({ Admin }) => root.render(<Admin />))
+    .catch(() => { rootElement.textContent = "Dashboard could not load. Refresh to try again."; });
+} else {
+  root.render(<App />);
+  void import("./traffic").then(({ recordVisit }) => recordVisit()).catch(() => {});
+}

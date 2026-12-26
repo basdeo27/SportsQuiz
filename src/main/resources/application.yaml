@@ -38,6 +38,7 @@ ai:
 
 quiz:
   monitoring:
+    admin-ids: ${QUIZ_MONITORING_ADMIN_IDS:}
     api-key: ${MONITORING_API_KEY:}
   daily:
     attempts:

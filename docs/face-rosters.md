@@ -249,3 +249,23 @@ Quiz creation/review responses and persisted results retain `year`. Old results
 without that field remain readable; no Dynamo table/index migration is needed.
 Face roster data continues to load from packaged JSON in production, independently
 of Dynamo persistence for accounts/results.
+
+## NHL story hints
+
+The quiz looks up player IDs in `src/main/resources/data/faces/hints/nhl.json`.
+Each difficulty gets a standalone clue. Players without a set retain the team
+hint. Sources stay outside the quiz in `assets/face-rosters/hints/nhl-sources.json`.
+
+For manual authoring, pipe lines in the format `ID|easy|medium|hard|source`
+to `python3 scripts/add_nhl_hints.py`. Use an HTTPS URL or project research file.
+Pick three distinct stories. Try a memorable play, a surprising connection
+and a detail from early life. Avoid predictable sequences of roster facts.
+
+For optional paid generation, install the Anthropic SDK from
+`scripts/python/requirements.txt` and set `ANTHROPIC_API_KEY` in the shell
+environment. Never put the key in frontend code or commit it.
+Run `python3 scripts/add_nhl_hints.py --generate 3` to attempt three missing
+players. Each attempt uses one model request with up to four web searches.
+Only one writer should run at a time. Each accepted player is saved immediately.
+Rerun to skip completed IDs. Review facts against the saved sources before
+publishing. A matching search URL alone does not verify a claim.

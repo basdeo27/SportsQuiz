@@ -1,0 +1,50 @@
+import io
+import json
+import os
+import unittest
+from unittest.mock import patch
+
+from scripts.research import main
+
+
+class DailyResearchTest(unittest.TestCase):
+    job = dict(athletes=[dict(id="1", name="Example Player")], resumeAt=1, hintsPerAthlete=3)
+
+    @patch.dict(os.environ, ANTHROPIC_API_KEY="test")
+    @patch.object(main.provider, "urlopen")
+    def test_offline_even_with_key(self, send):
+        hints = list(main.candidates(self.job))
+        send.assert_not_called()
+        self.assertEqual([1, 2], [hint["index"] for hint in hints])
+        self.assertTrue(all("Mock" in hint["text"] for hint in hints))
+
+    @patch.dict(os.environ, ANTHROPIC_API_KEY="test")
+    @patch.object(main.provider, "urlopen")
+    def test_only_search_sources_and_preserve_partial_result(self, send):
+        source = "https://example.org/report"
+        lines = [json.dumps(dict(text="A playoff goal", source=source)),
+                 json.dumps(dict(text="A comeback", source="https://unverified.example"))]
+        blocks = [dict(type="web_search_tool_result", content=[dict(type="web_search_result", url=source)]),
+                  dict(type="text", text="\n".join(lines))]
+        send.return_value = io.BytesIO(json.dumps(dict(content=blocks)).encode())
+        hints = main.candidates(self.job, live=True)
+        self.assertEqual(next(hints), dict(index=1, athleteId="1", text="A playoff goal", source=source))
+        with self.assertRaises(ValueError):
+            next(hints)
+        send.assert_called_once()
+        self.assertEqual(send.call_args.args[0].get_header("X-api-key"), "test")
+
+    def test_unknown_format_cannot_trigger_paid_research(self):
+        spec = dict(contentType="athlete_hint", topic="nhl", schemaVersion=2)
+        with patch.object(main.provider, "search") as search:
+            with self.assertRaises(ValueError):
+                list(main.candidates(dict(self.job, format=spec), live=True))
+            search.assert_not_called()
+
+    def test_other_format_needs_no_athlete_fields(self):
+        spec = dict(contentType="question", topic="history", schemaVersion=1)
+        def fixture(job, search):
+            yield {"index": job["resumeAt"], "text": "Example question"}
+        with patch.dict(main.HANDLERS, {("question", "history", 1): fixture}):
+            result = list(main.candidates(dict(format=spec, resumeAt=0)))
+        self.assertEqual(result, [{"index": 0, "text": "Example question"}])

@@ -2,6 +2,8 @@
 FROM --platform=linux/amd64 eclipse-temurin:21-jre
 WORKDIR /app
 COPY app.jar app.jar
+RUN apt-get update && apt-get install -y --no-install-recommends python3 && rm -rf /var/lib/apt/lists/*
+COPY research/*.py scripts/research/
 ENV SPRING_PROFILES_ACTIVE=prod
 USER 10001:10001
 EXPOSE 8080

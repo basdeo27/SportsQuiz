@@ -21,6 +21,21 @@ class MonitoringApiTest {
     @Autowired private lateinit var monitoring: UsageMonitor
 
     @Test
+    fun `dashboard requires an authenticated administrator cookie and does not accept monitoring keys`() {
+        val path = "/v0/monitoring/dashboard"
+        mvc.perform(get(path).header("X-Monitoring-Key", "dev-monitoring")).andExpect(status().isUnauthorized)
+        fun login(email: String, password: String) = mvc.perform(org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post("/v0/account/login")
+            .header("X-Session-Mode", "cookie").contentType("application/json")
+            .content("""{"email":"$email","password":"$password"}""")).andExpect(status().isOk).andReturn().response
+        val player = requireNotNull(login("user", "user").getCookie("sports_quiz_session"))
+        mvc.perform(get(path).cookie(player)).andExpect(status().isForbidden)
+        val cookie = requireNotNull(login("admin@localhost.test", "admin").getCookie("sports_quiz_session"))
+        val report = mvc.perform(get(path).cookie(cookie)).andExpect(status().isOk).andReturn().response
+        assertThat(report.getHeader("Cache-Control")).isEqualTo("no-store")
+        assertThat(mapper.readTree(report.contentAsString)["periods"].size()).isEqualTo(7)
+    }
+
+    @Test
     fun `summary is protected counts completions once and groups endpoint errors`() {
         mvc.perform(get("/v0/monitoring")).andExpect(status().isNotFound)
         mvc.perform(get("/v0/monitoring").header("X-Monitoring-Key", "wrong")).andExpect(status().isNotFound)

@@ -85,6 +85,19 @@ class FaceSeasonTest {
     }
 
     @Test
+    fun `NHL story hints follow the player in both years with team fallback`() {
+        for (year in listOf(2025, 2026)) {
+            val players = repository.getQuestions(setOf(League.NHL), QuizType.FACE, QuizDifficulty.HARD, year = year)
+            val hints = players.single { it.fullName == "Sidney Crosby" }.hints
+            assertThat(hints.getValue(QuizDifficulty.EASY).single()).contains("Golden Goal")
+            assertThat(hints.getValue(QuizDifficulty.MEDIUM).single()).contains("Winter Classic")
+            assertThat(hints.getValue(QuizDifficulty.HARD).single()).contains("dryer")
+        }
+        assertThat(repository.getQuestions(setOf(League.NBA), QuizType.FACE, QuizDifficulty.HARD, year = 2026)
+            .first().hints.getValue(QuizDifficulty.HARD).single()).startsWith("Think about")
+    }
+
+    @Test
     fun `NHL uses the 2026-27 teams and keeps both Vancouver Petterssons`() {
         val leagues = setOf(League.NHL)
         val teams = repository.getFaceTeamOptions(leagues, year = 2026)

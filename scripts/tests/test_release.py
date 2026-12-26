@@ -101,6 +101,9 @@ class ReleaseTests(unittest.TestCase):
             release.extract_frontend(Path('release/frontend.tar.gz'), Path('restored'), manifest)
 
             self.assertEqual(Path('release/backend/app.jar').read_bytes(), b'tested boot jar')
+            for module in (ROOT / 'scripts/research').glob('*.py'):
+                self.assertEqual((Path('release/backend/research') / module.name).read_bytes(),
+                                 module.read_bytes())
             self.assertEqual(json.loads(Path('restored/release.json').read_text()), {'commit': COMMIT})
             self.assertEqual(Path('restored/assets/app.js').read_text(), 'console.log(1)')
             self.assertNotIn('secret', Path('release/manifest.json').read_text())

@@ -13,18 +13,72 @@ import java.time.Instant
 import java.time.LocalDate
 import java.time.ZoneId
 
+@org.springframework.scheduling.annotation.EnableScheduling
 @Service
 @EnableConfigurationProperties(MonitoringProperties::class)
 class MonitoringService(private val repository: MonitoringRepository, private val properties: MonitoringProperties, private val clock: Clock) : UsageMonitor {
     private val logger = LoggerFactory.getLogger(javaClass)
     override fun quizCompleted(id: String, type: CompletionType, completedAtMillis: Long) {
-        try { repository.completed(id, type, date(completedAtMillis), completedAtMillis) }
+        quizResult(id, type, completedAtMillis, emptyMap())
+    }
+    override fun quizResult(id: String, type: CompletionType, at: Long, dimensions: Map<String, Long>) {
+        try { repository.completed(id, type, date(at), at, dimensions) }
         catch (ex: Exception) { logger.error("Monitoring completion counter failed: eventId={} type={}", id, type, ex) }
     }
     override fun endpointError(method: String, route: String, status: Int) {
         try { repository.error(date(clock.millis()), method, route, status) }
         catch (ex: Exception) { logger.error("Monitoring endpoint error counter failed: route={} status={}", route, status, ex) }
     }
+    private val pending = mutableMapOf<String, MutableMap<String, Long>>()
+
+    private fun count(vararg values: Pair<String, Long>) {
+        val now = clock.millis()
+        synchronized(pending) {
+            for (key in listOf(hourKey(now), "DAY#${date(now)}")) {
+                val bucket = pending.getOrPut(key) { mutableMapOf() }
+                values.forEach { (name, value) -> bucket.merge(name, value, Long::plus) }
+            }
+        }
+    }
+
+    override fun requestFinished(status: Int, millis: Long) {
+        count("requests" to 1L, "duration" to millis,
+            "serverErrors" to if (status >= 500) 1L else 0L,
+            "clientErrors" to if (status in 400..499) 1L else 0L)
+    }
+
+    fun visit(kind: VisitKind) = count("views" to 1L, kind.name to 1L)
+
+    // Keep network writes off the request path. Only fixed counter names enter the buffer.
+    @jakarta.annotation.PreDestroy
+    @org.springframework.scheduling.annotation.Scheduled(fixedDelay = 30000)
+    fun flush() {
+        val snapshot = synchronized(pending) { pending.toMap().also { pending.clear() } }
+        snapshot.forEach { (key, counts) ->
+            try { repository.add(key, counts) }
+            catch (ex: Exception) { logger.warn("Failed to persist traffic counters for {}", key, ex) }
+        }
+    }
+
+    fun dashboard(range: String): Dashboard {
+        val now = clock.instant().atZone(ZoneId.of(properties.zone))
+        val hourly = range == "24h"
+        val size = when (range) { "24h" -> 24; "7d" -> 7; "30d" -> 30; else -> error("Invalid interval") }
+        val periods = (size - 1 downTo 0).map { offset ->
+            if (hourly) {
+                val hour = now.minusHours(offset.toLong()).withMinute(0).withSecond(0).withNano(0)
+                hourKey(hour.toInstant().toEpochMilli()) to hour.toOffsetDateTime().toString()
+            } else {
+                val day = now.toLocalDate().minusDays(offset.toLong())
+                "DAY#$day" to day.toString()
+            }
+        }
+        val data = repository.readBuckets(periods.map { it.first })
+        return Dashboard(properties.zone, periods.map { (key, label) ->
+            PeriodCounts(label, data[key].orEmpty() - "trackingSinceMillis")
+        })
+    }
+
     fun summary(requestedDate: String?): MonitoringSummary = repository.summary(requestedDate?.let { LocalDate.parse(it).toString() } ?: date(clock.millis()))
     private fun date(at: Long): String = Instant.ofEpochMilli(at).atZone(ZoneId.of(properties.zone)).toLocalDate().toString()
 }

@@ -1,0 +1,102 @@
+{
+  "3114": {
+    "name": "Sidney Crosby",
+    "source": "src/main/resources/research/nhl-athlete-hint-ideas-first-20.md"
+  },
+  "3101": {
+    "name": "Alex Ovechkin",
+    "source": "src/main/resources/research/nhl-athlete-hint-ideas-first-20.md"
+  },
+  "3895074": {
+    "name": "Connor McDavid",
+    "source": "src/main/resources/research/nhl-athlete-hint-ideas-first-20.md"
+  },
+  "4024123": {
+    "name": "Auston Matthews",
+    "source": "https://en.wikipedia.org/wiki/Auston_Matthews"
+  },
+  "4233563": {
+    "name": "Cale Makar",
+    "source": "https://en.wikipedia.org/wiki/Cale_Makar"
+  },
+  "3041969": {
+    "name": "Nathan MacKinnon",
+    "source": "https://en.wikipedia.org/wiki/Nathan_MacKinnon"
+  },
+  "5149125": {
+    "name": "Connor Bedard",
+    "source": "https://en.wikipedia.org/wiki/Connor_Bedard"
+  },
+  "3735": {
+    "name": "Patrick Kane",
+    "source": "https://en.wikipedia.org/wiki/Patrick_Kane"
+  },
+  "3114727": {
+    "name": "Leon Draisaitl",
+    "source": "https://en.wikipedia.org/wiki/Leon_Draisaitl"
+  },
+  "4320548": {
+    "name": "Quinn Hughes",
+    "source": "https://en.wikipedia.org/wiki/Quinn_Hughes"
+  },
+  "4565222": {
+    "name": "Jack Hughes",
+    "source": "https://en.wikipedia.org/wiki/Jack_Hughes"
+  },
+  "4024854": {
+    "name": "Matthew Tkachuk",
+    "source": "https://en.wikipedia.org/wiki/Matthew_Tkachuk"
+  },
+  "4319858": {
+    "name": "Brady Tkachuk",
+    "source": "https://en.wikipedia.org/wiki/Brady_Tkachuk"
+  },
+  "3114778": {
+    "name": "David Pastrnak",
+    "source": "https://en.wikipedia.org/wiki/David_Pastrnak"
+  },
+  "2563060": {
+    "name": "Nikita Kucherov",
+    "source": "https://en.wikipedia.org/wiki/Nikita_Kucherov"
+  },
+  "3124": {
+    "name": "Evgeni Malkin",
+    "source": "https://en.wikipedia.org/wiki/Evgeni_Malkin"
+  },
+  "5037": {
+    "name": "Steven Stamkos",
+    "source": "https://en.wikipedia.org/wiki/Steven_Stamkos"
+  },
+  "5571": {
+    "name": "Sergei Bobrovsky",
+    "source": "https://en.wikipedia.org/wiki/Sergei_Bobrovsky"
+  },
+  "2976847": {
+    "name": "Andrei Vasilevskiy",
+    "source": "https://en.wikipedia.org/wiki/Andrei_Vasilevskiy"
+  },
+  "2273": {
+    "name": "Corey Perry",
+    "source": "https://en.wikipedia.org/wiki/Corey_Perry"
+  },
+  "3995": {
+    "name": "Drew Doughty",
+    "source": "https://en.wikipedia.org/wiki/Drew_Doughty"
+  },
+  "3648002": {
+    "name": "Jack Eichel",
+    "source": "https://en.wikipedia.org/wiki/Jack_Eichel"
+  },
+  "5164": {
+    "name": "Erik Karlsson",
+    "source": "https://en.wikipedia.org/wiki/Erik_Karlsson"
+  },
+  "5160": {
+    "name": "John Tavares",
+    "source": "https://en.wikipedia.org/wiki/John_Tavares"
+  },
+  "5428": {
+    "name": "Taylor Hall",
+    "source": "https://en.wikipedia.org/wiki/Taylor_Hall"
+  }
+}

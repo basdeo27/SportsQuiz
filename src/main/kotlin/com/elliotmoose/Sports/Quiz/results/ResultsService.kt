@@ -20,7 +20,12 @@ class ResultsService(
 
     fun saveResult(result: QuizResult) {
         resultRepository.saveResult(result)
-        monitoring.quizCompleted("QUIZ#${result.quizId}", CompletionType.valueOf(result.quizType.name), result.completedAtMillis)
+        monitoring.quizResult("QUIZ#${result.quizId}", CompletionType.valueOf(result.quizType.name),
+            result.completedAtMillis, mapOf(
+                "difficulty_${result.difficulty.name}" to 1L,
+                "league_${result.leagues.singleOrNull()?.name ?: "MIXED"}" to 1L,
+                "scored" to 1L, "points" to result.score.toLong()
+            ))
     }
 }
 

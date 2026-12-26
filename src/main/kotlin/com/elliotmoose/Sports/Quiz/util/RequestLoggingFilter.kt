@@ -32,6 +32,10 @@ class RequestLoggingFilter(private val mapper: ObjectMapper, private val monitor
         finally {
             val route = request.getAttribute(HandlerMapping.BEST_MATCHING_PATTERN_ATTRIBUTE)?.toString() ?: "unmatched"
             if (response.status >= 400) monitoring.endpointError(request.method.takeIf { it in setOf("GET", "POST", "PUT", "DELETE", "PATCH", "HEAD", "OPTIONS") } ?: "OTHER", route, response.status)
+            if (request.requestURI.startsWith("/v0/") && !request.requestURI.startsWith("/v0/monitoring") &&
+                request.method != "OPTIONS") {
+                monitoring.requestFinished(response.status, (System.nanoTime() - started) / 1_000_000)
+            }
             val event = mapper.writeValueAsString(mapOf(
                 "event" to "http_request", "requestId" to requestId, "method" to request.method,
                 // Deliberately omit query strings, headers and bodies: they may contain credentials or email addresses.

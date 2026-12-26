@@ -87,6 +87,10 @@ def prepare(directory):
     directory.mkdir(parents=True, exist_ok=True)
     (directory / "backend").mkdir(exist_ok=True)
     shutil.copyfile(jars[0], directory / "backend/app.jar")
+    worker = directory / "backend/research"
+    worker.mkdir(exist_ok=True)
+    for module in (Path(__file__).resolve().parent / "research").glob("*.py"):
+        shutil.copyfile(module, worker / module.name)
     write_json("frontend/dist/release.json", {"commit": commit})
     archive = directory / "frontend.tar.gz"
     with tarfile.open(archive, "w:gz") as bundle:
@@ -217,6 +221,10 @@ def runtime_environment(previous):
         raise ReleaseError("Configure application AWS credentials in Lightsail or the APP_AWS_* GitHub secrets. CI role credentials are never copied into the application.")
     environment.update(SPRING_PROFILES_ACTIVE="prod", QUIZ_STORAGE="dynamo", AWS_REGION=required("AWS_REGION"),
                        FRONTEND_URL=https_root(required("SITE_URL")))
+    if "QUIZ_MONITORING_ADMIN_IDS" in os.environ:
+        environment.pop("QUIZ_MONITORING_ADMIN_IDS", None)
+        if os.environ["QUIZ_MONITORING_ADMIN_IDS"].strip():
+            environment["QUIZ_MONITORING_ADMIN_IDS"] = os.environ["QUIZ_MONITORING_ADMIN_IDS"].strip()
     for name in ("MISTRAL_API_KEY", "MONITORING_API_KEY", "MAIL_FROM", "DAILY_LOGIN_REQUIRED"):
         if os.environ.get(name):
             environment[name] = os.environ[name]
@@ -310,8 +318,11 @@ def publish_frontend(directory, manifest):
     for name in ("index.html", "release.json"):
         aws("s3", "cp", frontend / name, f"{destination}/{name}", "--cache-control", "no-cache,no-store,must-revalidate",
             "--content-type", "text/html" if name.endswith("html") else "application/json", "--only-show-errors", json_result=False)
+    # Direct requests for the React admin route must also load the current app shell.
+    aws("s3", "cp", frontend / "index.html", f"{destination}/admin", "--cache-control", "no-store",
+        "--content-type", "text/html", "--only-show-errors", json_result=False)
     invalidation = aws("cloudfront", "create-invalidation", "--distribution-id", required("CLOUDFRONT_DISTRIBUTION_ID"),
-                       "--paths", "/", "/index.html", "/release.json")
+                       "--paths", "/", "/index.html", "/release.json", "/admin")
     aws("cloudfront", "wait", "invalidation-completed", "--distribution-id", required("CLOUDFRONT_DISTRIBUTION_ID"),
         "--id", invalidation["Invalidation"]["Id"], json_result=False)
     root = https_root(required("SITE_URL"))
