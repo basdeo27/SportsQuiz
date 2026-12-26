@@ -234,9 +234,7 @@ export default function App() {
   const [authEmail, setAuthEmail] = useState("");
   const [authPassword, setAuthPassword] = useState("");
   const [authRestoring, setAuthRestoring] = useState(true);
-  const [authLegacyUsername, setAuthLegacyUsername] = useState("");
   const [resetToken, setResetToken] = useState<string | null>(null);
-  const [authLinkLegacy, setAuthLinkLegacy] = useState(false);
   const [authPendingEmail, setAuthPendingEmail] = useState("");
   const [authVerificationToken, setAuthVerificationToken] = useState<string | null>(null);
   const [authVerifyPassword, setAuthVerifyPassword] = useState("");
@@ -515,8 +513,6 @@ export default function App() {
     setAuthEmail("");
     setAuthPassword("");
     setAuthNickname("");
-    setAuthLegacyUsername("");
-    setAuthLinkLegacy(false);
     setAuthNotice(null);
     setError(null);
   };
@@ -531,9 +527,9 @@ export default function App() {
   const login = async () => {
     setLoading(true); setError(null); setAuthNotice(null);
     try {
-      const response = await apiFetch(`${API_BASE_URL}/account/${authLinkLegacy ? "link-email" : "login"}`, {
+      const response = await apiFetch(`${API_BASE_URL}/account/login`, {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email: authEmail, password: authPassword, ...(authLinkLegacy ? { username: authLegacyUsername } : {}) })
+        body: JSON.stringify({ email: authEmail, password: authPassword })
       });
       const payload = await response.json();
       if (!response.ok) {
@@ -1243,16 +1239,13 @@ export default function App() {
         {screen === "login" && (
           <section className="card hero">
             <p className="eyebrow">Welcome back</p>
-            <h1>{authLinkLegacy ? "Link your email" : "Log in"}</h1>
+            <h1>Log in</h1>
             {returnToDaily && leaderboardEnabled && <p className="supporting">Log in before starting your ranked attempt. Returning players resume their existing challenge.</p>}
             {authNotice && <p className="message success" role="status">{authNotice}</p>}
-            {authLinkLegacy && <p className="supporting">Link an older username account to an email address to keep your existing scores.</p>}
             <form
               className="quiz__form"
               onSubmit={(e) => { e.preventDefault(); login(); }}
             >
-              {authLinkLegacy && <input aria-label="Existing username" placeholder="Existing username" value={authLegacyUsername}
-                onChange={(event) => setAuthLegacyUsername(event.target.value)} required disabled={loading} />}
               <input
                 type="text"
                 aria-label="Email address"
@@ -1272,12 +1265,9 @@ export default function App() {
                 onChange={(e) => setAuthPassword(e.target.value)}
                 disabled={loading}
               />
-              {!authLinkLegacy && <button className="ghost-button" type="button" disabled={loading} onClick={() => {
+              <button className="ghost-button" type="button" disabled={loading} onClick={() => {
                 setAuthPassword(""); setAuthNotice(null); setError(null); setResetToken(null); setScreen("password-recovery");
-              }}>Forgot password?</button>}
-              <button className="ghost-button" type="button" onClick={() => { setAuthLinkLegacy(!authLinkLegacy); setError(null); }}>
-                {authLinkLegacy ? "Back to email login" : "Link an existing username account"}
-              </button>
+              }}>Forgot password?</button>
               {error && <div className="message error">{error}</div>}
               <div className="quiz__actions">
                 <button className="primary-button" type="submit" disabled={loading}>
