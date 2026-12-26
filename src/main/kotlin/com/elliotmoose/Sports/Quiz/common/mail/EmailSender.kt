@@ -7,7 +7,7 @@ import org.springframework.context.annotation.Profile
 import org.springframework.stereotype.Component
 import java.util.concurrent.ConcurrentHashMap
 
-data class EmailMessage(val to: String, val subject: String, val text: String)
+data class EmailMessage(val to: String, val subject: String, val text: String, val html: String)
 interface EmailSender { fun send(message: EmailMessage) }
 
 @ConfigurationProperties("quiz.mail")

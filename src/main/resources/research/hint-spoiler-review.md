@@ -64,3 +64,7 @@ All 300 audio-event research leads and all final image/social assets require rev
 ## Future authoring
 
 Updated the three research banks, daily-hint authoring guidance and generation prompt to forbid direct answers in every reveal position, including names/nicknames in metadata, filenames, captions, subtitles and spoken audio. Original source wording stays in linked author research. These are authoring instructions, not an automated media-content detector.
+
+## 27 October 2026 story-hint expansion
+
+Added category 11 to all 60 athlete sections: 300 narrative TEXT candidates. All new display text passed case- and accent-insensitive target-name checks and editorial spoiler review. Sources and named context remain author-only. Existing numbered selections were preserved. The original rodeo and interpreter sample hints were also corrected; see [the example review](story-hint-example-review.md). This adds text candidates only and does not change the outstanding media-review statuses above.

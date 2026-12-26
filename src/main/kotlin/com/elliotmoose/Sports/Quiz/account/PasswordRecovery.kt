@@ -5,7 +5,7 @@ import com.elliotmoose.Sports.Quiz.account.properties.AuthenticationProperties
 import com.elliotmoose.Sports.Quiz.account.repository.AccountRepository
 import com.elliotmoose.Sports.Quiz.account.repository.AuthSession
 import com.elliotmoose.Sports.Quiz.account.repository.AuthSessionRepository
-import com.elliotmoose.Sports.Quiz.common.mail.EmailMessage
+import com.elliotmoose.Sports.Quiz.common.mail.AccountEmails
 import com.elliotmoose.Sports.Quiz.common.mail.EmailSender
 import jakarta.annotation.PreDestroy
 import jakarta.validation.Valid
@@ -81,13 +81,12 @@ class PasswordRecovery(
         if (!tokens.saveIfExpired(cooldown, now)) return
         val secret = encode(ByteArray(32).also(random::nextBytes))
         val key = "RESET#${hash(secret)}"
+        val resetMinutes = 30L
         val link = "${properties.frontendUrl.trimEnd('/')}#resetPassword=$secret"
         tokens.save(AuthSession(key, account.id, fingerprint(account),
-            now + Duration.ofMinutes(30).toMillis(), "RESET_PASSWORD"))
+            now + Duration.ofMinutes(resetMinutes).toMillis(), "RESET_PASSWORD"))
         try {
-            sender.send(EmailMessage(email, "Reset your Sports Quiz password",
-                "Choose a new password for Sports Quiz using this link:\n\n$link\n\n" +
-                    "This link expires in 30 minutes and works once. If you didn't request it, ignore this email."))
+            sender.send(AccountEmails.reset(email, link, resetMinutes))
         } catch (ex: Exception) {
             tokens.delete(key)
             throw ex

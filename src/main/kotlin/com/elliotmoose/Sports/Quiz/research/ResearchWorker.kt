@@ -55,11 +55,11 @@ class ResearchWorker(
                 }, 30, 30, TimeUnit.SECONDS)
                 try {
                     process.outputStream.use {
-                        mapper.writeValue(it, AthleteHints.workerInput(a.run))
+                        mapper.writeValue(it, jobs.workerInput(a.run))
                     }
                     process.inputStream.bufferedReader().useLines { lines ->
                         for (line in lines) {
-                            if (!jobs.append(a, mapper.readValue(line, ResearchHint::class.java))) return
+                            if (!jobs.append(a, mapper.readTree(line))) return
                         }
                     }
                     jobs.finish(a, if (process.waitFor() == 0) null else "Worker exited unsuccessfully")

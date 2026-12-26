@@ -26,7 +26,7 @@ for one format do not silently influence another.
 
 ## Current implementation
 
-Each run and its summary carry a format with content type `athlete_hint`,
+Each run and its summary carry a format. The legacy API default has content type `athlete_hint`,
 topic `nhl` and schema version `1`. Candidates inherit that format from
 their enclosing run. Keep it with each candidate when exporting or moving
 candidates into separate records. Older records without a format default to
@@ -38,17 +38,83 @@ NHL hints. Unknown formats fail before provider access.
 | Spring AthleteHints | Build worker input and validate candidate order, player ID and size |
 | scripts/research/main.py | Read one job, choose a registered handler and stream JSON lines |
 | scripts/research/provider.py | Call Anthropic and return text and search result URLs |
-| scripts/research/athlete_hints.py | Build NHL prompts, check evidence URLs and resume per player |
+| scripts/research/athlete_hints.py | Build league-specific prompts, check evidence URLs and resume per player |
 
 The Python registry accepts a handler taking a job and an optional search
 function. Offline handlers receive no search function. A question fixture
 in `scripts/tests/test_daily_research.py` exercises routing without athletes.
 Both Docker builds package all Python modules in this directory.
 
-Before supporting a second content type end to end, move player selection,
-settings, progress and candidate storage out of the shared Kotlin queue.
-Keep existing API fields readable during migration. Scope daily deduplication
-to each schedule and preserve the original format and settings on retry.
+### Adding a format
+
+1. Register a Spring `ResearchHandler` bean with a unique format and stable
+   schedule key. Reserve `default` for NHL to preserve its daily IDs and cursor.
+   Implement subject selection, any extra settings limits, worker fields,
+   candidate checks and optional completion rules. Selection must be deterministic
+   and free of side effects because concurrent commits may repeat it.
+2. Register the matching tuple in Python's `HANDLERS`. The engine supplies
+   `format`, `runId` and `resumeAt`. Emit one JSON object per candidate with
+   a consecutive integer `index`. Keep payloads small enough that the entire
+   serialized run stays below 390,000 bytes.
+3. Exercise manual and scheduled runs, invalid output and resume. The question
+   fixture in ResearchJobsTest runs a Python subprocess through the same queue
+   without athlete fields. It is only registered in tests.
+
+Each format owns independent settings, cursor and daily deduplication.
+Formats share one FIFO queue and one lease. Manual request IDs are global.
+Retries keep the original subjects, settings, format and accepted checkpoints.
+Progress assumes an ordered batch with a fixed number of candidates per subject.
+Completing a generation run does not by itself count as editorial approval.
+
+New records use `subjects` and `candidates`. Old NHL records and requests
+remain readable via aliases. The NHL API returns both naming schemes. Send
+one naming scheme per request. Upgrade all writers together before enabling
+the queue because old binaries cannot read the new storage fields.
+
+## Admin voting
+
+All research formats share the same voting API. Use the authenticated admin
+session and CSRF protection described below. The server takes the reviewer ID
+from the session. The client sends only a vote.
+
+| Method and path under /v0/admin/research | Result |
+|---|---|
+| GET /runs/{id}/review | Current admin’s batch status and per-candidate results |
+| POST /runs/{id}/review/submit | Submit one completed batch for the authenticated admin |
+| POST /runs/{id}/review/reopen | Withdraw this admin’s submission and restore explicit draft choices |
+| GET /runs/{id}/candidates/{index}/review | Counts, current admin’s vote, policy and approval status |
+| PUT /runs/{id}/candidates/{index}/review | Send `{"vote":"UP"}` or `{"vote":"DOWN"}` and receive the updated result |
+
+Indices start at zero. Votes are private drafts until **Submit review**.
+Submitting requires a completed run. Every omitted candidate counts as a
+downvote from that reviewer. Only submitted reviewers enter the denominator.
+Repeating submission has no effect. Submitted choices are locked until
+**Reopen review**, which withdraws that admin’s votes immediately and restores
+the explicit choices as drafts. Other reviewers’ submissions remain in force.
+Approval requires the minimum respondent count and inclusive percentage
+of upvotes, without rounding.
+
+| Spring configuration | Default | Allowed values |
+|---|---|---|
+| `quiz.research.approval-percent` | 60 | Integer from 1 to 100 |
+| `quiz.research.minimum-responses` | 1 | Positive integer |
+
+With the defaults, zero votes leave a candidate unapproved. One upvote
+approves it, a 1–1 split removes approval and a 3–2 result qualifies exactly.
+Raise the minimum when multiple reviewers must weigh in before approval.
+Apply the same configuration to all replicas. Results use the current policy
+on every read, including older ballots. Votes by former admins remain recorded.
+
+DynamoDB stores each batch in a separate `REVIEW#<runId>#batch` item.
+Each reviewer has an independent set of choices and submission flag.
+A transaction updates the batch, status summary and approval counts together.
+Local storage uses a locked snapshot. Upgrade all replicas together.
+Legacy per-candidate votes become unsubmitted drafts, even if previously
+approved. The first edit or submission copies those choices to the new batch
+record. The old records remain available and never count twice.
+
+Voting does not publish content or create an audit history. Each approved
+hint counts once toward the player’s five-hint target.
 
 ## Decisions and roadmap
 
@@ -56,15 +122,14 @@ to each schedule and preserve the original format and settings on retry.
    Python gets one job over stdin and returns one candidate per stdout line.
    This keeps database credentials out of the worker and centralizes ownership
    checks. Local files support development. DynamoDB coordinates replicas.
-2. Build an admin dashboard for defaults, manual overrides, run progress,
-   cancellation, retries and individual athlete requests. Add presets later.
+2. The management dashboard handles defaults, manual overrides, progress,
+   cancellation and retries. Individual athlete requests and presets remain future work.
 3. Harden sourced Python research. Cache profiles,
    validate sources, check answer leaks and detect similar stories. Before
    enabling any paid provider, reserve estimated maximum costs atomically,
    reconcile actual usage and enforce a configurable daily cap across triggers.
-4. Add editorial review. Candidates start unapproved. Distinguish ignored
-   candidates from explicit rejections. Store edits, reason tags and comments.
-   Remove athletes from all queues at five approvals, with manual reopening.
+4. The review interface distinguishes unanswered candidates from downvotes. Store edits, reason tags and comments.
+   A changed vote can put a player back in the eligible pool.
 5. Add YouTube discovery, watch links, timestamp confidence, spoiler and
    rights notes. Keep discovery separate from media acquisition.
 6. Send a daily review digest. Retrieve relevant positives, negatives and
@@ -104,7 +169,7 @@ and preserve earlier checkpoints. Retries can incur additional charges.
 Leave paid runs disabled until spending controls in step 3 are in place.
 The engine never publishes these hints automatically.
 
-## Running Phase 1 locally
+## Running locally
 
 Run from the repository root with Java 21 and Python 3.10+ on PATH.
 The feature is disabled unless explicitly enabled. No paid API keys, Python
@@ -120,6 +185,85 @@ local administrator. The API uses the same account allowlist as monitoring
 Cookie-authenticated writes require `X-CSRF-Protection: 1` and an allowed browser
 origin. Use the existing frontend apiFetch helper or an admin bearer session.
 
+### Athlete pools
+
+New batches use the 2026 roster field `isAllStar`. While any all-star in
+any league has fewer than five approved candidates, only unfinished all-stars
+are eligible. Once all have five approvals, the engine selects other unfinished
+players. Each approved candidate counts once across all runs and formats for
+that league and player ID. Blank reviews and rejected candidates do not count.
+Local mock approvals count in the local research store. Keep development and
+production tables separate.
+
+A league with no eligible players skips its schedule and returns a conflict
+on manual requests. A batch can be smaller than requested. Previously saved
+hints remain reviewable. At claim time an outdated queued batch with ineligible
+subjects is cancelled with its checkpoints intact. Retrying it requires all
+remaining subjects to qualify. An already running worker finishes its snapshot.
+
+The dashboard opens on **All leagues** (topic `all`). Each manual or scheduled
+batch rotates through eligible NHL, NBA, MLB, NFL and EPL players in that order. Ten athletes
+means two per league when each has at least two eligible players. A smaller batch continues the rotation on the next run.
+Each roster wraps independently. Mixed subjects use IDs such as `nba:123`
+because numeric IDs can collide across leagues. The worker uses the prefix
+to select the league for each prompt. Single-league batches retain raw IDs.
+
+Select `nhl`, `nba`, `mlb`, `nfl` or `epl` to manage an individual league.
+Each choice has independent settings and a separate cursor. Existing NHL
+schedules continue unchanged. To switch to a single mixed daily batch,
+disable any individual schedules first and enable **All leagues**.
+Running both can repeat players and increase costs. API requests without
+a format still use NHL for compatibility.
+
+### Management dashboard
+
+Both admin tabs check `GET /v0/monitoring/admin-access` before loading data.
+This endpoint stays available when research is disabled. Signed-out visitors
+get a sign-in prompt and signed-in players get a link back to the quiz.
+Only admins see whether research is enabled. Each data endpoint continues
+to enforce its own access checks.
+
+With the backend running, start the frontend using `npm run dev` in
+`frontend/`. Sign in on the quiz homepage, open **Admin → Research** at
+`http://localhost:5173/admin?tab=research` and verify **Mock · offline**.
+The badge reports which provider path the server selects. It does not test
+credentials or measure spend. Paid actions prompt for confirmation.
+
+- **Daily schedule** controls defaults and automatic runs for the selected
+  format. Use an IANA time zone such as `America/Toronto`. Saving an enabled
+  schedule after its start time can trigger today's batch within a minute.
+- **Run now** queues a separate batch even with the timer off. Changing these
+  quantities leaves the schedule alone. If submission fails, retry the same
+  quantities in the same tab to reuse the request ID.
+- **Run history** lists all formats. It refreshes every five seconds during
+  active jobs and every 30 seconds otherwise. Cancel keeps saved candidates.
+  Retry resumes incomplete work until three attempts have been used.
+  The control record stores recent summaries alongside job updates. Older
+  records without a summary fall back to loading the corresponding run.
+
+For a smoke test, leave scheduling disabled, queue one athlete with two hints
+and check that history reaches two saved candidates and one completed athlete.
+
+### Reviewing saved hints
+
+In **Admin → Research → Run history**, select **Review hints** on a batch
+with saved candidates. The shortcut `/admin?tab=research&review=latest`
+opens the newest completed athlete batch in recent history. Links from run
+history keep the specific run ID. Partial batches show the hints saved at
+the time you opened the page. Reload to pick up later results.
+
+Select a player or use Previous and Next player. Each row displays the saved
+text, an HTTPS source when provided, the current admin’s choice and the
+overall result. Approve and Reject save a draft immediately. Use **Submit
+review** at the bottom of the page to finalize all players in the batch.
+Check the unanswered count before confirming. In run history, **Awaiting my
+review** includes Pending review and In progress batches. Clear the filter
+to see Reviewed batches and use **View review → Reopen review** to edit.
+The research job status remains separate from your review status. Mock hints are placeholders
+for testing this workflow. Opening a batch never launches new research.
+
+### API
+
 From a terminal with an admin token in ADMIN_TOKEN, start a manual run and
 check its status. Keep the same ID for retries of the POST. A new ID means a new run.
 
@@ -134,27 +278,28 @@ curl -fsS -H "$auth" "$base/runs/manual-$request_id"
 
 | API path relative to /v0/admin/research | Behavior |
 |---|---|
-| GET /settings | Read persisted defaults |
+| GET /mode | Server-selected AI mode as a boolean live flag. No credentials are returned. |
+| GET /formats | List registered content types, topics and schema versions |
+| GET /settings | Read defaults. Both settings routes accept query parameters such as `?contentType=athlete_hint&topic=nhl&schemaVersion=1`. |
 | PUT /settings | Replace defaults. Omitted fields revert to initial values. |
-| POST /runs | Required requestId UUID and optional athleteCount, hintsPerAthlete. Returns 202 with a summary. Replaying an ID returns the existing job. |
+| POST /runs | Required requestId UUID and optional subjectCount, candidatesPerSubject and format object. Returns 202 with a summary. Replaying an ID returns the existing job. |
 | GET /runs | Last 100 enqueued or retried runs with counts |
-| GET /runs/{id} | Settings snapshot, athlete IDs, status, attempts and saved candidates |
+| GET /runs/{id} | Settings snapshot, subjects, status, attempts and saved candidates |
 | POST /runs/{id}/cancel | Cancel queued or running work. Finished runs stay unchanged. |
 | POST /runs/{id}/retry | Requeue failed or cancelled work with remaining attempts. |
 
 Example full settings body with the timer enabled:
 
 ```json
-{"enabled":true,"time":"06:00","zone":"America/Toronto","athleteCount":10,"hintsPerAthlete":8}
+{"enabled":true,"time":"06:00","zone":"America/Toronto","subjectCount":10,"candidatesPerSubject":8}
 ```
 
 The timer starts disabled. It checks once a minute and catches up after the
 configured time on the same local day, including when first enabled. It does
 not backfill prior days. Changing the time does not retrigger a completed slot.
-Manual runs ignore the timer switch. Each job snapshots 1–50 athletes and 1–10
-candidates each. The player pool rotates through the 2026 NHL face roster.
-It is temporary and independent of the daily master athlete list. All output
-is test-only, has zero AI spend and has no route to publication.
+Manual runs ignore the timer switch. Each job snapshots 1–50 subjects and 1–10
+candidates each. The pools use the 2026 NHL, NBA, MLB, NFL and EPL face rosters.
+It is temporary and independent of the daily master athlete list. Local runs use synthetic output and incur no AI spend. Production runs can incur charges.
 
 ## Operations and storage
 
@@ -165,7 +310,7 @@ child is killed on the next watchdog check. Abandoned jobs can be reclaimed
 up to three attempts total. Explicit process failures require a manual retry.
 A failed write or a restart can replay uncommitted work. The worker gets a
 fixed executable and script path, minimal environment, a JSON input document
-and a zero-based resume offset. Kotlin validates athlete, sequence and size,
+and a zero-based resume offset. Kotlin checks sequence and delegates payload validation to the handler,
 then persists each full candidate before advancing. Worker stderr goes to logs.
 
 Local mode uses an atomic file replacement under `.research/` and a process
@@ -177,10 +322,13 @@ the server. Both container build paths include Python and the worker.
 With `QUIZ_STORAGE=dynamo`, enabling the feature uses the existing DynamoTables
 startup helper with `QUIZ_RESEARCH_TABLE` (default `sports-quiz-research`).
 It needs table and TTL setup permissions plus strongly consistent reads and
-transactional puts. Confirm production IAM before enabling. All replicas
+transactional puts. Existing tables also need `dynamodb:Scan` to rebuild
+approval counts from earlier ballots on upgrade or when the voting policy
+changes. Voting writes the updated ballot and counts in one transaction.
+Keep the same approval policy across replicas. Confirm IAM before enabling. All replicas
 must share the same regional table. The CONTROL item holds queue, recent IDs,
 cursor, settings and lease. Each RUN# item holds one job and its checkpoints.
-Every mutation compares the control revision and writes both records in one
+Every queue mutation compares the control revision and writes both records in one
 transaction. No process-local mutex is relied on between replicas. The active
 queue head is the global execution lock. No separate athlete lock is needed
 while there is one active run. Before adding parallelism, add athlete-level
@@ -189,12 +337,13 @@ claims and verify cancellation and budget enforcement across workers.
 The current engine uses full-record writes and retains run IDs for deduplication.
 Do not store video, transcripts or long research payloads inline. Split paid
 generation into per-candidate records before scaling up. No retention policy,
-feedback database, real budget ledger, email, dashboard or
+feedback database, real budget ledger, email or
 branch export is active in this phase.
 
 ## Checks
 
 ```sh
+npm --prefix frontend test
 ./gradlew test --tests '*ResearchJobsTest' --tests '*ResearchApiTest'
 python3 -m unittest discover -s scripts/tests -p test_release.py
 ```

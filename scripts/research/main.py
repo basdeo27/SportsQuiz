@@ -12,7 +12,8 @@ from . import athlete_hints, provider
 
 
 DEFAULT_FORMAT = ("athlete_hint", "nhl", 1)
-HANDLERS = {DEFAULT_FORMAT: athlete_hints.candidates}
+HANDLERS = {("athlete_hint", topic, 1): athlete_hints.candidates
+            for topic in (*athlete_hints.LEAGUES, "all")}
 
 
 def candidates(job, live=False):

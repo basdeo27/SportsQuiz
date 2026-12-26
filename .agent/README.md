@@ -1,5 +1,12 @@
 # Sports Quiz Agent Handoff
 
+For research work, read [the research design](../docs/daily-research.md#design-for-additional-quiz-formats).
+Keep the scheduler, run controls and review flow reusable across quiz formats.
+
+Face quizzes support roster year selection. See [face-rosters.md](../docs/face-rosters.md)
+for the 2025 archive, 2026 rosters, API and collection workflow; older face
+notes below predate the working face quiz flow.
+
 Daily ranked attempts, verified email authentication and basic monitoring updates are documented in
 [daily-leaderboard.md](daily-leaderboard.md). Read that before working on daily
 scores; the older runtime notes below predate that feature.

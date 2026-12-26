@@ -10,6 +10,9 @@ import software.amazon.awssdk.services.dynamodb.DynamoDbClient
 import software.amazon.awssdk.services.dynamodb.model.*
 
 interface ResearchRepository {
+    fun ballot(key: String): Ballot
+    fun ballots(): Sequence<Pair<String, Ballot>>
+    fun saveBallot(key: String, next: Ballot, control: ResearchControl): Boolean
     fun control(): ResearchControl
     fun run(id: String): ResearchRun?
     /** Commit the new control version and optional run together, or return false on contention. */
@@ -17,7 +20,8 @@ interface ResearchRepository {
 }
 
 class LocalResearchRepository(private val dir: Path, private val mapper: ObjectMapper) : ResearchRepository {
-    data class Snapshot(val control: ResearchControl, val runs: Map<String, ResearchRun>)
+    data class Snapshot(val control: ResearchControl, val runs: Map<String, ResearchRun>,
+                        val ballots: Map<String, Ballot> = emptyMap())
     private val file = dir.resolve("jobs.json")
     private companion object { val monitor = Any() }
 
@@ -29,14 +33,27 @@ class LocalResearchRepository(private val dir: Path, private val mapper: ObjectM
     override fun control() = read().control
     override fun run(id: String) = read().runs[id]
 
-    override fun commit(next: ResearchControl, run: ResearchRun?): Boolean = synchronized(monitor) {
+    override fun ballot(key: String) = read().ballots[key] ?: Ballot()
+
+    override fun ballots() = read().ballots.asSequence().map { it.key to it.value }
+
+    override fun saveBallot(key: String, next: Ballot, control: ResearchControl) = write { old ->
+        if (control.version != old.control.version + 1) return@write null
+        if (next.version != (old.ballots[key]?.version ?: 0L) + 1) null
+        else old.copy(control = control, ballots = old.ballots + (key to next))
+    }
+
+    override fun commit(next: ResearchControl, run: ResearchRun?) = write { old ->
+        if (next.version != old.control.version + 1) null
+        else old.copy(control = next, runs = if (run == null) old.runs else old.runs + (run.id to run))
+    }
+
+    private fun write(change: (Snapshot) -> Snapshot?): Boolean = synchronized(monitor) {
         FileChannel.open(dir.resolve("jobs.lock"), CREATE, WRITE).use { channel ->
             channel.lock().use {
-                val old = read()
-                if (next.version != old.control.version + 1) return false
+                val snapshot = change(read()) ?: return false
                 val tmp = dir.resolve("jobs.tmp")
-                val runs = if (run == null) old.runs else old.runs + (run.id to run)
-                mapper.writeValue(tmp.toFile(), Snapshot(next, runs))
+                mapper.writeValue(tmp.toFile(), snapshot)
                 Files.move(tmp, file, ATOMIC_MOVE, REPLACE_EXISTING)
                 true
             }
@@ -56,22 +73,41 @@ class DynamoResearchRepository(
         ?: ResearchControl()
     override fun run(id: String) = read("RUN#$id")?.let { mapper.readValue(it, ResearchRun::class.java) }
 
-    private fun put(key: String, data: Any): Put.Builder {
+    private fun put(key: String, data: Any, version: Long? = null): Put.Builder {
         val json = mapper.writeValueAsString(data)
         check(json.toByteArray().size < 390_000) { "Research record too large" }
         val item = mutableMapOf("id" to str(key), "payload" to str(json))
-        if (data is ResearchControl) item["revision"] = str(data.version.toString())
+        if (version != null) item["revision"] = str(version.toString())
         return Put.builder().tableName(table).item(item)
     }
 
-    override fun commit(next: ResearchControl, run: ResearchRun?): Boolean {
-        val control = put("CONTROL", next)
-        if (next.version == 1L) control.conditionExpression("attribute_not_exists(id)")
-        else control.conditionExpression("#rev = :old")
+    override fun ballot(key: String) = read(key)?.let { mapper.readValue(it, Ballot::class.java) } ?: Ballot()
+
+    override fun ballots() = client.scanPaginator {
+        it.tableName(table).consistentRead(true).filterExpression("begins_with(id, :prefix)")
+            .expressionAttributeValues(mapOf(":prefix" to str("REVIEW#")))
+    }.items().asSequence().map { item ->
+        item.getValue("id").s() to mapper.readValue(item.getValue("payload").s(), Ballot::class.java)
+    }
+
+    override fun saveBallot(key: String, next: Ballot, control: ResearchControl) =
+        transact(control, guarded(key, next, next.version))
+
+    override fun commit(next: ResearchControl, run: ResearchRun?) =
+        transact(next, run?.let { put("RUN#${it.id}", it).build() })
+
+    private fun guarded(key: String, data: Any, version: Long): Put {
+        val guard = put(key, data, version)
+        if (version == 1L) guard.conditionExpression("attribute_not_exists(id)")
+        else guard.conditionExpression("#rev = :old")
             .expressionAttributeNames(mapOf("#rev" to "revision"))
-            .expressionAttributeValues(mapOf(":old" to str((next.version - 1).toString())))
-        val writes = mutableListOf(TransactWriteItem.builder().put(control.build()).build())
-        if (run != null) writes += TransactWriteItem.builder().put(put("RUN#${run.id}", run).build()).build()
+            .expressionAttributeValues(mapOf(":old" to str((version - 1).toString())))
+        return guard.build()
+    }
+
+    private fun transact(control: ResearchControl, extra: Put?): Boolean {
+        val writes = listOfNotNull(guarded("CONTROL", control, control.version), extra)
+            .map { TransactWriteItem.builder().put(it).build() }
         return try {
             client.transactWriteItems { it.transactItems(writes) }
             true

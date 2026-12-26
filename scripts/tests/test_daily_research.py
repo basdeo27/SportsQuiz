@@ -48,3 +48,19 @@ class DailyResearchTest(unittest.TestCase):
         with patch.dict(main.HANDLERS, {("question", "history", 1): fixture}):
             result = list(main.candidates(dict(format=spec, resumeAt=0)))
         self.assertEqual(result, [{"index": 0, "text": "Example question"}])
+
+    def test_search_uses_each_players_league(self):
+        url = "https://example.org/story"
+        leagues = ["nhl", "nba", "mlb", "nfl", "epl"]
+        for topic in leagues + ["all"]:
+            expected = leagues if topic == "all" else [topic]
+            players = [dict(id=f"{league}:1" if topic == "all" else "1", name="Example Player")
+                       for league in expected]
+            job = dict(athletes=players, resumeAt=0, hintsPerAthlete=1,
+                       format=dict(contentType="athlete_hint", topic=topic, schemaVersion=1))
+            with patch.object(main.provider, "search", return_value=(
+                    json.dumps(dict(text="A memorable moment", source=url)), {url})) as search:
+                hints = list(main.candidates(job, live=True))
+                self.assertEqual([h["athleteId"] for h in hints], [p["id"] for p in players])
+                for call, league in zip(search.call_args_list, expected):
+                    self.assertIn(f"Research {league.upper()} player", call.args[0])

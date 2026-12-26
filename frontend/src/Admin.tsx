@@ -1,7 +1,9 @@
 import { useEffect, useState } from "react";
 import { Area, AreaChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import { apiFetch } from "./api";
+import { Research } from "./Research";
 import { SiteBrand } from "./SiteBrand";
+import { accessState, AdminNotice, type AccessState } from "./AdminAccess";
 import "./admin.css";
 
 type Counts = Record<string, number>;
@@ -14,6 +16,50 @@ const average = (n: number, d: number, unit = "") => d ? number(n / d) + unit : 
 const completed = (c: Counts) => modes.reduce((sum, key) => sum + (c[key] || 0), 0);
 
 export function Admin() {
+  const research = new URLSearchParams(location.search).get("tab") === "research";
+  const [access, setAccess] = useState<AccessState>("checking");
+  useEffect(() => {
+    let controller: AbortController;
+    function clear() {
+      controller?.abort();
+      setAccess("checking");
+    }
+    async function check() {
+      clear();
+      controller = new AbortController();
+      const { signal } = controller;
+      try {
+        const response = await apiFetch(base + "/v0/monitoring/admin-access", { signal });
+        const info = response.ok ? await response.json() : null;
+        if (!signal.aborted) setAccess(accessState(response.status, research, info?.researchEnabled));
+      } catch {
+        if (!signal.aborted) setAccess("unavailable");
+      }
+    }
+    const restore = (event: PageTransitionEvent) => { if (event.persisted) void check(); };
+    void check();
+    window.addEventListener("pagehide", clear);
+    window.addEventListener("pageshow", restore);
+    return () => {
+      controller.abort();
+      window.removeEventListener("pagehide", clear);
+      window.removeEventListener("pageshow", restore);
+    };
+  }, [research]);
+  useEffect(() => {
+    document.title = (research ? "Research" : "Site overview") + " · funsportsquiz.com";
+  }, [research]);
+  return <main className="ops">
+    <header><SiteBrand /><small>ADMINISTRATION</small></header>
+    {(access === "allowed" || access === "disabled") && <nav aria-label="Administration">
+      <a href="/admin" aria-current={!research ? "page" : undefined}>Site overview</a>
+      <a href="/admin?tab=research" aria-current={research ? "page" : undefined}>Research</a>
+    </nav>}
+    {access !== "allowed" ? <AdminNotice state={access} /> : research ? <Research base={base} /> : <Overview />}
+  </main>;
+}
+
+function Overview() {
   const [range, setRange] = useState("7d");
   const [revision, refresh] = useState(0);
   const [data, setData] = useState<Dashboard>();
@@ -43,8 +89,7 @@ export function Admin() {
     };
   }, [range, revision]);
 
-  return <main className="ops">
-    <header><SiteBrand /><small>ADMINISTRATION</small></header>
+  return <>
     <div className="ops-title"><h1>Site overview</h1>
       <div>{["24h", "7d", "30d"].map(r => <button key={r} aria-pressed={r === range}
         onClick={() => setRange(r)}>{r}</button>)}
@@ -52,7 +97,7 @@ export function Admin() {
     </div>
     {data ? <Report data={data} hourly={range === "24h"} /> :
       <section role="status">{message} <a href="/">Back to quiz</a></section>}
-  </main>;
+  </>;
 }
 
 function Report({ data, hourly }: { data: Dashboard; hourly: boolean }) {

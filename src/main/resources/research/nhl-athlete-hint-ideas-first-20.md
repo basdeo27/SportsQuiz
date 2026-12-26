@@ -19,7 +19,7 @@ This is an initial expansion across selected athletes, not a completed replaceme
 
 ## Spoiler review — 26 October 2026
 
-All 20 athletes in this file were reviewed for direct answer disclosure across the ten categories. **Quotes shown between curly double quotation marks are the candidate display text**, including bracketed redactions. Everything after the closing quotation mark (speaker, context, source links and `Note:`) is **author-only metadata**, unless separately rewritten and checked for display. Athlete section titles and IDs are also author-only. Square brackets indicate an editorial replacement, not the speaker's original words.
+All 20 athletes in this file were reviewed for direct answer disclosure across the original ten categories and the new story category. **Quotes shown between curly double quotation marks are the candidate display text**, including bracketed redactions. Everything after the closing quotation mark (speaker, context, source links and `Note:`) is **author-only metadata**, unless separately rewritten and checked for display. Athlete section titles and IDs are also author-only. Square brackets indicate an editorial replacement, not the speaker's original words.
 
 - Never display or speak the target's full name, first name, surname, initials, accepted answer alias or identifying nickname in any hint, including the fifth hint. Quotes consisting principally of a nickname are marked **Excluded** and have no selectable hint marker. Recognisable catchphrases, numbers, accomplishments and indirect visual rebuses remain valid clues; they require inference rather than printing the answer.
 - Display image assets without these research titles or explanatory captions. Keep the target out of the image, and remove their names/nicknames from signs, jersey lettering, book/game covers, screenshots, watermarks, embedded text, captions, alt text and filenames. A relative's name can disclose an accepted surname answer: keep relatives' names and relationships in author notes, not visible captions.
@@ -117,6 +117,26 @@ All five: [Hockey Hall of Fame: A Life in Quotes](https://support.hhof.com/induc
 
 **Suggested five-hint order:** confetti → Canada/Russia quote → 215-point season → team timeline → 99 jersey. This ordering is an editorial suggestion.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A 1991 cartoon teamed a fictional version of him with Michael Jordan and Bo Jackson as crime-fighting sports heroes. The series was called ProStars.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Wayne_Gretzky). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He hosted Saturday Night Live in 1989. One of hockey’s biggest names stepped out of the rink and into live sketch comedy.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Wayne_Gretzky). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His trade to Los Angeles in 1988 caused such an uproar in Canada that politicians discussed whether anything could be done to stop it.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Wayne_Gretzky). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His childhood idol wore number 9. When that number was unavailable in junior hockey, he eventually adopted a doubled version that became inseparable from his career.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Wayne_Gretzky). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A Niagara wine business became part of his post-hockey career. Wine bottles joined skates and sticks among the products associated with the former player.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Wayne_Gretzky). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 02. Sidney Crosby — `nhl_002`
 
 **Selection status:** Not selected
@@ -192,6 +212,26 @@ Last three: [Sportsnet's report of Spittin’ Chiclets episode 195, 2019](https:
 
 **Suggested order:** dryer → mouthwash → Golden Goal audio → trophy cabinet → 87 jersey.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** The family dryer stood behind his basement practice net and took the consequences of stray pucks. The appliance became part of a famous childhood hockey story.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Sidney_Crosby). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His jersey number and an $8.7 million annual contract reflected his birthday: the seventh day of the eighth month in 1987.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Sidney_Crosby). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He lived with Mario Lemieux’s family during his early years in Pittsburgh. A teenage rookie’s landlord was also a hockey legend and team owner.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Sidney_Crosby). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** The stick and glove from his 2010 Olympic winning goal briefly went missing after the celebration. Equipment staff later helped track them down.
+  - **Author notes:** [Source](https://toronto.citynews.ca/2010/03/10/hockey-canada-finds-crosby-missing-gear-says-it-was-misplaced-rather-than-stolen/).
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** After winning the Cup in 2016, he handed it next to a teammate whose mother was seriously ill. The order of the celebration had personal meaning.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Sidney_Crosby). A family illness story; keep the tone respectful. Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 03. Alexander Ovechkin — `nhl_003`
 
 **Selection status:** Not selected
@@ -260,6 +300,26 @@ All five: [Wikiquote's sourced quotation index](https://en.wikiquote.org/wiki/Al
 
 **Suggested order:** machine → Bäckström image → hot-stick audio → 65-goal season → 8 jersey.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His mother won two Olympic gold medals in basketball. His route to elite sport began in a family already familiar with the top step of the podium.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Alexander_Ovechkin). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He lobbied for a car at the 2015 All-Star festivities, then arranged for the prize to benefit a special-hockey charity rather than keeping it.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Alexander_Ovechkin). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** In 2022, he signed a one-game football contract with Dynamo Moscow and scored in a friendly. His father had played football for the same club.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Alexander_Ovechkin). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A 2006 goal came while he was falling and sliding on his back. He still reached around and sent the puck into the net.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Alexander_Ovechkin). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Easy · TEXT** — **Display text:** His 2018 championship celebrations included swimming in a Georgetown waterfront fountain. The trophy tour became a summer-long public celebration.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Alexander_Ovechkin). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 04. Connor McDavid — `nhl_004`
 
 **Selection status:** Not selected
@@ -324,6 +384,26 @@ All five: [Wikiquote's sourced quotation index](https://en.wikiquote.org/wiki/Al
 - **[Hint: _]** **La Bamba celebrations in Edmonton:** a team-wide connection, therefore a difficult/non-unique clue; a radio or street-party audio brief works. [AP report, 2024](https://apnews.com/article/17268256c6fe002a260e92f9176db4b9). Do not use copyrighted song audio without arranging rights.
 
 **Suggested order:** Erie sign → cup/bust rebus → Rangers goal audio → 153-point season → 97 jersey.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His parents altered his age on an early registration so he could play with older children. He had already been practising on rollerblades in the basement.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Connor_McDavid). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He received exceptional-player status to enter the Ontario Hockey League at fifteen. The usual age rules were relaxed for a prospect considered unusually advanced.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Connor_McDavid). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A fight in junior hockey in 2014 left him with a broken hand. One punch temporarily interrupted the career of the sport’s most watched prospect.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Connor_McDavid). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A serious knee injury in 2019 led to an unconventional rehabilitation plan instead of immediate reconstructive surgery. A documentary followed the attempt to return.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Connor_McDavid). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He won the 2024 playoff MVP award even though his team lost the Final. Individual recognition arrived on the same night as a painful Game 7 defeat.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Connor_McDavid). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 05. Mario Lemieux — `nhl_005`
 
@@ -396,6 +476,26 @@ All five: [Pittsburgh Post-Gazette's 2014 long-form interview/history](https://n
 
 **Suggested order:** five scoring icons → anticipation quote → 1987 audio → 199-point season → 66 jersey.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His childhood hockey equipment included wooden kitchen spoons for sticks and bottle caps for pucks. The first arena was the family basement.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mario_Lemieux). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His first NHL goal came on the first shot of his first shift. A stolen puck immediately announced the arrival of a remarkable rookie.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mario_Lemieux). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** After a salary dispute, he initially refused to put on the drafting team’s jersey or shake its general manager’s hand. The awkward welcome preceded a long association.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mario_Lemieux). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He returned to play on the same day as his final radiation treatment in 1993. Even the opposing Philadelphia crowd gave him a standing ovation.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mario_Lemieux). Cancer treatment and recovery; keep the tone respectful. Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Deferred wages helped him become an owner of his financially troubled team in 1999. He later returned as a player while still part of the ownership group.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mario_Lemieux). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 06. Jaromír Jágr — `nhl_006`
 
 **Selection status:** Not selected
@@ -467,6 +567,26 @@ First three: [Sportsnet](https://www.sportsnet.ca/hockey/nhl/the-enduring-jaromi
 
 **Suggested order:** missing freight → weighted vest → 149-point season → long team timeline → 68 jersey.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His number commemorated the Prague Spring and the 1968 invasion of Czechoslovakia. A family history lesson was built into his hockey uniform.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Jarom%C3%ADr_J%C3%A1gr). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A travelling fan group wore black mullet wigs and jerseys from different stages of his career. The hairstyle became a costume that followed him between cities.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Jarom%C3%ADr_J%C3%A1gr). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A shipment of his bobbleheads was stolen before a Pittsburgh giveaway in 2024. Fans received vouchers, and the missing figures were recovered later that month.
+  - **Author notes:** [Source](https://www.sportsbusinessjournal.com/Articles/2024/03/26/pittsburgh-penguins-jaromir-jagr-bobbleheads-found/).
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He became an owner of his hometown club in Kladno while continuing to play. Few veterans have had such a direct say in their own team’s future.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Jarom%C3%ADr_J%C3%A1gr). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** As a child, he developed a demanding training routine that included hundreds of squats. His reputation for unusual strength began well before professional hockey.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Jarom%C3%ADr_J%C3%A1gr). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 07. Patrick Roy — `nhl_007`
 
 **Selection status:** Not selected
@@ -534,6 +654,26 @@ Last two: [ASAP transcript, 28 May 2003](https://www.asapsports.com/show_intervi
 - **[Hint: _]** **Plastic-rat/no-hiding-in-the-net anecdote:** historical fan discussion around his refusal to hide from thrown rats. [Community example](https://www.reddit.com/r/hockey/comments/13w4xcq). Prefer the original SI account linked above for factual wording; the Reddit thread establishes the fan reference only.
 
 **Suggested order:** butterfly → goalposts → rings → 63-save audio/stat → 33 jersey.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He talked to his goalposts and carefully stepped over the red and blue lines. Superstition was part of this goaltender’s preparation.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Patrick_Roy). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** After making a save during the 1993 Final, he winked at an opposing forward. The tiny gesture became one of the series’ best-remembered images.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Patrick_Roy). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A rival’s verbal jab prompted a reply about championship rings blocking his hearing. Jewellery became part of a famous hockey argument.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Patrick_Roy). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A disastrous nine-goal outing in Montreal in 1995 ended with him telling the team president he had played his final game for the club.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Patrick_Roy). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** In 2002, he raised his glove to show that he had stopped a shot, but the puck fell out. The premature flourish turned into an embarrassing goal.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Patrick_Roy). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 08. Martin Brodeur — `nhl_008`
 
@@ -605,6 +745,26 @@ Last three: [Sports Illustrated retirement report](https://www.si.com/nhl/2015/0
 **n/a** — no strong indirect social trend verified. The trapezoid is a good visual hint, but a rules connection alone is not evidence of a meme.
 
 **Suggested order:** bagel/can → trapezoid → goalie-goal audio → 48-win season → 30 jersey.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His father won an Olympic bronze medal as a goaltender, then became a professional sports photographer. Hockey and camera equipment both belonged in the family story.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Martin_Brodeur). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He began youth hockey as a forward. Filling in as a backup goalie led to a choice of positions when he was only seven.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Martin_Brodeur). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** In a 1997 playoff game, he shot the puck the length of the ice into an empty net. The goalkeeper briefly became the goal scorer.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Martin_Brodeur). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** The league introduced a trapezoid behind the goal to restrict where goalies could handle the puck. His exceptional puckhandling made him closely associated with the change.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Martin_Brodeur). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** After each of his club’s championship wins, he hosted a street-hockey tournament in his hometown. On that surface, he enjoyed playing forward instead of guarding the net.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Martin_Brodeur). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 09. Dominik Hašek — `nhl_009`
 
@@ -680,6 +840,26 @@ Last two: [Hot Goalies excerpt in quotation archive](https://hockeygoalies.org/b
 
 **Suggested order:** Slinky → Pardubice → Nagano shootout audio → 70 saves → 39 jersey.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His daughter sang lead vocals for the band that represented the Czech Republic at Eurovision in 2022. The family’s international stage extended beyond ice hockey.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Dominik_Ha%C5%A1ek). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He studied history and Czech at university and qualified as a teacher. His career included teaching high-school classes as well as stopping professional shooters.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Dominik_Ha%C5%A1ek). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** When he played inline hockey for fun, he took a defensive position rather than going in goal. A different surface offered a different job.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Dominik_Ha%C5%A1ek). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He came out of retirement in his mid-forties and helped his hometown club win the Czech championship in 2010. The comeback brought another domestic title.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Dominik_Ha%C5%A1ek). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He kept using a helmet-and-cage combination long after most NHL goalies had switched to newer masks. His equipment looked as distinctive as his acrobatic saves.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Dominik_Ha%C5%A1ek). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 10. Steve Yzerman — `nhl_010`
 
 **Selection status:** Not selected
@@ -751,6 +931,26 @@ Last two: [Christian Science Monitor](https://www.csmonitor.com/2005/1201/p20s01
 **n/a** — no verified indirect trend selected. The captain-hat and octopus clues work without inventing a social-media connection.
 
 **Suggested order:** knee brace → captain's hat → 1996 OT audio → 155-point season → 19 jersey.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He helped win the 2002 championship on a badly damaged knee, then underwent surgery to realign the joint. Recovery cost him most of the following regular season.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Steve_Yzerman). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** After the 1998 championship, he brought the Cup to Vladimir Konstantinov in his wheelchair. A teammate’s recovery mattered more than an ordinary trophy photograph.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Steve_Yzerman). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His 1996 double-overtime playoff winner followed a turnover by Wayne Gretzky. One long shot ended an exhausting Game 7.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Steve_Yzerman). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Under coach Scotty Bowman, he changed from a spectacular scorer into a more defensive, team-first centre. The adjustment helped turn a star’s team into a champion.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Steve_Yzerman). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** After spending his entire NHL playing career in Detroit, he moved into management and became general manager in Tampa Bay. The second career took him to a new city.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Steve_Yzerman). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 11. Joe Sakic — `nhl_011`
 
@@ -824,6 +1024,26 @@ Last two: [Mile High Sports interview](https://milehighsports.com/simply-super-f
 
 **Suggested order:** empty speech bubble → Burnaby sign → 2002 final audio → 118-point season → 19/91 jersey.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A snowblower accident broke three fingers while he was already resting an injured back. An ordinary winter chore made a difficult final season even harder.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Joe_Sakic). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Croatian was his first language at home in British Columbia. He did not begin learning English until kindergarten.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Joe_Sakic). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A lucrative Rangers offer sheet in 1997 tested whether Colorado could keep him. The Avalanche matched it rather than lose their captain.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Joe_Sakic). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** After winning the championship in 2001, he handed the Cup straight to Ray Bourque. The veteran teammate got to lift it before the captain did.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Joe_Sakic). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He stayed with the same franchise when it moved from Quebec City to Denver. Its first season in the new city ended with a championship.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Joe_Sakic). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 12. Brett Hull — `nhl_012`
 
 **Selection status:** Not selected
@@ -895,6 +1115,26 @@ First three: [AP / Deseret News, 15 October 2005 press conference](https://www.d
 
 **Suggested order:** golden bread → Hall/Oates rebus → crease audio → 86-goal season → 16 jersey.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Canada passed him over for the 1986 World Championship, so the dual citizen accepted an invitation from the United States. He represented the Americans thereafter.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Brett_Hull). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His voice appeared in What’s New, Scooby-Doo?, playing the captain of an American hockey team. Cartoon mystery-solving joined his off-ice activities.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Brett_Hull). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He regularly played celebrity golf tournaments and was rated among North America’s best athlete golfers. He sometimes said he preferred golf to hockey.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Brett_Hull). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His 1999 championship-winning overtime goal sparked an argument about a skate in the crease. The celebration and the rule dispute remain linked.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Brett_Hull). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His father was already a Hockey Hall of Famer when he was inducted in 2009. The ceremony added a second generation to the family’s place in the Hall.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Brett_Hull). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 13. Mark Messier — `nhl_013`
 
 **Selection status:** Not selected
@@ -965,6 +1205,26 @@ Last two: [NHL retrospective, 2017](https://www.nhl.com/news/mark-messier-backed
 - **[Hint: _]** **The guarantee as a fan-post template:** newspaper-style predictions and anniversary references. [Rangers fan example](https://www.reddit.com/r/rangers/comments/uzsrl0). Use an original newspaper graphic rather than a portrait or a scan of the original paper.
 
 **Suggested order:** moose → newspaper → Game 6 audio → six Cups → 11 jersey.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A potato-chip commercial had him lose a bet and play for a local beer-league team. The advertising joke was that he could not stop at one chip.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mark_Messier). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His business interests included a beach resort on Harbour Island in the Bahamas. The setting was much warmer than the place where he earned his living.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mark_Messier). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** Before a must-win playoff game in 1994, he publicly promised victory. He then scored a hat trick to help make the prediction come true.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mark_Messier). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He wore a firefighter’s helmet during an emotional New York home-opener tribute after the September 11 attacks. The ceremony connected hockey with the city’s first responders.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mark_Messier). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He captained championship teams in both Edmonton and New York. Winning with two different franchises became a distinctive part of his leadership reputation.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mark_Messier). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 14. Ray Bourque — `nhl_014`
 
@@ -1038,6 +1298,26 @@ Last two: [NHL profile](https://www.nhl.com/news/topic/nhl-100-greatest-players/
 
 **Suggested order:** mission checklist → Esposito image → Boston celebration audio → five Norris trophies → 7/77 jerseys.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He co-owns Tresca, an Italian restaurant in Boston’s North End. Retirement gave a famous defenceman a place in the restaurant business.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Ray_Bourque). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** During another player’s number-retirement ceremony, he pulled off his number 7 jersey to reveal number 77 underneath. The tribute doubled his familiar digit.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Ray_Bourque). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** After winning the Cup with Colorado in 2001, he brought it back for a public celebration in Boston. Fans celebrated a former captain’s triumph with another team.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Ray_Bourque). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His first Stanley Cup arrived after 22 NHL seasons. The championship handoff became especially emotional because the wait had lasted almost an entire career.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Ray_Bourque). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Both of his sons became professional hockey players. The family’s playing careers continued after their father’s long wait for a championship was finally over.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Ray_Bourque). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 15. Nicklas Lidström — `nhl_015`
 
 **Selection status:** Not selected
@@ -1108,6 +1388,26 @@ All five: [Mitch Albom's 2012 exit interview](https://www.mitchalbom.com/exit-in
 **n/a** — the Perfect Human/No Maintenance nicknames are documented, but no specific indirect social trend was verified. Use the object briefs as image hints instead.
 
 **Suggested order:** maintenance log → Gibraltar → centre-ice goal audio → seven Norris trophies → 5 jersey.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** After retiring in 2012, he and his wife bought a full-page newspaper advertisement to thank Detroit. Their farewell message recognised the city that had become home.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Nicklas_Lidstr%C3%B6m). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His first NHL hat trick did not arrive until he was forty. Three goals in one game supplied a surprisingly late first in a decorated career.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Nicklas_Lidstr%C3%B6m). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He scored the decisive goal in the 2006 Olympic final. A defenceman’s shot early in the third period delivered Sweden’s gold medal.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Nicklas_Lidstr%C3%B6m). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Detroit drafted him 53rd overall in 1989. A player later celebrated for exceptional reliability began as a third-round selection rather than a headline pick.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Nicklas_Lidstr%C3%B6m). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** In 2008, he became the first European-born and European-trained captain to lift the Stanley Cup. The win changed an old assumption about championship leadership.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Nicklas_Lidstr%C3%B6m). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 16. Teemu Selänne — `nhl_016`
 
@@ -1180,6 +1480,26 @@ First three: [Los Angeles Times feature, 2017](https://www.latimes.com/sports/du
 **n/a** — no indirect trend verified. The glove celebration is famous, but a clip of him performing it is a direct athlete hint and belongs in category 3.
 
 **Suggested order:** sports car → Kariya image → rookie-record audio → Olympic medals → 13/8 jerseys.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Before NHL stardom, he spent three years working as a kindergarten teacher while playing hockey in Finland. Young children were among his earliest daily teammates.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Teemu_Sel%C3%A4nne). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He entered Rally Finland under a pseudonym in the 1990s. His love of speed extended from skates to a World Rally Championship car.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Teemu_Sel%C3%A4nne). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He has a twin brother who works as a schoolteacher. The siblings chose very different careers.
+  - **Author notes:** [Source](https://www.latimes.com/archives/la-xpm-2006-may-06-sp-duckrep6-story.html).
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He opened a steakhouse in Laguna Beach in 2013. His second career brought Finnish sporting fame into a California restaurant.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Teemu_Sel%C3%A4nne). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** After breaking a rookie goal record in 1993, he tossed his glove into the air and pretended to shoot it down with his stick.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Teemu_Sel%C3%A4nne). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 17. Peter Forsberg — `nhl_017`
 
@@ -1256,6 +1576,26 @@ Those two: [Sveriges Radio, 2011](https://www.sverigesradio.se/artikel/4349785).
 
 **Suggested order:** clogs → Hirsch image → Lillehammer audio → Hart/Art Ross season → 21 jersey.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He imported and promoted Crocs in Sweden. The foam shoes became so associated with him that his nickname helped inspire a familiar Swedish term for them.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Peter_Forsberg). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His one-handed finish in the 1994 Olympic shootout became the image on a Swedish postage stamp. A hockey move travelled through the national mail.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Peter_Forsberg). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He owned harness-racing horses as well as investing in other businesses. Competitive interests continued well beyond the ice rink.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Peter_Forsberg). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** Philadelphia drafted him, then traded his rights in the enormous 1992 deal for another young star. He did not actually play for the Flyers until 2005.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Peter_Forsberg). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A 2011 NHL comeback lasted only two games. Persistent foot problems defeated an attempt to return years after his last sustained playing spell.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Peter_Forsberg). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 18. Eric Lindros — `nhl_018`
 
 **Selection status:** Not selected
@@ -1329,6 +1669,26 @@ First three: [CityNews, 8 November 2007](https://toronto.citynews.ca/2007/11/08/
 **n/a** — no strong indirect trend verified. Draft refusal, concussion history and the Legion of Doom are research connections, not automatically social trends.
 
 **Suggested order:** Oshawa locomotive → unsigned sweater → LeClair → six-point game audio → 88 jersey.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** After announcing his retirement, he donated $5 million to a London, Ontario hospital. The gift supported the place where he had received treatment.
+  - **Author notes:** [Source](https://www.nhlpa.com/news/hhof-2016-series-eric-lindros/).
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** When Quebec drafted him first overall in 1991, he refused to put on its jersey. His NHL career began with a highly public refusal to join the selecting team.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Eric_Lindros). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** Two clubs claimed they had completed a trade for him in 1992. An arbitrator had to decide whether Philadelphia or the New York Rangers owned his rights.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Eric_Lindros). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A teammate insisted he be taken to hospital during a 1999 road trip. Doctors found a collapsed lung rather than an ordinary injury to travel home with.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Eric_Lindros). Potentially life-threatening injury; describe the teammate’s intervention without sensationalising it. Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Before turning professional, he helped Oshawa win the 1990 Memorial Cup. Junior hockey had already made him a nationally watched prospect.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Eric_Lindros). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 19. Pavel Bure — `nhl_019`
 
@@ -1404,6 +1764,26 @@ All five: [CanucksArmy's translated interview compilation, 2012](https://canucks
 **n/a** — no strong indirect trend verified. A rocket emoji or generic speed edit is an editorial idea, not evidence of a player-specific social phenomenon.
 
 **Suggested order:** watchmaker → Valeri image → five-goal audio → 58-goal season → 10/96 jerseys.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His father was an Olympic swimmer who hoped his son would follow him into the pool. The son instead became famous for speed on ice.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Pavel_Bure). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His family had a watchmaking heritage connected with the Russian imperial court. The surname existed on luxury timepieces long before NHL highlights.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Pavel_Bure). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Vancouver selected him in the sixth round after checking appearances that other clubs had overlooked. The paperwork helped establish that he was eligible to be drafted.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Pavel_Bure). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His first NHL game in 1991 was scoreless for him, but his end-to-end rushes electrified the crowd. The excitement arrived before his first goal.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Pavel_Bure). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He scored five goals in the 1998 Olympic semifinal against Finland. One player accounted for most of his country’s scoring in a 7–4 win.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Pavel_Bure). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 20. Chris Pronger — `nhl_020`
 
@@ -1481,6 +1861,26 @@ All five: [Crossing Broad's 1 June 2010 report, quoting CSN Philadelphia and lin
 
 **Suggested order:** towel → wastebasket → penalty-shot audio → Hart/Norris season → 44/25 jerseys.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** During the 2010 Final, he took game pucks after losses and joked about throwing one away. A missing souvenir became part of the series’ gamesmanship.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Chris_Pronger). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** After hockey, he and his wife developed a luxury travel business. Arranging holidays became a new career.
+  - **Author notes:** [Source](https://www.nhl.com/news/chris-pronger-discusses-st-louis-blues-career-and-travel-business-329814252).
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He scored on a penalty shot in the 2006 Final, the first successful penalty shot in Stanley Cup Final history. His team still lost the game.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Chris_Pronger). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His contract was traded to Arizona after injuries had ended his playing days. The paperwork moved teams, but he never played a game for the new club.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Chris_Pronger). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Hartford traded him to St. Louis for Brendan Shanahan in 1995. Two future Hall of Famers changed places in a deal that shaped both clubs.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Chris_Pronger). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## Making the research prompt more useful
 
 1. **Fix the scope and cutoff:** “First 20 rows where sport = NHL, in workbook order; honours through [date]; NHL playing teams plus clearly separated international/junior stops.” This avoids current-total ambiguity and draft-rights teams appearing as playing teams.
@@ -1493,3 +1893,5 @@ All five: [Crossing Broad's 1 June 2010 report, quoting CSN Philadelphia and lin
 
 **Suggested next-batch prompt:** “Research the next 20 NHL athletes in source order using these ten categories. Aim for five quote options in each quote category, five dated audio-event leads and five indirect image briefs. Prefer original interviews and official box scores. Label translated/recollected quotes and missing originals. Include a five-hint difficulty progression. Only include social references with documentary evidence, maximum five; otherwise n/a. Do not depict the athlete in image hints or invent usable media URLs.”
 
+
+**Story-hint requirement for future research:** Add category 11 with five distinct, sourced narrative TEXT hints per athlete. Prefer unusual hobbies, childhood detours, unexpected jobs, inventions, acts of generosity and odd game incidents over routine award totals. Write original paraphrases with no target names, initials, aliases or identifying nicknames; keep sources and named context in author notes. For allegations or medical incidents, preserve outcomes and tone. Do not invent details to reach five.

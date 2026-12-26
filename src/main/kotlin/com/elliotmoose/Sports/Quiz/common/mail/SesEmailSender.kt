@@ -22,7 +22,10 @@ class SesEmailConfiguration {
                 .destination { it.toAddresses(message.to) }
                 .content(EmailContent.builder().simple(Message.builder()
                     .subject(Content.builder().data(message.subject).charset("UTF-8").build())
-                    .body(Body.builder().text(Content.builder().data(message.text).charset("UTF-8").build()).build())
+                    .body(Body.builder()
+                        .text(Content.builder().data(message.text).charset("UTF-8").build())
+                        .html(Content.builder().data(message.html).charset("UTF-8").build())
+                        .build())
                     .build()).build()).build())
         }
     }

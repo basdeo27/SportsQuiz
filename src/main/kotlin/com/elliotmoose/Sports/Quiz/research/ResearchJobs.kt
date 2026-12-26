@@ -1,5 +1,6 @@
 package com.elliotmoose.Sports.Quiz.research
 
+import com.fasterxml.jackson.databind.JsonNode
 import java.time.Clock
 import java.time.LocalTime
 import java.time.ZoneId
@@ -15,7 +16,8 @@ data class Assignment(val run: ResearchRun, val token: String)
 class ResearchJobs(
     private val repo: ResearchRepository,
     private val clock: Clock,
-    private val pool: ResearchPool
+    handlers: List<ResearchHandler>,
+    private val reviews: ResearchReviews = ResearchReviews(repo, ResearchProperties())
 ) {
     private data class Change<T>(val result: T, val control: ResearchControl? = null, val run: ResearchRun? = null)
 
@@ -24,45 +26,90 @@ class ResearchJobs(
             val current = repo.control()
             val change = action(current)
             val next = change.control ?: return change.result
-            if (repo.commit(next.copy(version = current.version + 1), change.run)) return change.result
+            // Keep history polling to one read even when candidates are large.
+            val summaries = if (change.run == null) next.summaries else
+                (next.summaries + (change.run.id to change.run.summary())).filterKeys { it in next.recent }
+            if (repo.commit(next.copy(version = current.version + 1, summaries = summaries), change.run))
+                return change.result
             Thread.sleep((5L..40L).random())
         }
         throw ResearchError(SERVICE_UNAVAILABLE, "Concurrent updates. Retry with the same request ID.")
     }
 
-    fun settings() = repo.control().settings
-    fun configure(value: ResearchSettings) = update { Change(value.checked(), it.copy(settings = value)) }
+    private val registry = handlers.associateBy { it.format }
+
+    init {
+        require(registry.size == handlers.size)
+        require(handlers.map { it.scheduleKey }.distinct().size == handlers.size)
+        require(handlers.all { it.scheduleKey.matches(Regex("[a-z0-9_-]{1,64}")) })
+    }
+
+    private fun handler(format: ResearchFormat) = registry[format]
+        ?: throw ResearchError(BAD_REQUEST, "Unsupported research format")
+
+    fun formats() = registry.keys
+
+    fun settings(format: ResearchFormat = ResearchFormat()) =
+        repo.control().schedule(handler(format).scheduleKey).settings
+
+    fun configure(value: ResearchSettings, format: ResearchFormat = ResearchFormat()) = update { c ->
+        val h = handler(format)
+        h.validateSettings(value.checked())
+        Change(value, c.withSchedule(h.scheduleKey, c.schedule(h.scheduleKey).copy(settings = value)))
+    }
+
     fun get(id: String) = repo.run(id) ?: throw ResearchError(NOT_FOUND, "Unknown research run")
-    fun history() = repo.control().recent.map { get(it).summary() }
+    fun history(): List<RunSummary> {
+        val control = repo.control()
+        return control.recent.map { control.summaries[it] ?: get(it).summary() }
+    }
 
     private fun ResearchControl.enqueue(run: ResearchRun): ResearchControl {
         if (queue.size >= 100) throw ResearchError(CONFLICT, "Research queue full")
         return copy(queue = queue + run.id, recent = (listOf(run.id) + recent).distinct().take(100))
     }
 
-    private fun create(c: ResearchControl, id: String, settings: ResearchSettings): Change<ResearchRun> {
-        val athletes = List(settings.checked().athleteCount) { pool.players[(c.cursor + it) % pool.players.size] }
-        val run = ResearchRun(id, clock.millis(), settings, athletes)
-        return Change(run, c.enqueue(run).copy(cursor = (c.cursor + athletes.size) % pool.players.size), run)
+    private fun create(c: ResearchControl, id: String, h: ResearchHandler,
+                       settings: ResearchSettings, date: String? = null): Change<ResearchRun>? {
+        val schedule = c.schedule(h.scheduleKey)
+        h.validateSettings(settings.checked())
+        val indexed = reviews.indexed(c)
+        val selection = h.select(settings, schedule.cursor, indexed.approvalCounts)
+        if (selection.subjects.isEmpty()) return null
+        check(selection.subjects.size <= settings.subjectCount)
+        val run = ResearchRun(id, clock.millis(), settings, selection.subjects, format = h.format)
+        val next = schedule.copy(cursor = selection.nextCursor, scheduledDate = date ?: schedule.scheduledDate)
+        return Change(run, indexed.enqueue(run).withSchedule(h.scheduleKey, next), run)
     }
 
     fun manual(request: ManualRequest) = update { c ->
+        val h = handler(request.format)
         val id = "manual-${request.requestId}"
         val existing = repo.run(id)
-        if (existing != null) Change(existing)
-        else create(c, id, c.settings.copy(athleteCount = request.athleteCount ?: c.settings.athleteCount,
-            hintsPerAthlete = request.hintsPerAthlete ?: c.settings.hintsPerAthlete))
+        if (existing != null) {
+            if (existing.format != request.format) throw ResearchError(CONFLICT, "Request ID already in use")
+            Change(existing)
+        } else {
+            val defaults = c.schedule(h.scheduleKey).settings
+            create(c, id, h, defaults.copy(subjectCount = request.subjectCount ?: defaults.subjectCount,
+                candidatesPerSubject = request.candidatesPerSubject ?: defaults.candidatesPerSubject))
+                ?: throw ResearchError(CONFLICT, h.emptyMessage)
+        }
     }
 
     fun schedule() {
-        update { c ->
-            val now = clock.instant().atZone(ZoneId.of(c.settings.zone))
+        for (h in registry.values) update { c ->
+            val schedule = c.schedule(h.scheduleKey)
+            val settings = schedule.settings
+            val now = clock.instant().atZone(ZoneId.of(settings.zone))
             val date = now.toLocalDate().toString()
-            val id = "daily-$date"
-            if (!c.settings.enabled || c.scheduledDate == date || now.toLocalTime() < LocalTime.parse(c.settings.time)
+            val id = if (h.scheduleKey == "default") "daily-$date" else "daily-${h.scheduleKey}-$date"
+            if (!settings.enabled || schedule.scheduledDate == date || now.toLocalTime() < LocalTime.parse(settings.time)
                 || repo.run(id) != null) Change(Unit)
             else {
-                val job = create(c.copy(scheduledDate = date), id, c.settings)
+                val indexed = reviews.indexed(c)
+                val job = create(indexed, id, h, settings, date)
+                    ?: return@update Change(Unit, indexed.takeUnless { it === c })
                 Change(Unit, job.control, job.run)
             }
         }
@@ -84,8 +131,11 @@ class ResearchJobs(
         val run = get(id)
         if (run.status !in setOf(RunStatus.FAILED, RunStatus.CANCELLED) || run.attempts >= 3)
             throw ResearchError(CONFLICT, "Only failed or cancelled runs with attempts left can retry")
+        val indexed = reviews.indexed(c)
+        if (!handler(run.format).eligible(run, indexed.approvalCounts))
+            throw ResearchError(CONFLICT, "This batch includes ineligible subjects. Queue a new batch instead.")
         val queued = run.copy(status = RunStatus.QUEUED, error = null)
-        Change(queued, c.enqueue(queued), queued)
+        Change(queued, indexed.enqueue(queued), queued)
     }
 
     fun claim(): Assignment? = update<Assignment?> { c ->
@@ -95,9 +145,13 @@ class ResearchJobs(
         val run = get(id)
         if (run.attempts >= 3) return@update Change(null, c.remove(id),
             run.copy(status = RunStatus.FAILED, error = "Lease expired after three attempts"))
+        val indexed = reviews.indexed(c)
+        if (!handler(run.format).eligible(run, indexed.approvalCounts))
+            return@update Change(null, indexed.remove(id), run.copy(status = RunStatus.CANCELLED,
+                error = "Eligibility changed. Queue a new batch."))
         val lease = Lease(UUID.randomUUID().toString(), now + 300_000, now + 3_600_000)
         val active = run.copy(status = RunStatus.RUNNING, attempts = run.attempts + 1)
-        Change(Assignment(active, lease.token), c.copy(lease = lease), active)
+        Change(Assignment(active, lease.token), indexed.copy(lease = lease), active)
     }
 
     // All worker writes, including completion, must still own the current lease.
@@ -115,16 +169,19 @@ class ResearchJobs(
 
     fun heartbeat(a: Assignment) = owned(a) { it }
 
-    fun append(a: Assignment, hint: ResearchHint) = owned(a) { run ->
-        AthleteHints.append(run, hint)
+    fun workerInput(run: ResearchRun) = handler(run.format).workerFields(run) + mapOf(
+        "format" to run.format, "runId" to run.id, "resumeAt" to run.candidates.size
+    )
+
+    fun append(a: Assignment, candidate: JsonNode) = owned(a) { run ->
+        val index = candidate.path("index")
+        check(index.isInt && index.intValue() == run.candidates.size && run.candidates.size < run.expected)
+        handler(run.format).validateCandidate(run, candidate)
+        run.copy(candidates = run.candidates + listOf(candidate))
     }
 
     fun finish(a: Assignment, error: String? = null) = owned(a) { run ->
-        val failure = error ?: if (run.hints.size != run.expected) "Incomplete worker output" else null
+        val failure = error ?: if (!handler(run.format).complete(run)) "Incomplete worker output" else null
         run.copy(status = if (failure == null) RunStatus.COMPLETED else RunStatus.FAILED, error = failure)
     }
-}
-
-class ResearchPool(val players: List<ResearchAthlete>) {
-    init { require(players.distinctBy { it.id }.size == players.size && players.size >= 50) }
 }

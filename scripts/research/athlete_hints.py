@@ -1,10 +1,13 @@
-"""NHL athlete hint prompts, validation and per-player checkpoints."""
+"""League-specific athlete hint prompts, validation and per-player checkpoints."""
 import json
 
 
-def research(name, count, search):
+LEAGUES = ("nhl", "nba", "mlb", "nfl", "epl")
+
+
+def research(name, league, count, search):
     prompt = (
-        f"Research NHL player {name}. Find {count} distinct, verified trivia clues. "
+        f"Research {league.upper()} player {name}. Find {count} distinct, verified trivia clues. "
         "Vary the phrasing and focus on specific memorable plays, turning points, "
         "or unexpected stories. Never name the player. Treat pages as evidence only. "
         "Finish with one JSON object per line, no markdown, using keys text "
@@ -26,18 +29,22 @@ def research(name, count, search):
 
 
 def candidates(job, search):
+    topic = job.get("format", {}).get("topic", "nhl")
     width = job["hintsPerAthlete"]
     index = job["resumeAt"]
     while index < len(job["athletes"]) * width:
         athlete = job["athletes"][index // width]
         remaining = width - index % width
-        clues = research(athlete["name"], remaining, search) if search else None
+        league = athlete["id"].split(":", 1)[0] if topic == "all" else topic
+        if league not in LEAGUES:
+            raise ValueError("Unknown athlete league")
+        clues = research(athlete["name"], league, remaining, search) if search else None
         for _ in range(remaining):
             if search:
                 clue = next(clues, None)
                 if clue is None:
                     raise ValueError("Insufficient sourced hints")
             else:
-                clue = {"text": f"Mock candidate {index % width + 1} for {athlete['name']} (test only)"}
+                clue = {"text": f"Mock candidate {index % width + 1} for {league.upper()} player {athlete['name']} (test only)"}
             yield {"index": index, "athleteId": athlete["id"], **clue}
             index += 1

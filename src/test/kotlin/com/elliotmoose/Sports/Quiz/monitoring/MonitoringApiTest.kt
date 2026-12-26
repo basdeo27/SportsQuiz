@@ -30,6 +30,11 @@ class MonitoringApiTest {
         val player = requireNotNull(login("user", "user").getCookie("sports_quiz_session"))
         mvc.perform(get(path).cookie(player)).andExpect(status().isForbidden)
         val cookie = requireNotNull(login("admin@localhost.test", "admin").getCookie("sports_quiz_session"))
+        val access = "/v0/monitoring/admin-access"
+        mvc.perform(get(access)).andExpect(status().isUnauthorized)
+        mvc.perform(get(access).cookie(player)).andExpect(status().isForbidden)
+        val allowed = mvc.perform(get(access).cookie(cookie)).andExpect(status().isOk).andReturn().response
+        assertThat(mapper.readTree(allowed.contentAsString)["researchEnabled"].booleanValue()).isFalse()
         val report = mvc.perform(get(path).cookie(cookie)).andExpect(status().isOk).andReturn().response
         assertThat(report.getHeader("Cache-Control")).isEqualTo("no-store")
         assertThat(mapper.readTree(report.contentAsString)["periods"].size()).isEqualTo(7)

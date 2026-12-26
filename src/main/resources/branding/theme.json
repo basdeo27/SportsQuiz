@@ -1,0 +1,23 @@
+{
+  "name": "funsportsquiz",
+  "suffix": ".com",
+  "styles": {
+    "bg": "#0d121a",
+    "surface": "#151c26",
+    "surface-raised": "#1b2431",
+    "surface-inset": "#101720",
+    "text": "#f3f5f7",
+    "muted": "#a5b1c3",
+    "quiet": "#8795aa",
+    "line": "#2b3545",
+    "accent": "#ff7b6b",
+    "gold": "#e9c66e",
+    "radius": "16px",
+    "button-radius": "9px",
+    "button-text": "#191b22",
+    "body-font": "'Space Grotesk', Arial, sans-serif",
+    "heading-font": "'Bebas Neue', 'Arial Narrow', Arial, sans-serif",
+    "brand-spacing": "-0.045em",
+    "brand-weight": "800"
+  }
+}

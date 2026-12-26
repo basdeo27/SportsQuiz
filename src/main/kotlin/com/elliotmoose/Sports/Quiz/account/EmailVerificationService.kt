@@ -5,7 +5,7 @@ import com.elliotmoose.Sports.Quiz.account.properties.AuthenticationProperties
 import com.elliotmoose.Sports.Quiz.account.repository.AccountRepository
 import com.elliotmoose.Sports.Quiz.account.repository.AuthSession
 import com.elliotmoose.Sports.Quiz.account.repository.AuthSessionRepository
-import com.elliotmoose.Sports.Quiz.common.mail.EmailMessage
+import com.elliotmoose.Sports.Quiz.common.mail.AccountEmails
 import com.elliotmoose.Sports.Quiz.common.mail.EmailSender
 import org.slf4j.LoggerFactory
 import org.springframework.stereotype.Service
@@ -39,8 +39,8 @@ class EmailVerificationService(
         tokens.save(AuthSession(id, account.id, hash(email),
             clock.millis() + Duration.ofMinutes(properties.verificationMinutes).toMillis(), "VERIFY_EMAIL"))
         try {
-            sender.send(EmailMessage(email, "Verify your Sports Quiz email",
-                "Welcome to Sports Quiz. Open this link and confirm your password to verify your email:\n\n${properties.frontendUrl.trimEnd('/')}?verifyEmail=$token\n\nThis link expires in ${properties.verificationMinutes} minutes. If you did not request it, ignore this email."))
+            sender.send(AccountEmails.verify(email,
+                "${properties.frontendUrl.trimEnd('/')}?verifyEmail=$token", properties.verificationMinutes))
         } catch (ex: Exception) {
             tokens.delete(id)
             tokens.delete(cooldownId)

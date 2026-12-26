@@ -16,6 +16,15 @@ class DashboardController(
     private val properties: MonitoringProperties,
     private val service: MonitoringService
 ) {
+    @GetMapping("/admin-access")
+    fun access(@RequestHeader("Authorization", required = false) authorization: String?,
+               @org.springframework.beans.factory.annotation.Value("\${quiz.research.enabled:false}") research: Boolean
+    ): ResponseEntity<Map<String, Boolean>> {
+        val user = identities.resolve(authorization) ?: return ResponseEntity.status(401).build()
+        if (user.id.isBlank() || user.id !in properties.adminIds) return ResponseEntity.status(403).build()
+        return ResponseEntity.ok(mapOf("researchEnabled" to research))
+    }
+
     @GetMapping("/dashboard")
     fun dashboard(@RequestHeader("Authorization", required = false) authorization: String?,
                   @RequestParam(defaultValue = "7d") range: String): ResponseEntity<Dashboard> {

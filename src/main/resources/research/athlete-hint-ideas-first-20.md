@@ -19,7 +19,7 @@ This is an initial expansion across selected athletes, not a completed replaceme
 
 ## Spoiler review — 26 October 2026
 
-All 20 athletes in this file were reviewed for direct answer disclosure across the ten categories. **Quotes shown between curly double quotation marks are the candidate display text**, including bracketed redactions. Everything after the closing quotation mark (speaker, context, source links and `Note:`) is **author-only metadata**, unless separately rewritten and checked for display. Athlete section titles and IDs are also author-only. Square brackets indicate an editorial replacement, not the speaker's original words.
+All 20 athletes in this file were reviewed for direct answer disclosure across the original ten categories and the new story category. **Quotes shown between curly double quotation marks are the candidate display text**, including bracketed redactions. Everything after the closing quotation mark (speaker, context, source links and `Note:`) is **author-only metadata**, unless separately rewritten and checked for display. Athlete section titles and IDs are also author-only. Square brackets indicate an editorial replacement, not the speaker's original words.
 
 - Never display or speak the target's full name, first name, surname, initials, accepted answer alias or identifying nickname in any hint, including the fifth hint. Quotes consisting principally of a nickname are marked **Excluded** and have no selectable hint marker. Recognisable catchphrases, numbers, accomplishments and indirect visual rebuses remain valid clues; they require inference rather than printing the answer.
 - Display image assets without these research titles or explanatory captions. Keep the target out of the image, and remove their names/nicknames from signs, jersey lettering, book/game covers, screenshots, watermarks, embedded text, captions, alt text and filenames. A relative's name can disclose an accepted surname answer: keep relatives' names and relationships in author notes, not visible captions.
@@ -105,6 +105,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 
 Facts and further research: [career, statistics and honours](https://en.wikipedia.org/wiki/LeBron_James), [NBA milestone baskets](https://www.nba.com/milestone-baskets-lebron-james-career). Suggested five-hint progression: Akron → ghost quote → Detroit audio → 2012 Boston line → cabinet.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He became a minority investor in Liverpool FC in 2011, giving an American basketball star a financial interest in one of English football’s most famous clubs.
+  - **Author notes:** [Source](https://www.rte.ie/sport/soccer/2011/0406/278595-liverpool/).
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A film role required almost no disguise: in the 2015 comedy Trainwreck, he played a version of himself alongside Amy Schumer and Bill Hader.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/LeBron_James). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A public school opened in his Ohio hometown in 2018 with support from his foundation. Its name was a two-word pledge about the future.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/LeBron_James). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** While still at high school, a Hummer bought for him by his mother prompted an eligibility investigation. He was cleared because the gift came from a family member.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/LeBron_James). Include the clearance outcome; do not imply that this gift caused his separate jersey-related suspension. Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Easy · TEXT** — **Display text:** On opening night in 2024, he shared an NBA court with his son. They became the league’s first father-and-son pair to play together.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/LeBron_James). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 02. Michael Jordan — `nba_002`
 
 **Selection status:** Not selected
@@ -175,6 +195,26 @@ Sources for the first four excerpts: [sourced quotation index](https://en.wikiqu
 
 Facts and further research: [career and awards](https://en.wikipedia.org/wiki/Michael_Jordan). Suggested progression: Barons cap → fax → Cleveland audio → 69-point line → cabinet.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His usual jersey disappeared before a Valentine’s Day game in Orlando in 1990. He played in a nameless number 12 shirt instead.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Michael_Jordan). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** At the height of his fame, he swapped basketball for minor-league baseball. In 1994, he spent a season riding buses with the Birmingham Barons.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Michael_Jordan). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Easy · TEXT** — **Display text:** In a 1996 film, he joined Bugs Bunny and other cartoon characters to play basketball against aliens. The adventure mixed live action with animation.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Michael_Jordan). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A college superstition followed him into the NBA: he wore his University of North Carolina shorts underneath his professional uniform.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Michael_Jordan). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His return from retirement in March 1995 was announced by fax. The entire statement consisted of two words.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Michael_Jordan). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 03. Kobe Bryant — `nba_003`
 
 **Selection status:** Not selected
@@ -242,6 +282,26 @@ Sources: [book/interview/farewell quotations](https://en.wikiquote.org/wiki/Kobe
 **N/a** for a face-free post. The shouted name when throwing rubbish into a bin is recognisable, but the audio directly gives away the answer.
 
 Facts and further research: [career and statistics](https://en.wikipedia.org/wiki/Kobe_Bryant), [Lakers contemporary 81-point report](https://www.nba.com/lakers/news/kobe_history_060123.html). Suggested progression: Italy → snake → Achilles free throws → 81-point line → cabinet.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His parents found inspiration for his first name on a restaurant menu: it referred to a celebrated variety of Japanese beef.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Kobe_Bryant). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He moved to Italy at six because of his father’s basketball career. He learned Italian and grew up following football as well as basketball.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Kobe_Bryant). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Easy · TEXT** — **Display text:** A retirement poem became an animated short film, and the project won an Academy Award in 2018. His trophy collection extended far beyond basketball.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Kobe_Bryant). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Before he became a veteran champion, Sony signed him as a rapper. A planned debut album was shelved rather than becoming his next career.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Kobe_Bryant). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** After rupturing his Achilles tendon during a 2013 game, he stayed on the court long enough to make both free throws before leaving.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Kobe_Bryant). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 04. Stephen Curry — `nba_004`
 
@@ -312,6 +372,26 @@ Facts and further research: [career and statistics](https://en.wikipedia.org/wik
 
 Facts and further research: [career and awards](https://en.wikipedia.org/wiki/Stephen_Curry), [NBA milestone moments](https://cdn-uat.nba.com/news/10-milestone-moments-in-stephen-currys-nba-career). Suggested progression: Davidson → pillow → OKC call → 402 threes → cabinet.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A celebrity golf tournament ended with his winning eagle putt in 2023. Earlier that weekend, he had also made a hole-in-one.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Stephen_Curry). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He guaranteed six years of funding to bring men’s and women’s Division I golf teams to Howard University, a university he had not attended.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Stephen_Curry). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** In one college game, the opposition double-teamed him even when he stood in the corner. He finished scoreless, but his team still won comfortably.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Stephen_Curry). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He returned to complete his Davidson degree in 2022, more than a decade after leaving college for professional basketball.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Stephen_Curry). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Mini-golf became part of his television career: he served as an executive producer and resident golf professional on the competition series Holey Moley.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Stephen_Curry). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 05. Shaquille O'Neal — `nba_005`
 
 **Selection status:** Not selected
@@ -375,6 +455,26 @@ Facts and further research: [career and awards](https://en.wikipedia.org/wiki/St
 **N/a** for a face-free meme. Sleeping-Shaq and surprised-Shaq formats show the answer.
 
 Facts and further research: [career, jerseys and statistics](https://en.wikipedia.org/wiki/Shaquille_O%27Neal). Suggested progression: diesel pump → company-time quote → broken-rim sound → birthday line → cabinet.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A debut rap album released in 1993 went platinum. For this giant of basketball, recording studios were more than an occasional celebrity diversion.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Shaquille_O%27Neal). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He earned an education doctorate from Barry University in 2012. This was an earned degree, rather than simply an honorary title.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Shaquille_O%27Neal). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He played a genie in the 1996 film Kazaam, exchanging the basketball court for a magical boombox and a young boy’s wishes.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Shaquille_O%27Neal). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He has served in reserve law-enforcement roles, including with police departments in Los Angeles and Miami Beach. His interests included wearing a real badge.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Shaquille_O%27Neal). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** During his rookie NBA season, his dunks damaged basket equipment so dramatically that the stoppages became part of his early legend.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Shaquille_O%27Neal). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 06. Kevin Durant — `nba_006`
 
@@ -444,6 +544,26 @@ Facts and further research: [career, jerseys and statistics](https://en.wikipedi
 
 Facts and further research: [career and honours](https://en.wikipedia.org/wiki/Kevin_Durant), [season tables](https://www.basketball-reference.com/players/d/duranke01.html). Suggested progression: backpack → unreliable headline → toe-line audio → 49/17/10 → cabinet.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** In the 2012 film Thunderstruck, a teenage fan accidentally acquires his basketball ability. The star then has to play without his usual talent.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Kevin_Durant). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His 2014 MVP speech became especially memorable when he turned to his mother and described the sacrifices she had made to raise her sons.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Kevin_Durant). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A gigantic shoe helped decide a 2021 playoff game: his late basket counted for two rather than three because his toe touched the arc.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Kevin_Durant). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He won Rookie of the Year in Seattle, then followed the franchise when it relocated to Oklahoma City. His original NBA team vanished after one season.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Kevin_Durant). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Texas retired his college jersey after just one season on campus. He had become the first freshman to win the men’s Naismith college player award.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Kevin_Durant). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 07. Allen Iverson — `nba_007`
 
 **Selection status:** Not selected
@@ -509,6 +629,26 @@ Sources: [press-conference/benching quotation index](https://en.wikiquote.org/wi
 **N/a**. A text-only practice meme works, but overlaps the quote/audio clue rather than adding a genuinely different connection.
 
 Facts and further research: [career and statistical tables](https://en.wikipedia.org/wiki/Allen_Iverson), [Hall of Fame speech report](https://www.nba.com/lakers/news/160910-iverson-hall-of-fame-speech-lakers). Suggested progression: football helmet → practice schedule → crossover audio → Finals line → scoring titles.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** As a high-school quarterback and basketball guard, he led his teams to Virginia state championships in both sports during the same school year.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Allen_Iverson). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** In 2001, Reebok signed him to a lifetime endorsement deal. The partnership outlasted his playing career and later became an executive role.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Allen_Iverson). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His late-career itinerary included a move to Beşiktaş in Istanbul in 2010. A former NBA MVP was suddenly playing professional basketball in Turkey.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Allen_Iverson). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Easy · TEXT** — **Display text:** A 2002 press conference repeatedly returned to the subject of practice. The exchange became one of basketball’s most replayed interviews, far beyond ordinary postgame coverage.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Allen_Iverson). Do not present the press conference as evidence that he never practised; the longer exchange includes grief and frustration. Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** In the opening game of the 2001 Finals, he scored 48 points in an upset win and stepped over a fallen defender after a jumper.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Allen_Iverson). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 08. Tim Duncan — `nba_008`
 
@@ -576,6 +716,26 @@ All five are reported in the [Express-News oral history](https://www.expressnews
 
 Facts and further research: [career/statistics](https://en.wikipedia.org/wiki/Tim_Duncan), [Spurs Hall of Fame archive](https://www.nba.com/spurs/duncanhof). Suggested progression: swimming pool → teammate nicknames → Phoenix three → official 2003 Finals line → cabinet.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His first sporting ambition involved swimming. Hurricane Hugo destroyed the local Olympic-sized pool, and a fear of sharks made ocean training an unattractive replacement.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Tim_Duncan). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He studied psychology at Wake Forest and helped write a book chapter about narcissism and people who present themselves as experts.
+  - **Author notes:** [Source](https://www.psychologicalscience.org/news/tim-duncans-other-career-as-an-academic-psychologist.html).
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Away from basketball, his hobbies included Dungeons & Dragons. Fantasy role-playing offered a very different arena from professional sport.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Tim_Duncan). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He co-founded BlackJack Speed Shop in San Antonio. Modified cars became an off-court business.
+  - **Author notes:** [Source](https://www.nba.com/news/60-things-to-know-kobe-duncan-garnett).
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A referee ejected him in 2007 while he was sitting on the bench. The immediate offence was laughing, rather than arguing a call on court.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Tim_Duncan). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 09. Magic Johnson — `nba_009`
 
 **Selection status:** Not selected
@@ -639,6 +799,26 @@ Facts and further research: [career/statistics](https://en.wikipedia.org/wiki/Ti
 **N/a.**
 
 Facts and further research: [career and honours](https://en.wikipedia.org/wiki/Magic_Johnson). Suggested progression: Lansing → wand → junior sky-hook audio → rookie Finals line → cabinet.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His 1998 late-night television talk show lasted only a short run. Success on a basketball court did not automatically translate into a successful chat show.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Magic_Johnson). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A partnership with Starbucks brought coffee shops to underserved urban neighbourhoods. The venture grew to 125 locations before he sold his interest in 2010.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Magic_Johnson). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He was part of the ownership group that bought the Los Angeles Dodgers in 2012. His sporting investments crossed from basketball into baseball.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Magic_Johnson). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** With the regular centre injured, this rookie helped fill the gap in a 1980 championship clincher. He produced 42 points in the deciding game.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Magic_Johnson). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He launched Aspire, a television network aimed at African-American audiences, in 2012. Building media businesses became part of his second career.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Magic_Johnson). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 10. Larry Bird — `nba_010`
 
@@ -708,6 +888,26 @@ Sources for the first four: [theScore's account and linked footage](https://www.
 
 Facts and further research: [career/statistics](https://en.wikipedia.org/wiki/Larry_Bird). Suggested progression: French Lick → jacket → inbound-steal call → 60-point line → cabinet.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He hurt his back shovelling gravel for his mother’s driveway in 1985. A household job became a lasting complication in an elite sporting career.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Larry_Bird). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** After leaving Indiana University, he returned home and worked on a municipal rubbish collection crew before his college basketball career resumed elsewhere.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Larry_Bird). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He won the 1988 three-point contest without taking off his warm-up jacket. He raised a finger before the final shot had even landed.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Larry_Bird). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** During a 1986 game in Portland, he deliberately used his left hand for many shots. He still finished with a 47-point triple-double.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Larry_Bird). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His achievements reached beyond playing: he later became both NBA Coach of the Year and Executive of the Year, as well as a former league MVP.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Larry_Bird). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 11. Giannis Antetokounmpo — `nba_011`
 
 **Selection status:** Not selected
@@ -771,6 +971,26 @@ Facts and further research: [career/statistics](https://en.wikipedia.org/wiki/La
 **[Hint: _]** The **50-piece breakfast order** or recreated dad-joke format; use a food-only image. The source above links the original viral moment.
 
 Facts and further research: [career and honours](https://en.wikipedia.org/wiki/Giannis_Antetokounmpo), [breakfast correction: minis, not nuggets](https://sports.ksl.com/sports/antetokounmpo-orders-insane-chick-fil-a-meal/463850?show=comments). Suggested progression: Athens → challenge quote → Ayton-block call → 50-point line → cabinet.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Before professional basketball made him wealthy, he helped his family by selling goods on the streets of Athens. Sunglasses were among the items on offer.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Giannis_Antetokounmpo). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Although born in Athens, he did not receive Greek citizenship until May 2013. His international travel documents arrived shortly before the NBA draft.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Giannis_Antetokounmpo). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** After a championship-clinching 50-point game in 2021, he celebrated with an order of exactly 50 chicken breakfast minis at a drive-through.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Giannis_Antetokounmpo). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Trying an American smoothie for the first time inspired an enthusiastic social-media post in 2014. Everyday food discoveries became part of his public personality.
+  - **Author notes:** [Source](https://www.cbs58.com/news/bucks-giannis-on-american-food-tour).
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His family supplied several professional basketball players. In 2021, two brothers won an NBA title together, following another brother’s championship the previous year.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Giannis_Antetokounmpo). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 12. Luka Dončić — `nba_012`
 
@@ -836,6 +1056,26 @@ Facts and further research: [career and honours](https://en.wikipedia.org/wiki/G
 
 Facts and further research: [career/statistics](https://en.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87). Suggested progression: Dragon Bridge → palette → bubble winner → 60/21/10 → European/NBA cabinet.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** At thirteen, he left Slovenia for Real Madrid’s youth programme. His route to the NBA began with moving abroad before most children finish school.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He speaks Slovenian, Serbian, Spanish and English. Growing up in one country and developing his basketball career in another helped build a multilingual interview repertoire.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** Atlanta drafted him third in 2018, then immediately traded his rights to Dallas in a deal involving another highly rated young guard.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** In December 2022, he intentionally missed a late free throw, recovered the ball and scored to force overtime. The night ended with 60 points, 21 rebounds and 10 assists.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A postgame interview at the Tokyo Olympics produced an unusual recovery request: he wanted a beer after carrying his national team.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 13. Nikola Jokić — `nba_013`
 
 **Selection status:** Not selected
@@ -899,6 +1139,26 @@ Facts and further research: [career/statistics](https://en.wikipedia.org/wiki/Lu
 **[Hint: _]** A **horse-racing/going-home** recreation or text-only work-is-finished joke. Avoid reposts containing his face.
 
 Facts and further research: [career, statistics and honours](https://en.wikipedia.org/wiki/Nikola_Joki%C4%87). Suggested progression: Sombor → sulky → parade question → Finals 32/21/10 → cabinet.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** When his name was called in the 2014 draft, American television viewers were watching a Taco Bell advertisement. A future MVP entered the league during a commercial break.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Nikola_Joki%C4%87). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Basketball shares his attention with harness racing. His family keeps horses in his Serbian hometown, and returning to the stables is a favourite off-season activity.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Nikola_Joki%C4%87). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His second MVP trophy was presented at a stable in Serbia in 2022, with teammates and coaches making the journey to surprise him.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Nikola_Joki%C4%87). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** After winning the 2023 championship, he seemed more concerned about getting home than arranging a parade. His understated interview became almost as famous as the celebrations.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Nikola_Joki%C4%87). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He played youth basketball for Vojvodina before moving to Mega in 2012. His development came through Serbian clubs rather than an American college.
+  - **Author notes:** [Source](https://www.fiba.basketball/en/news/heritage-when-nikola-jokic-was-an-unknown).
 
 ## 14. Kawhi Leonard — `nba_014`
 
@@ -966,6 +1226,26 @@ Sources: [Sportsnet's account linking the catchphrases](https://www.sportsnet.ca
 
 Facts and further research: [career and statistics](https://en.wikipedia.org/wiki/Kawhi_Leonard). Suggested progression: plant → board-man quote → four-bounce audio → 41-point line → cabinet.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Despite signing a huge contract, he was still driving a 1997 Chevrolet Tahoe in a 2016 profile. His explanation was that it worked and was paid off.
+  - **Author notes:** [Source](https://www.sportingnews.com/us/nba/news/what-does-kawhi-leonard-drive-chevy-truck-chicken-wing-coupons-spurs/1kcseec860sgv18tx0gfiqclhs).
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A 2016 profile described his enthusiasm for chicken-wing coupons. Even a multimillion-dollar basketball contract had not removed the appeal of a free meal.
+  - **Author notes:** [Source](https://www.sportingnews.com/us/nba/news/what-does-kawhi-leonard-drive-chevy-truck-chicken-wing-coupons-spurs/1kcseec860sgv18tx0gfiqclhs).
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A 2019 playoff series ended when his last-second shot bounced around the rim four times before dropping. Both teams had to wait for the answer.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Kawhi_Leonard). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Indiana selected him in the 2011 draft, but traded his rights to San Antonio on draft night. He never played a regular-season game for the team that picked him.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Kawhi_Leonard). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** An awkward laugh at his 2018 Toronto introductory press conference became a viral sound. His famously quiet public image suddenly had a very recognisable soundtrack.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Kawhi_Leonard). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 15. James Harden — `nba_015`
 
 **Selection status:** Not selected
@@ -1029,6 +1309,26 @@ Facts and further research: [career and statistics](https://en.wikipedia.org/wik
 **N/a.** A beard-filter image could work if the model is someone else and the connection is clear; it is a concept, not a specific verified trend.
 
 Facts and further research: [career/statistics](https://en.wikipedia.org/wiki/James_Harden). Suggested progression: Arizona State → system diagram → Warriors winner → 60-point triple-double → cabinet.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His enormous beard started growing in 2009. He later said the habit began because he did not feel like shaving, rather than as a grand branding plan.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/James_Harden). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** In 2019, he became an investor in both Houston’s men’s and women’s professional football teams. His interest in the city extended beyond basketball.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/James_Harden). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A 2023 livestream in China reportedly sold 10,000 bottles of his wine within seconds. The speed of the sales visibly stunned him.
+  - **Author notes:** [Source](https://jingdaily.com/posts/james-harden-nba-china-livestream-douyin).
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** In 2015, Adidas agreed a thirteen-year endorsement deal reportedly worth $200 million. His shoes became a major business alongside his scoring.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/James_Harden). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** In January 2018, he did something no NBA player had previously done: scored 60 points while also recording a triple-double.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/James_Harden). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 16. Russell Westbrook — `nba_016`
 
@@ -1094,6 +1394,26 @@ Facts and further research: [career/statistics](https://en.wikipedia.org/wiki/Ja
 
 Facts and further research: [career/statistics](https://en.wikipedia.org/wiki/Russell_Westbrook), [record-breaking game report](https://www.nba.com/news/russell-westbrook-breaks-oscar-robertsons-triple-double-record). Suggested progression: school sign → mannequin → Denver winner → triple-double season → cabinet.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** As a high-school freshman, he was only about five feet eight and spent much of his time on the bench. A late growth spurt transformed his prospects.
+  - **Author notes:** [Source](https://www.businessoffashion.com/news/news-analysis/how-nba-star-russell-westbrook-is-changing-how-mens-fashion-works/).
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A partnership with Barneys New York took his interest in fashion into luxury retail. Clothing design became another way of competing away from basketball.
+  - **Author notes:** [Source](https://www.businessoffashion.com/news/news-analysis/how-nba-star-russell-westbrook-is-changing-how-mens-fashion-works/).
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He dedicated a 20-point, 20-rebound, 21-assist performance in 2019 to Nipsey Hussle. The unusual numbers were part of the tribute, not a routine stat line.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Russell_Westbrook). A memorial tribute; present respectfully rather than as a comic anecdote. Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His record-breaking 42nd triple-double of the 2016–17 season came with 50 points and a long game-winning shot in Denver.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Russell_Westbrook). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He met his future wife at UCLA, where both played basketball. Their relationship began before his rise to NBA stardom.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Russell_Westbrook). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 17. Dwyane Wade — `nba_017`
 
 **Selection status:** Not selected
@@ -1158,6 +1478,26 @@ Facts and further research: [career/statistics](https://en.wikipedia.org/wiki/Ru
 
 Facts and further research: [career/statistics](https://en.wikipedia.org/wiki/Dwyane_Wade). Suggested progression: Robbins → lightning → Chicago winner → 2006 Finals line → cabinet.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He could not play during his first college year because of academic eligibility rules. He stayed at Marquette, worked on his studies and then became its star.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Dwyane_Wade). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His 2018–19 farewell season became a travelling shirt collection. He swapped jerseys with opponents around the league as he visited their arenas.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Dwyane_Wade). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** In 2009, he stole the ball and hit a running three to win a double-overtime game against Chicago. He celebrated by climbing onto the scorer’s table.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Dwyane_Wade). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He married actress Gabrielle Union in 2014. Their public lives have connected basketball with Hollywood, television and red-carpet appearances.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Dwyane_Wade). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A triple-double against Kentucky in the 2003 NCAA tournament sent Marquette to the Final Four. His college breakthrough arrived before his first NBA game.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Dwyane_Wade). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 18. Dirk Nowitzki — `nba_018`
 
 **Selection status:** Not selected
@@ -1221,6 +1561,26 @@ Facts and further research: [career/statistics](https://en.wikipedia.org/wiki/Dw
 **N/a**. A fan attempting a one-legged fadeaway could be a tangential clip if it does not contain him.
 
 Facts and further research: [career, honours and statistics](https://en.wikipedia.org/wiki/Dirk_Nowitzki). Suggested progression: Würzburg → flamingo → 2011 layup call → 24/24 FT → cabinet.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** As a child in Germany, he played handball and tennis before concentrating on basketball. Height and sporting talent ran through his family.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Dirk_Nowitzki). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His longtime mentor was a former Olympic player with an unconventional approach to training. He also encouraged interests such as music and reading.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Dirk_Nowitzki). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Playing the saxophone became one of his hobbies. This basketball star’s interests included musical practice as well as shooting practice.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Dirk_Nowitzki). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** Milwaukee drafted him in 1998 but traded his rights to Dallas in a deal involving Robert Traylor. His entire NBA playing career then belonged to one club.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Dirk_Nowitzki). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** During the 2011 Finals, he played through illness and a damaged finger. Dallas still won its first championship against a heavily favoured Miami team.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Dirk_Nowitzki). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 19. Kevin Garnett — `nba_019`
 
@@ -1288,6 +1648,26 @@ Sources for the last four and links to interviews: [theScore collection](https:/
 
 Facts and further research: [career/statistics](https://en.wikipedia.org/wiki/Kevin_Garnett). Suggested progression: ticket → gemstone → Sager audio → 2004 Game 7 line → cabinet.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** In 1995, he jumped straight from high school to the NBA. No player had been drafted directly from an American high school for twenty years.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Kevin_Garnett). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He played a fictional version of himself opposite Adam Sandler in Uncut Gems. A valuable opal and a real playoff series became central to the plot.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Kevin_Garnett). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** After a long spell in Minnesota and a championship in Boston, he returned to his original NBA team in 2015. His final stop was also his first.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Kevin_Garnett). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A 2007 trade sent him to Boston for a package including five players and draft picks. The move helped assemble a championship-winning trio.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Kevin_Garnett). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Easy · TEXT** — **Display text:** After his first NBA title in 2008, he shouted a declaration that anything was possible. The emotional courtside interview became a staple of celebration montages.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Kevin_Garnett). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 20. Carmelo Anthony — `nba_020`
 
 **Selection status:** Not selected
@@ -1354,11 +1734,31 @@ Sources for the first three: [NBA retirement article and embedded original tribu
 
 Facts and further research: [career/statistics](https://en.wikipedia.org/wiki/Carmelo_Anthony). Suggested progression: Baltimore → hoodie → Olympic Nigeria audio → 62-point line → Olympic/NCAA cabinet.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His television appearances included a guest role on Ned’s Declassified School Survival Guide. A school sitcom supplied an unlikely addition to his basketball résumé.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Carmelo_Anthony). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He stayed at Syracuse for just one season and left with the 2003 NCAA championship. His brief college career ended at the top.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Carmelo_Anthony). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** In a 2008 game, he scored 33 points in one quarter. The burst tied an NBA record at the time.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Carmelo_Anthony). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** After the 2004 Indian Ocean tsunami, he pledged $1,000 for every point he scored in two games. His scoring produced a $35,000 donation.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Carmelo_Anthony). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Puerto Rican heritage connects him to the island through his father. He later founded a professional football club there, expanding beyond basketball.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Carmelo_Anthony). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## Improvements to the research prompt
 
 A more repeatable version would add these constraints:
 
-- **Quantity:** five quotes about the athlete, five by the athlete, five famous moments, five indirect images; one season and one single-game stat line; all ten categories mandatory.
+- **Quantity:** five quotes about the athlete, five by the athlete, five famous moments, five indirect images; one season and one single-game stat line; all eleven categories mandatory.
 - **Quote standard:** speaker, occasion/date, original source URL and exact wording, with a mixture of short, medium and long passages. Mark a paraphrase or an anecdote explicitly. Avoid five snippets of one speech when five distinct occasions can be sourced. Do not silently fill missing quotes with unsourced motivational sayings.
 - **Difficulty:** label each idea hard/medium/easy and recommend a five-hint order that gradually narrows the answer.
 - **Spoilers:** no target athlete in an image, poster, statue, reflection or background; no answer in a filename, caption, alt text or visible headline. Preserve attribution internally but reveal it only if it does not identify the answer.
@@ -1371,4 +1771,6 @@ A more repeatable version would add these constraints:
 
 Suggested reusable prompt:
 
-> Using the next 20 athletes in the supplied list, in its original order, create a Markdown hint bank with all ten categories. For each athlete, find five sourced quotes about them and five sourced quotes by them, mixing short, medium and long passages in each category from distinct occasions where possible, five dated famous moments suitable for 5–15 seconds of audio, one official season stat line, one dated official single-game line, five indirect image ideas that never depict the athlete, jersey numbers with teams, a trophy cabinet as of [DATE], a playing-team timeline with years, and a documented tangential social trend or n/a. For every quote include speaker, occasion/date and source link; flag any lead that still needs transcription. For media provide a verified file URL plus source/licence page, or an explicit image brief when no suitable asset is found. Label clue difficulty, flag name/face spoilers, and suggest an ordered five-hint challenge. Never fabricate quotations, media links or timestamps.
+> Using the next 20 athletes in the supplied list, in its original order, create a Markdown hint bank with all eleven categories. For each athlete, find five sourced quotes about them and five sourced quotes by them, mixing short, medium and long passages in each category from distinct occasions where possible, five dated famous moments suitable for 5–15 seconds of audio, one official season stat line, one dated official single-game line, five indirect image ideas that never depict the athlete, jersey numbers with teams, a trophy cabinet as of [DATE], a playing-team timeline with years, and a documented tangential social trend or n/a. For every quote include speaker, occasion/date and source link; flag any lead that still needs transcription. For media provide a verified file URL plus source/licence page, or an explicit image brief when no suitable asset is found. Label clue difficulty, flag name/face spoilers, and suggest an ordered five-hint challenge. Never fabricate quotations, media links or timestamps.
+
+**Story-hint requirement for future research:** Add category 11 with five distinct, sourced narrative TEXT hints per athlete. Prefer unusual hobbies, childhood detours, unexpected jobs, inventions, acts of generosity and odd game incidents over routine award totals. Write original paraphrases with no target names, initials, aliases or identifying nicknames; keep sources and named context in author notes. For allegations or medical incidents, preserve outcomes and tone. Do not invent details to reach five.

@@ -19,7 +19,7 @@ This is an initial expansion across selected athletes, not a completed replaceme
 
 ## Spoiler review — 26 October 2026
 
-All 20 athletes in this file were reviewed for direct answer disclosure across the ten categories. **Quotes shown between curly double quotation marks are the candidate display text**, including bracketed redactions. Everything after the closing quotation mark (speaker, context, source links and `Note:`) is **author-only metadata**, unless separately rewritten and checked for display. Athlete section titles and IDs are also author-only. Square brackets indicate an editorial replacement, not the speaker's original words.
+All 20 athletes in this file were reviewed for direct answer disclosure across the original ten categories and the new story category. **Quotes shown between curly double quotation marks are the candidate display text**, including bracketed redactions. Everything after the closing quotation mark (speaker, context, source links and `Note:`) is **author-only metadata**, unless separately rewritten and checked for display. Athlete section titles and IDs are also author-only. Square brackets indicate an editorial replacement, not the speaker's original words.
 
 - Never display or speak the target's full name, first name, surname, initials, accepted answer alias or identifying nickname in any hint, including the fifth hint. Quotes consisting principally of a nickname are marked **Excluded** and have no selectable hint marker. Recognisable catchphrases, numbers, accomplishments and indirect visual rebuses remain valid clues; they require inference rather than printing the answer.
 - Display image assets without these research titles or explanatory captions. Keep the target out of the image, and remove their names/nicknames from signs, jersey lettering, book/game covers, screenshots, watermarks, embedded text, captions, alt text and filenames. A relative's name can disclose an accepted surname answer: keep relatives' names and relationships in author notes, not visible captions.
@@ -108,6 +108,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 
 **Suggested five-hint order:** unicorn → Sapporo → two-way game → trophy cabinet → 17 jersey. Editorial suggestion only; no hints selected.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His former interpreter received a 57-month prison sentence in February 2025 after stealing nearly $17 million from his bank account. Prosecutors identified the player as the victim.
+  - **Author notes:** [Source](https://www.justice.gov/usao-cdca/pr/former-interpreter-sentenced-nearly-5-years-prison-illegally-transferring-nearly-17). Sensitive: financial crime. The player was the victim, not the offender; do not imply otherwise.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His dog delivered a ceremonial first pitch in Los Angeles in 2024, retrieving the ball from the mound and carrying it to him.
+  - **Author notes:** [Source](https://www.mlb.com/milb/news/shohei-ohtani-brings-dog-decoy-to-bobblehead-night).
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He announced a donation of about 60,000 baseball gloves to Japanese elementary schools in 2023, hoping to help more children try the sport.
+  - **Author notes:** [Source](https://www.si.com/mlb/2024/03/19/shohei-ohtani-is-an-icon-among-us-los-angeles-dodgers-dog-decoy).
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** After high school, he initially planned to go straight to America. A Japanese club persuaded him to stay by offering a route that combined pitching and hitting.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Shohei_Ohtani). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** In July 2023, a doubleheader produced an unusual day’s work: a complete-game one-hit shutout in the opener and two home runs in the second game.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Shohei_Ohtani). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 02. Mike Trout — `mlb_002`
 
 **Selection status:** Not selected
@@ -173,6 +193,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 **Research references:** Events, nicknames, honours and playing history: [Career reference](https://en.wikipedia.org/wiki/Mike_Trout). Radar/Eagles connection is sourced beside the image brief.
 
 **Suggested five-hint order:** weather radar → All-Star MVP pair → rookie stat line → one-team timeline → trout image. Editorial suggestion only; no hints selected.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Weather is a serious hobby for this baseball star. His interest in storms and forecasting has included appearances discussing the weather rather than his batting.
+  - **Author notes:** [Source](https://www.sportsnet.ca/baseball/mlb/angels-superstar-mike-trout-really-likes-weather/).
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Although his baseball career took him to California, he kept season tickets for the Philadelphia Eagles. Football Sundays reflected his New Jersey upbringing.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mike_Trout). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A signed rookie card sold for almost $4 million in 2020. The auction briefly set a trading-card record.
+  - **Author notes:** [Source](https://www.mlb.com/angels/news/mike-trout-rookie-card-3-9-million).
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** At 21, he became the youngest American League player to hit for the cycle. A single, double, triple and home run all arrived in one game.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mike_Trout). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A nickname associated with his New Jersey hometown began as a Wikipedia edit. He liked the invented label enough to adopt it himself.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mike_Trout). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 03. Derek Jeter — `mlb_003`
 
@@ -244,6 +284,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 
 **Parsed option:** [Unscheduled draft](daily-options/derek-jeter.json). User-confirmed order: farewell audio → quote → November calendar → 1999 stats → trophy cabinet. The selected audio is the supplied nine-second 2014 clip (52–61 seconds of the source); it still needs a complete listen for spoken answer spoilers. The original November 2001 audio candidate is unselected. No challenge date is assigned and this draft is not loaded by the daily game.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His parents required childhood behaviour agreements covering schoolwork and conduct. Long before professional contracts, he had rules to sign up to at home.
+  - **Author notes:** [Source](https://sabr.org/bioproj/person/derek-jeter/).
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A wild throw in a 2001 playoff game missed the cutoff men. He raced across from shortstop and flipped the ball to the catcher to save a run.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Derek_Jeter). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** In 2004, he caught a foul ball at full speed and landed headfirst in the Yankee Stadium stands. The crowd became part of a remarkable defensive play.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Derek_Jeter). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Easy · TEXT** — **Display text:** His final home game in 2014 ended with his own walk-off single. A farewell ceremony turned into a storybook finish at the plate.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Derek_Jeter). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He established a foundation during his rookie season in 1996, encouraging young people to avoid drugs and alcohol and build healthier lives.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Derek_Jeter). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 04. Alex Rodriguez — `mlb_004`
 
 **Selection status:** Not selected
@@ -310,6 +370,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 
 **Suggested five-hint order:** Marino → contract graphic → 40–40 season → 10-RBI game → 13 jersey. Editorial suggestion only; no hints selected.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He changed his jersey number in New York because his old one was retired. His new choice honoured Miami Dolphins quarterback Dan Marino.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Alex_Rodriguez). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A ten-year contract agreed with Texas in 2000 was worth $252 million. At the time, it was an extraordinary record for professional sport.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Alex_Rodriguez). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** In one 2005 game, he hit three home runs and drove in ten runs. All three homers came against the same Angels pitcher.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Alex_Rodriguez). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He teamed up with businessman Marc Lore to buy into the Minnesota Timberwolves and Lynx. A baseball star’s business ambitions reached professional basketball.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Alex_Rodriguez). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He moved from shortstop to third base after joining New York in 2004. The switch accommodated an established captain rather than a lack of experience at shortstop.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Alex_Rodriguez). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 05. Barry Bonds — `mlb_005`
 
 **Selection status:** Not selected
@@ -375,6 +455,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 **Research references:** About quotes 1–3, final own quote, family connections: [SABR biography](https://sabr.org/bioproj/person/barry-bonds/). Honours/events/numbers: [Career reference](https://en.wikipedia.org/wiki/Barry_Bonds).
 
 **Suggested five-hint order:** kayak → Mays → walk totals → 756 audio → 25 jersey. Editorial suggestion only; no hints selected.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A baseball legend was also his godfather: Willie Mays. His father was a major-league star too, making the sport a family business from childhood.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Barry_Bonds). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** With the bases loaded in 1998, Arizona intentionally walked him rather than let him swing. The opponents preferred to concede a run.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Barry_Bonds). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** After he left the players’ association licensing programme, some baseball video games replaced him with a fictional player. Contract rights made a superstar disappear from virtual lineups.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Barry_Bonds). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His 73rd home-run ball from 2001 became the subject of an ownership dispute after a scramble in the stands. A court ultimately ordered it sold and the proceeds divided.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Barry_Bonds). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He received 120 intentional walks in 2004. Opponents repeatedly chose to give him first base rather than risk allowing him to hit.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Barry_Bonds). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 06. Ken Griffey Jr. — `mlb_006`
 
@@ -446,6 +546,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 
 **Suggested five-hint order:** warehouse → father-and-son bats → 1997 season → The Double audio → backwards cap. Editorial suggestion only; no hints selected.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He was born in Donora, Pennsylvania, on the same calendar date as Stan Musial, another left-handed Hall of Fame outfielder from that town.
+  - **Author notes:** [Source](https://baseballhall.org/hall-of-famers/griffey-jr-ken).
+
+- **[Hint: _]** **Easy · TEXT** — **Display text:** In 1990, he and his father hit consecutive home runs for Seattle. They were teammates, not just two generations playing in different eras.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Ken_Griffey_Jr.). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A Home Run Derby shot in 1993 struck the B&O Warehouse beyond right field at Camden Yards. The building became part of his highlight reel.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Ken_Griffey_Jr.). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His signature backwards cap began as a practical childhood solution: turning it around helped him wear his father’s oversized cap.
+  - **Author notes:** [Source](https://andscape.com/features/theres-never-been-anyone-quite-like-ken-griffey-jr/).
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** At his 2016 Hall of Fame induction, he finished by turning his cap backwards. One small gesture recreated the image fans remembered.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Ken_Griffey_Jr.). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 07. Albert Pujols — `mlb_007`
 
 **Selection status:** Not selected
@@ -511,6 +631,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 **Research references:** About quotes 1–3 and childhood image: [SABR biography](https://sabr.org/bioproj/person/albert-pujols/). Own quotes 1–3: [Collection citing an IGN interview](https://en.wikiquote.org/wiki/Albert_Pujols). About quotes 4–5, events and honours: [Career reference](https://en.wikipedia.org/wiki/Albert_Pujols).
 
 **Suggested five-hint order:** limes and carton → machine → Lidge audio → three-homer World Series line → 5 jersey. Editorial suggestion only; no hints selected.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** As a child, he improvised baseball equipment with a milk carton for a glove and limes as balls. Elite hitting began with whatever was available.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Albert_Pujols). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Only one college scholarship offer came his way. He played at Maple Woods Community College before entering professional baseball.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Albert_Pujols). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He hit three home runs in one game of the 2011 World Series, joining an extremely short list of players to do so on that stage.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Albert_Pujols). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His charitable foundation has supported people with Down syndrome and their families. Its activities include social events as well as medical and community support.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Albert_Pujols). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Easy · TEXT** — **Display text:** He returned to St. Louis for a final playing season in 2022 and reached 700 home runs. The farewell included one last historic milestone.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Albert_Pujols). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 08. Ichiro Suzuki — `mlb_008`
 
@@ -578,6 +718,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 
 **Suggested five-hint order:** postcard → laser beam → 262-hit season → WBC winning single → 51 jersey. Editorial suggestion only; no hints selected.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** At fifty, he broke a school window with a demonstration home run in Japan. Retirement had not removed his ability to cause batting-practice damage.
+  - **Author notes:** [Source](https://www.si.com/mlb/2023/11/07/ichiro-home-run-high-school-window-video).
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He made an unexpected major-league pitching appearance for Miami in 2015. A player famous for outfield throws finally took a turn on the mound.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Ichiro_Suzuki). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** Before playing in St. Louis in 2009, he visited George Sisler’s grave. He had broken the old star’s single-season hits record five years earlier.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Ichiro_Suzuki). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His final MLB games were played in Tokyo in 2019. A career built across two countries ended with an emotional farewell in the country where it began.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Ichiro_Suzuki). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He bats left-handed but throws right-handed. His father helped reshape his batting approach while he was still a child.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Ichiro_Suzuki). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 09. Aaron Judge — `mlb_009`
 
 **Selection status:** Not selected
@@ -643,6 +803,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 **Research references:** About quotes 1–3 and own quotes 1–3: [Sourced quotation collection](https://en.wikiquote.org/wiki/Aaron_Judge). Events and historical honours: [Career reference](https://en.wikipedia.org/wiki/Aaron_Judge).
 
 **Suggested five-hint order:** bulldog → courtroom → 2022 line → homer 62 audio → 99 jersey. Editorial suggestion only; no hints selected.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Two schoolteachers adopted him the day after he was born. He has credited his parents with shaping both his sporting opportunities and his character.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Aaron_Judge). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He was a standout high-school football player as well as a baseball prospect. Major college programmes recruited him as a tight end before he chose baseball.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Aaron_Judge). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A stray helmet chipped his tooth during a Yankees walk-off celebration in July 2017. Celebrating a teammate’s homer briefly became hazardous.
+  - **Author notes:** [Source](https://www.mlb.com/news/yankees-aaron-judge-ok-after-chipping-tooth-c244990750).
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** Fans created a courtroom-themed cheering section in the right-field seats, wearing robes and bringing mock judicial props. A baseball crowd borrowed its atmosphere from a court.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Aaron_Judge). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** For a Tonight Show segment in 2017, he asked New Yorkers about a promising Yankees player: himself. Several fans failed to recognise the person asking.
+  - **Author notes:** [Source](https://www.si.com/extra-mustard/2017/05/16/aaron-judge-jimmy-fallon).
 
 ## 10. Bryce Harper — `mlb_010`
 
@@ -710,6 +890,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 
 **Suggested five-hint order:** Las Vegas → clown nose → 2015 season → pennant-winning homer → 3 jersey. Editorial suggestion only; no hints selected.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He earned a GED after his second year of high school so he could enter junior college and become eligible for the professional draft sooner.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Bryce_Harper). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Before becoming a major-league outfielder, he played catcher at a Nevada junior college. His older brother pitched there, allowing them to work together as a battery.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Bryce_Harper). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His father pitched to him during the 2018 Home Run Derby. A late flurry of home runs brought the title in front of his home crowd.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Bryce_Harper). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A reporter’s question about drinking in Canada produced a dismissive response in 2012. The remark spread onto T-shirts and into other people’s interviews.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Bryce_Harper). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He signed a thirteen-year, $330 million contract with Philadelphia in 2019. The deal committed him to one city for much of his remaining playing life.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Bryce_Harper). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 11. Mookie Betts — `mlb_011`
 
 **Selection status:** Not selected
@@ -775,6 +975,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 **Research references:** Events, bowling/name/puzzle connections and honours: [Career reference](https://en.wikipedia.org/wiki/Mookie_Betts).
 
 **Suggested five-hint order:** bowling → Nashville → 2018 season → wall-catch audio → 50 jersey. Editorial suggestion only; no hints selected.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He bowled a perfect 300 game during a professional tournament in 2017. Strikes came naturally in a sport where they were a good thing.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mookie_Betts). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Solving a Rubik’s Cube is another of his talents. Reports have described him completing the puzzle in less than two minutes.
+  - **Author notes:** [Source](https://www.theguardian.com/sport/2020/oct/23/mookie-betts-dodgers-baseball-dunk-bowling-world-series).
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** After Game 2 of the 2018 World Series, he helped deliver food to homeless people in Boston. The late-night outing was not a publicity appearance.
+  - **Author notes:** [Source](https://www.si.com/mlb/2018/10/27/mookie-betts-feeds-homeless-boston-red-sox).
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** The first name fans know him by was inspired by a professional basketball guard. His sporting identity started with a family connection to another game.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mookie_Betts). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** After winning Gold Gloves in right field, he took on regular infield work in Los Angeles. A former MVP rebuilt his everyday role rather than staying in one position.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mookie_Betts). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 12. Juan Soto — `mlb_012`
 
@@ -842,6 +1062,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 
 **Suggested five-hint order:** birthday candles → footprints → 2020 line → Game 1 audio → 22 jersey. Editorial suggestion only; no hints selected.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A suspended game produced a strange time-travel effect in 2018: he homered in a game officially dated five days before his major-league debut.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Juan_Soto). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His 21st birthday fell during the 2019 World Series. The youngest star in the championship lineup reached that milestone in the middle of the biggest games.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Juan_Soto). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** During the 2019 World Series, he carried his bat all the way to first base after a homer, echoing an opponent’s celebration earlier in the game.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Juan_Soto). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His between-pitch batter’s-box movements began in the minor leagues. The routine was intended to show that a difficult pitch had not intimidated him.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Juan_Soto). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He won the 2022 Home Run Derby shortly after rejecting a huge contract offer. The exhibition supplied a trophy while his future team remained a major talking point.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Juan_Soto). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 13. Manny Ramirez — `mlb_013`
 
 **Selection status:** Not selected
@@ -907,6 +1147,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 **Research references:** About quotes 3–4, school advice and biographical context: [SABR biography](https://sabr.org/bioproj/person/manny-ramirez/). Own quotes 1–2: [Interview transcript](https://www.boston.com/sports/boston-red-sox/2008/02/21/manny_speaks_1/). Events and honours: [Career reference](https://en.wikipedia.org/wiki/Manny_Ramirez).
 
 **Suggested five-hint order:** scoreboard door → blank Hollywood sign → 1999 season → 2007 walk-off audio → 99 Dodgers jersey. Editorial suggestion only; no hints selected.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** After catching a ball at the Baltimore outfield wall in 2008, he high-fived a spectator before throwing back to complete a double play.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Manny_Ramirez). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** In 2004, he cut off a throw from his own centre fielder despite being only a short distance away. The unnecessary relay became a famous comic clip.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Manny_Ramirez). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His later playing career took him to Taiwan in 2013, where he wore the pink uniform of the EDA Rhinos. A former World Series MVP found a new audience.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Manny_Ramirez). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He also played independent-league baseball in Japan, signing with the Kochi Fighting Dogs in 2017. His travels continued long after his main MLB career.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Manny_Ramirez). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His family moved from the Dominican Republic to New York’s Washington Heights when he was a teenager. He developed into a standout hitter at George Washington High School.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Manny_Ramirez). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 14. David Ortiz — `mlb_014`
 
@@ -978,6 +1238,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 
 **Suggested five-hint order:** cape → dugout phone → 2006 line → grand-slam audio → 34 jersey. Editorial suggestion only; no hints selected.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** A selfie with President Obama during a 2014 White House visit turned into a marketing controversy when Samsung promoted it. Baseball briefly collided with presidential advertising boundaries.
+  - **Author notes:** [Source](https://abcnews.com/US/david-ortizs-selfie-president-obama-promoted-samsung-twitter/story?id=23148152).
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** In Baltimore in 2013, he attacked a dugout telephone with his bat after an argument over a called strike. The damaged phone became a memorable baseball prop.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/David_Ortiz). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He became a United States citizen at a ceremony in Boston in 2008. His adult life connected the Dominican Republic with his adopted home in Massachusetts.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/David_Ortiz). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** After the 2013 Boston Marathon bombing, he addressed the Fenway Park crowd with a defiant speech. A baseball player helped express a city’s feelings.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/David_Ortiz). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He originally signed with Seattle and was traded to Minnesota as a player to be named later. His greatest fame came only after another move, to Boston.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/David_Ortiz). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 15. Pedro Martínez — `mlb_015`
 
 **Selection status:** Not selected
@@ -1043,6 +1323,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 **Research references:** About quotes 1–3 and Ramón connection: [SABR biography](https://sabr.org/bioproj/person/pedro-martinez/). First three own quotes and mango-tree connection: [GQ interview](https://www.gq.com/story/pedro-martinez-interview). Events/honours: [Career reference](https://en.wikipedia.org/wiki/Pedro_Martínez).
 
 **Suggested five-hint order:** mango tree → Ramón → 1999 season → All-Star strikeouts → 45 jersey. Editorial suggestion only; no hints selected.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His older brother had already reached the major leagues when he followed him to the Dodgers. The younger pitcher was initially considered too small for a heavy starting workload.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Pedro_Mart%C3%ADnez). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** In a 1995 game for Montreal, he retired the first 27 batters but received no perfect game. The score was tied, and a hit arrived in the tenth.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Pedro_Mart%C3%ADnez). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** An injury limited him in the 1999 playoffs, but he returned to throw six hitless relief innings in a decisive game against Cleveland.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Pedro_Mart%C3%ADnez). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** At the 1999 All-Star Game in Boston, he struck out five of the six hitters he faced. The opening stretch included some of baseball’s biggest sluggers.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Pedro_Mart%C3%ADnez). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Before his greatest success in Boston, the Dodgers traded him to Montreal for Delino DeShields. A future pitching great changed clubs for an established second baseman.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Pedro_Mart%C3%ADnez). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 16. Randy Johnson — `mlb_016`
 
@@ -1110,6 +1410,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 
 **Suggested five-hint order:** camera → feather → 2002 line → perfect-game audio → 51 jersey. Editorial suggestion only; no hints selected.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A bird crossed the path of his fastball during a 2001 spring-training game. The collision produced one of baseball’s strangest filmed moments.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Randy_Johnson). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Photography became a serious second career after baseball. His company’s logo even alluded to the unfortunate bird involved in his famous spring-training pitch.
+  - **Author notes:** [Source](https://www.si.com/extra-mustard/2015/01/06/randy-johnson-photography-dead-bird-logo).
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** An All-Star pitch over John Kruk’s head in 1993 prompted an unusually nervous-looking at-bat. The batter’s reactions made the sequence a classic television clip.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Randy_Johnson). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He pitched a perfect game at forty in 2004. The oldest player to do it at the time was also one of the tallest pitchers ever.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Randy_Johnson). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He was traded from Montreal to Seattle in 1989 in a deal for Mark Langston. His transformation into an intimidating ace happened after that early change of clubs.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Randy_Johnson). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 17. Roger Clemens — `mlb_017`
 
 **Selection status:** Not selected
@@ -1175,6 +1495,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 **Research references:** About quotes 1–4 and draft quote: [SABR biography](https://sabr.org/bioproj/person/roger-clemens/). Events/numbers/honours: [Career reference](https://en.wikipedia.org/wiki/Roger_Clemens).
 
 **Suggested five-hint order:** longhorn → rocket → 1997 line → 20-strikeout audio → 22 jersey. Editorial suggestion only; no hints selected.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** All four of his sons were given first names beginning with K. The family naming pattern paid tribute to baseball’s symbol for a strikeout.
+  - **Author notes:** [Source](https://sabr.org/bioproj/person/roger-clemens/).
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** In The Simpsons episode Homer at the Bat, hypnosis turns his cartoon counterpart into a chicken. He supplied his own clucking for the role.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Roger_Clemens). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He appeared in the bowling comedy Kingpin as a character called Skidmark. His film work supplied a very different kind of sporting résumé.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Roger_Clemens). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** He struck out twenty hitters in a nine-inning game in 1986, then repeated the feat ten years later. Both performances came while playing for Boston.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Roger_Clemens). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** In a 2006 exhibition game, he pitched against his son’s minor-league team. The family meeting included his son hitting a home run off him.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Roger_Clemens). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 18. Mariano Rivera — `mlb_018`
 
@@ -1242,6 +1582,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 
 **Suggested five-hint order:** broken-bat chair → fishing boat → 2004 saves → final farewell audio → 42 jersey. Editorial suggestion only; no hints selected.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Growing up in a Panamanian fishing village, he used a cardboard milk carton as a glove. Homemade equipment included tree branches and improvised balls.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mariano_Rivera). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** As a teenager, he worked on his father’s fishing boat and saved money with a possible car-repair business in mind. Baseball was not his only imaginable future.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mariano_Rivera). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His famous cut fastball emerged unexpectedly while he was playing catch in 1997. What began as unwanted movement became the central weapon of his career.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mariano_Rivera). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** Minnesota gave him a rocking chair made from broken bats during his 2013 farewell tour. The gift paid tribute to all the timber his pitching had destroyed.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mariano_Rivera). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** Metallica performed his entrance music live at his Yankee Stadium farewell in 2013. A stadium ritual became a personal concert.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Mariano_Rivera). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## 19. Clayton Kershaw — `mlb_019`
 
 **Selection status:** Not selected
@@ -1307,6 +1667,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 **Research references:** About quotes 1–3 and first three own quotes: [2020 post-title report](https://www.truebluela.com/2020/10/28/21538724/clayton-kershaw-world-series-champion-contentment/). Events, school connection and honours: [Career reference](https://en.wikipedia.org/wiki/Clayton_Kershaw).
 
 **Suggested five-hint order:** Stafford → pitch curve → 2014 season → no-hitter audio → 22 jersey. Editorial suggestion only; no hints selected.
+
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His great-uncle was Clyde Tombaugh, the astronomer who discovered Pluto. His family tree contains an achievement considerably farther away than any home run.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Clayton_Kershaw). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** At high school in Texas, he played centre on the football team and snapped the ball to future NFL quarterback Matthew Stafford.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Clayton_Kershaw). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He made a cameo in the television sitcom New Girl, in the same episode that featured Prince. The appearance aired after the 2014 Super Bowl.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Clayton_Kershaw). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** His 2014 no-hitter included fifteen strikeouts and no walks. A fielding error was the only thing separating it from a perfect game.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Clayton_Kershaw). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He and his wife helped develop an orphanage project in Zambia. Their charity work turned part of his baseball success into support for children overseas.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Clayton_Kershaw). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
 
 ## 20. Max Scherzer — `mlb_020`
 
@@ -1374,6 +1754,26 @@ When asked to convert these selections, review facts, answer spoilers, media ava
 
 **Suggested five-hint order:** desert car → nose plaster → 2016 line → 20-strikeout audio → two-colour eye illustration. Editorial suggestion only; no hints selected.
 
+
+### 11. Quiz-style stories and unusual facts — five options
+
+Researched **27 October 2026**. These are original **TEXT hint paraphrases**, not quotations. Only the wording after `**Display text:**` is intended for players; the following source and author notes stay hidden. Dates in this section are specific historical events and may extend beyond the cabinet/timeline cutoff above. Hard/medium/easy ratings are editorial. Serious incidents are optional story clues, not jokes.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** His eyes are different colours: one blue and one brown. The condition is called heterochromia, and it has become a distinctive part of his appearance.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Max_Scherzer). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Hard · TEXT** — **Display text:** He adopted a rescue dog with differently coloured eyes like his own. The dog later appeared with him in a team calendar.
+  - **Author notes:** [Source](https://www.washingtonpost.com/news/dc-sports-bog/wp/2016/03/30/max-scherzer-and-his-two-adorable-dogs-give-sarah-mclachlan-a-run-for-her-money/).
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A batting-practice bunt broke his nose in 2019. He still started the next day, pitching with a black eye and striking out ten batters.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Max_Scherzer). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** A perfect-game attempt in 2015 ended when the final batter was hit by a pitch with two outs in the ninth. He settled for a no-hitter.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Max_Scherzer). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
+- **[Hint: _]** **Medium · TEXT** — **Display text:** In 2016, he struck out twenty Detroit hitters in nine innings. The record-tying performance came against a team he had previously played for.
+  - **Author notes:** [Source](https://en.wikipedia.org/wiki/Max_Scherzer). Biographical reference; follow its cited reporting if you need an original interview or a media asset.
+
 ## Improving the next research brief
 
 A stronger repeatable brief would specify:
@@ -1386,3 +1786,5 @@ A stronger repeatable brief would specify:
 - **Baseball definitions:** MLB versus NPB/CPBL honours; All-Star selections versus appearances; regular season versus playoffs/exhibitions; earned runs versus all runs. Keep team cities/names accurate for the playing year.
 
 Suggested reusable addition to your prompt: “Use a fixed historical cutoff of [date]. Find five quote options in each quote category, preferring distinct occasions; clearly mark headlines, translations and secondary recollections. Give five dated audio-event leads and five indirect image briefs with their connection explained. Do not invent asset URLs or call a normal highlight a social trend. Add sources alongside facts and keep inline hint-selection markers. Flag anything needing an original recording or asset review before JSON conversion.”
+
+**Story-hint requirement for future research:** Add category 11 with five distinct, sourced narrative TEXT hints per athlete. Prefer unusual hobbies, childhood detours, unexpected jobs, inventions, acts of generosity and odd game incidents over routine award totals. Write original paraphrases with no target names, initials, aliases or identifying nicknames; keep sources and named context in author notes. For allegations or medical incidents, preserve outcomes and tone. Do not invent details to reach five.

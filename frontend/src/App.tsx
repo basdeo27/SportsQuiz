@@ -3,6 +3,7 @@ import { PasswordRecovery } from "./PasswordRecovery";
 import { SiteBrand } from "./SiteBrand";
 import { QuizImage } from "./QuizImage";
 import { apiFetch } from "./api";
+import { accessState } from "./AdminAccess";
 import { ResultShare } from "./ResultShare";
 import { DailyScores, type DailyScore } from "./DailyScores";
 import { DailyAccomplishments, type PlayerAccomplishments } from "./DailyAccomplishments";
@@ -232,6 +233,24 @@ export default function App() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [currentUser, setCurrentUser] = useState<AccountResponse | null>(null);
+  const [adminId, setAdminId] = useState<string | null>(null);
+  const isAdmin = !!currentUser && currentUser.id === adminId;
+  useEffect(() => {
+    setAdminId(null);
+    if (!currentUser) return;
+    const controller = new AbortController();
+    const { signal } = controller;
+    apiFetch(`${API_BASE_URL}/monitoring/admin-access`, { signal })
+      .then(async response => {
+        const info = response.ok ? await response.json() : null;
+        if (!signal.aborted && accessState(response.status, false, info?.researchEnabled) === "allowed") {
+          setAdminId(currentUser.id);
+        }
+      })
+      .catch(() => { /* Keep the optional admin link hidden if access cannot be verified. */ });
+    return () => controller.abort();
+  }, [currentUser]);
+
   const [authEmail, setAuthEmail] = useState("");
   const [authPassword, setAuthPassword] = useState("");
   const [authRestoring, setAuthRestoring] = useState(true);
@@ -1083,10 +1102,11 @@ export default function App() {
       <a className="skip-link" href="#main-content">Skip to content</a>
       <header className="app__header">
         <SiteBrand onHome={goHome} />
-        {screen !== "quiz" && screen !== "daily" && (screen !== "home" || leaderboardEnabled) && <nav className="app__nav" aria-label="Main navigation">
+        {screen !== "quiz" && screen !== "daily" && (screen !== "home" || leaderboardEnabled || isAdmin) && <nav className="app__nav" aria-label="Main navigation">
           <button aria-current={screen === "home" ? "page" : undefined} onClick={goHome}>Play</button>
           {leaderboardEnabled && <button aria-current={screen === "daily-leaderboard" ? "page" : undefined}
             onClick={() => { setError(null); setScreen("daily-leaderboard"); }}>Leaderboard</button>}
+          {isAdmin && <a href="/admin">Admin</a>}
         </nav>}
         <div className="app__header-actions">
           {(screen === "quiz" || screen === "daily") && (
@@ -1266,9 +1286,6 @@ export default function App() {
                 onChange={(e) => setAuthPassword(e.target.value)}
                 disabled={loading}
               />
-              <button className="ghost-button" type="button" disabled={loading} onClick={() => {
-                setAuthPassword(""); setAuthNotice(null); setError(null); setResetToken(null); setScreen("password-recovery");
-              }}>Forgot password?</button>
               {error && <div className="message error">{error}</div>}
               <div className="quiz__actions">
                 <button className="primary-button" type="submit" disabled={loading}>
@@ -1281,6 +1298,9 @@ export default function App() {
                 >
                   Create account
                 </button>
+                <button className="ghost-button" type="button" disabled={loading} onClick={() => {
+                  setAuthPassword(""); setAuthNotice(null); setError(null); setResetToken(null); setScreen("password-recovery");
+                }}>Forgot password?</button>
                 <button className="ghost-button" type="button" onClick={goHome}>
                   Back
                 </button>

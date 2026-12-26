@@ -134,6 +134,22 @@ without losing their ID or scores. Browser login uses HttpOnly cookies and
 Dynamo-backed sessions, surviving refreshes and backend restarts. Password
 changes revoke existing sessions.
 
+### Website and email branding
+
+Edit [theme.json](src/main/resources/branding/theme.json) to change the shared
+wordmark, palette, fonts, and card and button styles. Vite reads this file
+for the website. The backend packages the same values with
+[account-email.html](src/main/resources/branding/account-email.html) and
+inlines them into new verification and password reset messages. Keep values
+email-safe, using literal colors, sizes and font stacks with system fallbacks.
+Run a full release after theme changes so both builds pick them up.
+
+Website-only layout changes do not rewrite email markup. For structural
+changes edit the email template too. Use
+`./gradlew test --tests '*AccountEmailsTest' --rerun-tasks` to render
+sample HTML in `build/reports/email-preview/` without sending mail.
+The test fixtures use example links and sample expiration times.
+
 ### Forgotten passwords
 
 Select **Forgot password?** on the login screen. The app accepts an account

@@ -1,4 +1,5 @@
 HELP.md
+TODOs.txt
 .gradle
 build/
 !gradle/wrapper/gradle-wrapper.jar

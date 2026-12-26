@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>{{subject}}</title>
+</head>
+<body style="margin:0;padding:0;background-color:{{bg}};color:{{text}};">
+  <div style="display:none;max-height:0;overflow:hidden;mso-hide:all;">{{description}} {{expiry}}</div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{{bg}}">
+    <tr><td align="center" style="padding:32px 14px 48px;">
+      <!--[if mso]><table role="presentation" width="540"><tr><td><![endif]-->
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"
+             style="max-width:540px;table-layout:fixed;">
+        <tr><td align="center" style="padding:0 0 24px;font-family:{{body-font}};font-weight:{{brand-weight}};font-size:24px;letter-spacing:{{brand-spacing}};color:{{text}};">{{name}}<span style="color:{{accent}};">{{suffix}}</span></td></tr>
+        <tr><td align="center" bgcolor="{{surface}}" style="padding:36px 24px 28px;border:1px solid {{line}};border-radius:{{radius}};font-family:{{body-font}};color:{{text}};">
+          <p style="margin:0 0 14px;font-size:11px;line-height:18px;letter-spacing:0.14em;font-weight:700;text-transform:uppercase;color:{{muted}};">{{label}}</p>
+          <h1 style="margin:0 0 16px;font-family:{{heading-font}};font-size:32px;line-height:1.1;letter-spacing:0.015em;color:{{text}};">{{title}}</h1>
+          <p style="max-width:390px;margin:0 auto 24px;font-size:16px;line-height:24px;color:{{muted}};">{{description}}</p>
+          <table role="presentation" align="center" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:340px;">
+            <tr><td align="center" bgcolor="{{accent}}" style="border-radius:{{button-radius}};mso-padding-alt:15px 20px;">
+              <a href="{{link}}" style="display:block;padding:15px 20px;font-family:{{body-font}};font-size:15px;font-weight:700;line-height:20px;color:{{button-text}};text-decoration:none;">{{action}}</a>
+            </td></tr>
+          </table>
+          <p style="clear:both;margin:0;padding:16px 0 24px;font-size:13px;line-height:20px;color:{{muted}};">{{expiry}}</p>
+          <p style="margin:0;padding:20px 0 8px;border-top:1px solid {{line}};font-size:13px;line-height:20px;color:{{muted}};">If the button doesn’t work, copy this link into your browser.</p>
+          <div style="text-align:left;font-size:13px;line-height:20px;overflow-wrap:anywhere;word-break:break-all;">
+            <a href="{{link}}" style="color:{{accent}};text-decoration:underline;word-break:break-all;">{{link}}</a>
+          </div>
+        </td></tr>
+        <tr><td align="center" style="padding:20px 16px 0;color:{{muted}};font-family:{{body-font}};font-size:13px;line-height:20px;">{{note}}</td></tr>
+      </table>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </td></tr>
+  </table>
+</body>
+</html>

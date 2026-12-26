@@ -34,6 +34,17 @@ class ResearchApiTest {
             .content("""{"athleteCount":0}""")).andExpect(status().isBadRequest)
         mvc.perform(put("$path/settings").cookie(admin).header("X-CSRF-Protection", "1").contentType("application/json")
             .content("""{"athleteCount":2}""")).andExpect(status().isOk)
+        val access = mvc.perform(get("/v0/monitoring/admin-access").cookie(admin))
+            .andExpect(status().isOk).andReturn().response
+        assertThat(mapper.readTree(access.contentAsString)["researchEnabled"].booleanValue()).isTrue()
+        val mode = mvc.perform(get("$path/mode").cookie(admin)).andExpect(status().isOk).andReturn().response
+        assertThat(mapper.readTree(mode.contentAsString)["live"].asBoolean()).isFalse()
+        val formats = mvc.perform(get("$path/formats").cookie(admin))
+            .andExpect(status().isOk).andReturn().response
+        assertThat(mapper.readTree(formats.contentAsString).map { it["topic"].asText() })
+            .containsExactlyInAnyOrder("all", "nhl", "nba", "mlb", "nfl", "epl")
+        mvc.perform(get("$path/settings").param("topic", "unknown").cookie(admin))
+            .andExpect(status().isBadRequest)
         val uuid = UUID.randomUUID()
         repeat(2) {
             mvc.perform(post("$path/runs").cookie(admin).header("X-CSRF-Protection", "1").contentType("application/json")
@@ -49,7 +60,32 @@ class ResearchApiTest {
                 .andExpect(status().isOk).andReturn().response
             val run = mapper.readTree(result.contentAsString)
             if (run["status"].asText() == "COMPLETED") {
+                assertThat(run["candidates"]).isEqualTo(run["hints"])
+                assertThat(run["subjects"]).isEqualTo(run["athletes"])
+                assertThat(run["settings"]["subjectCount"].asInt()).isEqualTo(2)
                 assertThat(run["hints"].size()).isEqualTo(6)
+                val history = mvc.perform(get("$path/runs").cookie(admin)).andReturn().response
+                val summary = mapper.readTree(history.contentAsString)[0]
+                assertThat(summary["status"].asText()).isEqualTo("COMPLETED")
+                assertThat(summary["candidatesGenerated"].asInt()).isEqualTo(6)
+                val review = "$path/runs/manual-$uuid/candidates/0/review"
+                mvc.perform(get(review).cookie(user)).andExpect(status().isForbidden)
+                val voted = mvc.perform(put(review).cookie(admin).header("X-CSRF-Protection", "1")
+                    .contentType("application/json").content("""{"vote":"UP"}"""))
+                    .andExpect(status().isOk).andReturn().response
+                assertThat(mapper.readTree(voted.contentAsString)["approved"].asBoolean()).isFalse()
+                val batch = "$path/runs/manual-$uuid/review"
+                mvc.perform(post("$batch/submit").cookie(user).header("X-CSRF-Protection", "1"))
+                    .andExpect(status().isForbidden)
+                val submitted = mvc.perform(post("$batch/submit").cookie(admin).header("X-CSRF-Protection", "1"))
+                    .andExpect(status().isOk).andReturn().response
+                assertThat(mapper.readTree(submitted.contentAsString)["status"].asText()).isEqualTo("REVIEWED")
+                val detail = mvc.perform(get(batch).cookie(admin)).andExpect(status().isOk).andReturn().response
+                assertThat(mapper.readTree(detail.contentAsString)["results"][0]["approved"].asBoolean()).isTrue()
+                mvc.perform(post("$batch/reopen").cookie(admin).header("X-CSRF-Protection", "1"))
+                    .andExpect(status().isOk)
+                val saved = mvc.perform(get(review).cookie(admin)).andExpect(status().isOk).andReturn().response
+                assertThat(mapper.readTree(saved.contentAsString)["myVote"].asText()).isEqualTo("UP")
                 break
             }
             check(System.nanoTime() < deadline) { "Worker did not finish: ${run["status"]}" }

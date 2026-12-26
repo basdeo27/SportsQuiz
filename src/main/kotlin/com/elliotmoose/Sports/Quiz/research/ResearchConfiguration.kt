@@ -17,20 +17,28 @@ data class ResearchProperties(
     val directory: String = ".research",
     val table: String = "sports-quiz-research",
     val python: String = "python3",
-    val worker: String = "scripts/research/main.py"
-)
+    val worker: String = "scripts/research/main.py",
+    val approvalPercent: Int = 60,
+    val minimumResponses: Int = 1
+) {
+    init {
+        require(approvalPercent in 1..100 && minimumResponses >= 1) { "Invalid research approval policy" }
+    }
+}
 
 @Configuration
 @ConditionalOnProperty("quiz.research.enabled", havingValue = "true")
 @EnableConfigurationProperties(ResearchProperties::class)
 class ResearchConfiguration {
     @Bean
-    fun researchPool(mapper: ObjectMapper): ResearchPool {
-        val players = ClassPathResource("data/faces/2026/nhl.json").inputStream.use { input ->
-            mapper.readTree(input).map { ResearchAthlete(it["id"].asText(), it["name"].asText()) }
-        }
-        return ResearchPool(players)
-    }
+    fun athleteRosters(mapper: ObjectMapper) = AthleteRosters(mapper)
+
+    @Bean fun nhlHints(rosters: AthleteRosters) = rosters.single("nhl")
+    @Bean fun nbaHints(rosters: AthleteRosters) = rosters.single("nba")
+    @Bean fun mlbHints(rosters: AthleteRosters) = rosters.single("mlb")
+    @Bean fun nflHints(rosters: AthleteRosters) = rosters.single("nfl")
+    @Bean fun eplHints(rosters: AthleteRosters) = rosters.single("epl")
+    @Bean fun mixedHints(rosters: AthleteRosters) = rosters.mixed()
 
     @Bean
     @ConditionalOnProperty("quiz.storage", havingValue = "local")
@@ -44,4 +52,21 @@ class ResearchConfiguration {
         tables.ensureSingleKeyTable(config.table)
         return DynamoResearchRepository(config.table, client, mapper)
     }
+}
+
+class AthleteRosters(mapper: ObjectMapper) {
+    private val leagues = listOf("nhl", "nba", "mlb", "nfl", "epl")
+    private val stars = mutableSetOf<String>()
+    private val pools = leagues.associateWith { league ->
+        ClassPathResource("data/faces/2026/$league.json").inputStream.use { input ->
+            mapper.readTree(input).map {
+                val id = it["id"].asText()
+                if (it.required("isAllStar").asBoolean()) stars.add("$league:$id")
+                ResearchSubject(id, it["name"].asText())
+            }.also { players -> require(players.isNotEmpty() && players.distinctBy { it.id }.size == players.size) }
+        }
+    }
+
+    fun single(league: String) = AthleteHints(league, mapOf(league to pools.getValue(league)), stars)
+    fun mixed() = AthleteHints("all", pools, stars)
 }
