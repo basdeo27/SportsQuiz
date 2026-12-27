@@ -169,6 +169,26 @@ class ResearchJobs(
 
     fun heartbeat(a: Assignment) = owned(a) { it }
 
+    fun budget() = ResearchBudget.today(clock, repo.control().budget)
+
+    fun reserve(a: Assignment): String? = update { c ->
+        val lease = c.lease
+        val now = clock.millis()
+        check(lease != null && a.token == lease.token && c.queue.firstOrNull() == a.run.id &&
+            now < lease.until && now < lease.deadline)
+        val next = ResearchBudget.today(clock, c.budget).reserve() ?: return@update Change(null)
+        Change(next.reservation, c.copy(budget = next))
+    }
+
+    fun settle(id: String, usage: JsonNode) {
+        val cost = ResearchBudget.cost(usage)
+        update { c ->
+            val budget = checkNotNull(c.budget)
+            Change(Unit, c.copy(budget = budget.settle(id, cost)))
+        }
+        check(cost <= REQUEST_HOLD) { "Provider usage exceeded the request allowance" }
+    }
+
     fun workerInput(run: ResearchRun) = handler(run.format).workerFields(run) + mapOf(
         "format" to run.format, "runId" to run.id, "resumeAt" to run.candidates.size
     )

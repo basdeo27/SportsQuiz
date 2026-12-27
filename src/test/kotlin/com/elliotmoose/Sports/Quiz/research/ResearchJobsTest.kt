@@ -37,6 +37,61 @@ class ResearchJobsTest {
         Clock.fixed(start.plusSeconds(seconds), ZoneOffset.UTC), listOf(pool))
 
     @Test
+    fun dailyBudgetSurvivesRestartsRetriesAndTorontoMidnight() {
+        val manual = jobs().manual(ManualRequest(UUID.randomUUID(), 1, 1))
+        val owner = jobs().claim()!!
+        val first = jobs().reserve(owner)!!
+        val usage = mapper.readTree("""{"input_tokens":100,"output_tokens":20,"server_tool_use":{"web_search_requests":1}}""")
+        assertThatThrownBy { jobs().settle(first, mapper.readTree("{}")) }.isInstanceOf(IllegalStateException::class.java)
+        assertThat(jobs().reserve(owner)).isNull()
+        jobs().settle(first, usage)
+        assertThatThrownBy { jobs().settle(first, usage) }.isInstanceOf(IllegalStateException::class.java)
+        assertThat(jobs().reserve(owner)).isNotNull()
+        jobs().finish(owner, "Lost connection")
+        jobs().retry(manual.id)
+        val retry = jobs().claim()!!
+        assertThat(jobs().reserve(retry)).isNull()
+        assertThat(jobs(18 * 3600L - 1).budget().usedMicros).isEqualTo(REQUEST_HOLD + 10_600)
+        assertThat(jobs(18 * 3600L).budget().usedMicros).isZero()
+        assertThat(jobs(18 * 3600L).reserve(jobs(18 * 3600L).claim()!!)).isNotNull()
+    }
+
+    @Test
+    fun liveWorkerWaitsForDurablePermissionBeforeEveryCall() {
+        val script = dir.resolve("paid-fixture.py")
+        java.nio.file.Files.writeString(script, """
+            import json, sys
+            job = json.loads(sys.stdin.readline())
+            print(json.dumps({"budget":"reserve"}), flush=True)
+            assert sys.stdin.readline().strip() == "approved"
+            print(json.dumps({"budget":"usage","usage":{"input_tokens":600000,"output_tokens":20,
+                  "server_tool_use":{"web_search_requests":1}}}), flush=True)
+            print(json.dumps({"budget":"reserve"}), flush=True)
+            if sys.stdin.readline().strip() == "approved":
+                raise RuntimeError("unexpected approval")
+        """.trimIndent())
+        val env = org.springframework.mock.env.MockEnvironment().withProperty("quiz.storage", "dynamo")
+            .withProperty("ANTHROPIC_API_KEY", "fixture")
+        env.setActiveProfiles("prod")
+        val engine = jobs()
+        val run = engine.manual(ManualRequest(UUID.randomUUID(), 2, 1))
+        val worker = ResearchWorker(engine, ResearchProperties(worker = script.toString()), mapper, env)
+        try { worker.execute(engine.claim()!!) } finally { worker.stop() }
+        assertThat(engine.get(run.id).error).contains("daily budget")
+        assertThat(jobs().budget().usedMicros).isEqualTo(1_810_300L)
+    }
+
+    @Test
+    fun exactCapAndCachedUsage() {
+        val usage = mapper.readTree("""{"input_tokens":100,"output_tokens":20,"cache_creation_input_tokens":100,
+            "cache_read_input_tokens":200,"server_tool_use":{"web_search_requests":1}}""")
+        assertThat(ResearchBudget.cost(usage)).isEqualTo(11_400)
+        val boundary = ResearchBudget("2026-12-26", DAILY_LIMIT - REQUEST_HOLD)
+        assertThat(boundary.reserve()!!.usedMicros).isEqualTo(5_000_000)
+        assertThat(boundary.copy(usedMicros = boundary.usedMicros + 1).reserve()).isNull()
+    }
+
+    @Test
     fun concurrentTriggersAndClaims() {
         jobs().configure(ResearchSettings(enabled = true))
         jobs(-1).schedule()

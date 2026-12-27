@@ -20,19 +20,36 @@ class DailyResearchTest(unittest.TestCase):
 
     @patch.dict(os.environ, ANTHROPIC_API_KEY="test")
     @patch.object(main.provider, "urlopen")
-    def test_only_search_sources_and_preserve_partial_result(self, send):
+    @patch("sys.stdin", new_callable=lambda: io.StringIO("approved\n"))
+    @patch("sys.stdout", new_callable=io.StringIO)
+    def test_only_search_sources_and_preserve_partial_result(self, output, commands, send):
         source = "https://example.org/report"
         lines = [json.dumps(dict(text="A playoff goal", source=source)),
                  json.dumps(dict(text="A comeback", source="https://unverified.example"))]
         blocks = [dict(type="web_search_tool_result", content=[dict(type="web_search_result", url=source)]),
                   dict(type="text", text="\n".join(lines))]
-        send.return_value = io.BytesIO(json.dumps(dict(content=blocks)).encode())
+        usage = dict(input_tokens=100, output_tokens=20, server_tool_use=dict(web_search_requests=1))
+        send.return_value = io.BytesIO(json.dumps(dict(content=blocks, usage=usage)).encode())
         hints = main.candidates(self.job, live=True)
         self.assertEqual(next(hints), dict(index=1, athleteId="1", text="A playoff goal", source=source))
         with self.assertRaises(ValueError):
             next(hints)
         send.assert_called_once()
+        self.assertEqual([json.loads(line) for line in output.getvalue().splitlines()],
+                         [{"budget": "reserve"}, {"budget": "usage", "usage": usage}])
+        self.assertEqual(json.loads(send.call_args.args[0].data)["tools"][0]["max_uses"], 1)
+        self.assertEqual(json.loads(send.call_args.args[0].data)["model"], "claude-sonnet-4-6")
         self.assertEqual(send.call_args.args[0].get_header("X-api-key"), "test")
+
+    @patch.dict(os.environ, ANTHROPIC_API_KEY="test")
+    @patch.object(main.provider, "urlopen")
+    def test_no_network_without_reservation(self, send):
+        with patch("sys.stdin", io.StringIO("")), patch("sys.stdout", io.StringIO()):
+            with self.assertRaises(RuntimeError):
+                next(main.candidates(self.job, live=True))
+            with self.assertRaises(ValueError):
+                main.provider.search("x" * 4097)
+        send.assert_not_called()
 
     def test_unknown_format_cannot_trigger_paid_research(self):
         spec = dict(contentType="athlete_hint", topic="nhl", schemaVersion=2)

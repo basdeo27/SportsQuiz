@@ -40,7 +40,7 @@ class ResearchWorker(
         try {
             if (!jobs.heartbeat(a)) return
             val live = productionResearch(env)
-            val key = if (live) System.getenv("ANTHROPIC_API_KEY") else null
+            val key = if (live) env.getProperty("ANTHROPIC_API_KEY") else null
             check(!live || !key.isNullOrBlank()) { "Production research requires ANTHROPIC_API_KEY" }
             val mode = if (live) "--production" else "--mock"
             val process = ProcessBuilder(config.python, "-I", "-u", config.worker, mode).apply {
@@ -54,13 +54,38 @@ class ResearchWorker(
                     if (!runCatching { jobs.heartbeat(a) }.getOrDefault(false)) process.destroyForcibly()
                 }, 30, 30, TimeUnit.SECONDS)
                 try {
-                    process.outputStream.use {
-                        mapper.writeValue(it, jobs.workerInput(a.run))
-                    }
-                    process.inputStream.bufferedReader().useLines { lines ->
-                        for (line in lines) {
-                            if (!jobs.append(a, mapper.readTree(line))) return
+                    process.outputStream.bufferedWriter().use { commands ->
+                        commands.write(mapper.writeValueAsString(jobs.workerInput(a.run)))
+                        commands.newLine()
+                        commands.flush()
+                        if (!live) commands.close()
+                        var hold: String? = null
+                        process.inputStream.bufferedReader().useLines { lines ->
+                            for (line in lines) {
+                                val event = mapper.readTree(line)
+                                when (event.path("budget").asText()) {
+                                    "reserve" -> {
+                                        check(live && hold == null)
+                                        hold = jobs.reserve(a)
+                                        if (hold == null) {
+                                            jobs.finish(a, "Insufficient daily budget for another request. Retry after midnight Toronto time.")
+                                            return
+                                        }
+                                        commands.write("approved\n")
+                                        commands.flush()
+                                    }
+                                    "usage" -> {
+                                        jobs.settle(checkNotNull(hold), event.path("usage"))
+                                        hold = null
+                                    }
+                                    else -> {
+                                        check(hold == null)
+                                        if (!jobs.append(a, event)) return
+                                    }
+                                }
+                            }
                         }
+                        check(hold == null) { "Missing usage report. Reservation retained." }
                     }
                     jobs.finish(a, if (process.waitFor() == 0) null else "Worker exited unsuccessfully")
                 } finally {

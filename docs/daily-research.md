@@ -125,9 +125,7 @@ hint counts once toward the player’s five-hint target.
 2. The management dashboard handles defaults, manual overrides, progress,
    cancellation and retries. Individual athlete requests and presets remain future work.
 3. Harden sourced Python research. Cache profiles,
-   validate sources, check answer leaks and detect similar stories. Before
-   enabling any paid provider, reserve estimated maximum costs atomically,
-   reconcile actual usage and enforce a configurable daily cap across triggers.
+   validate sources, check answer leaks and detect similar stories.
 4. The review interface distinguishes unanswered candidates from downvotes. Store edits, reason tags and comments.
    A changed vote can put a player back in the eligible pool.
 5. Add YouTube discovery, watch links, timestamp confidence, spoiler and
@@ -146,6 +144,30 @@ worker loses its lease. A successor resumes at the first missing candidate.
 Ownership checks protect stored results, not exactly-once billing of a future
 external service. Cancellation and retry preserve accepted checkpoints.
 
+## Daily research budget
+
+The production research worker shares a $5 USD daily allowance across leagues,
+manual runs, schedules, retries and replicas. The date is set when a request
+is authorized, using Toronto time. The budget resets at local midnight.
+This limit covers the app’s research requests only. Other API clients,
+infrastructure, taxes and future provider price changes are outside it.
+
+Before each call the Python process waits for Spring to reserve $3.25 in the
+versioned DynamoDB CONTROL item. This conservatively allows for a short initial
+prompt, one basic web search, a full 1M-token follow-up context and output.
+The worker reports usage before validating hints. Spring accounts in integer
+microdollars using $3 per million input tokens, $15 per million output tokens,
+$0.01 per search, and conservative cache rates. Review ResearchBudget.kt
+and the worker limits together before changing models, searches or prices.
+See [Anthropic pricing](https://platform.claude.com/docs/en/about-claude/pricing).
+
+Unused funds are released on a valid usage report. If a worker dies or billing
+data is missing, its reservation stays counted until midnight. When less than
+$3.25 remains, the next paid request is blocked even if some budget is unused.
+The run fails with a budget message and keeps saved candidates. Retry after
+midnight. Mock research does not consume the allowance. Rolling back to an
+older worker without these checks removes the cap, so disable research first.
+
 ## Choosing the research provider
 
 Spring selects the mode for every scheduled run, manual run and retry.
@@ -162,11 +184,10 @@ Missing credentials fail the run. Both Docker images default to prod, so
 set `SPRING_PROFILES_ACTIVE=local` and `QUIZ_STORAGE=local` for local containers.
 Keep production credentials and tables separate from development.
 
-Each unfinished player gets one Claude Sonnet 4.6 request with up to four
-web searches per attempt. Each emitted hint links to a returned search URL.
+Each unfinished player gets one Claude Sonnet 4.6 request with up to one
+web search per attempt. Each emitted hint links to a returned search URL.
 Editors must still verify the claim. Insufficient valid results fail the run
 and preserve earlier checkpoints. Retries can incur additional charges.
-Leave paid runs disabled until spending controls in step 3 are in place.
 The engine never publishes these hints automatically.
 
 ## Running locally
@@ -278,6 +299,7 @@ curl -fsS -H "$auth" "$base/runs/manual-$request_id"
 
 | API path relative to /v0/admin/research | Behavior |
 |---|---|
+| GET /budget | Current Toronto day, limit, usage including reservations and request hold in USD microdollars. |
 | GET /mode | Server-selected AI mode as a boolean live flag. No credentials are returned. |
 | GET /formats | List registered content types, topics and schema versions |
 | GET /settings | Read defaults. Both settings routes accept query parameters such as `?contentType=athlete_hint&topic=nhl&schemaVersion=1`. |
@@ -337,7 +359,7 @@ claims and verify cancellation and budget enforcement across workers.
 The current engine uses full-record writes and retains run IDs for deduplication.
 Do not store video, transcripts or long research payloads inline. Split paid
 generation into per-candidate records before scaling up. No retention policy,
-feedback database, real budget ledger, email or
+feedback database, email or
 branch export is active in this phase.
 
 ## Checks

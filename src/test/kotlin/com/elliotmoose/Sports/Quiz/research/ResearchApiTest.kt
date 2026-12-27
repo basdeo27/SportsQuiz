@@ -37,6 +37,9 @@ class ResearchApiTest {
         val access = mvc.perform(get("/v0/monitoring/admin-access").cookie(admin))
             .andExpect(status().isOk).andReturn().response
         assertThat(mapper.readTree(access.contentAsString)["researchEnabled"].booleanValue()).isTrue()
+        mvc.perform(get("$path/budget")).andExpect(status().isUnauthorized)
+        val budget = mvc.perform(get("$path/budget").cookie(admin)).andExpect(status().isOk).andReturn().response
+        assertThat(mapper.readTree(budget.contentAsString)["limitMicros"].longValue()).isEqualTo(5_000_000L)
         val mode = mvc.perform(get("$path/mode").cookie(admin)).andExpect(status().isOk).andReturn().response
         assertThat(mapper.readTree(mode.contentAsString)["live"].asBoolean()).isFalse()
         val formats = mvc.perform(get("$path/formats").cookie(admin))

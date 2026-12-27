@@ -82,7 +82,8 @@ data class ResearchControl(
     val legacyReviews: Set<String> = emptySet(),
     val approvalCounts: Map<String, Int> = emptyMap(),
     val approvalPolicy: String? = null,
-    val schedules: Map<String, ResearchSchedule> = emptyMap()
+    val schedules: Map<String, ResearchSchedule> = emptyMap(),
+    val budget: ResearchBudget? = null
 ) {
     // Preserve the original default schedule and its daily IDs across upgrades.
     fun schedule(key: String) = if (key == "default") ResearchSchedule(settings, cursor, scheduledDate)

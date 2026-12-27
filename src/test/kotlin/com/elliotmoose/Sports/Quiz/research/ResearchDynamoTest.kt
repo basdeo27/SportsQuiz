@@ -42,6 +42,14 @@ class ResearchDynamoTest {
                         }
                         attempts.mapNotNull { it.get() }.single()
                     }
+                    val hold = Executors.newFixedThreadPool(4).use { workers ->
+                        (1..4).map { workers.submit<String?> { replica().reserve(owner) } }
+                            .mapNotNull { it.get() }.single()
+                    }
+                    assertThat(replica().budget().usedMicros).isEqualTo(REQUEST_HOLD)
+                    val usage = mapper.readTree("""{"input_tokens":100,"output_tokens":20,"server_tool_use":{"web_search_requests":1}}""")
+                    replica().settle(hold, usage)
+                    assertThat(replica().budget().usedMicros).isEqualTo(10_600L)
                     val hint = hint(0, "1", "test")
                     assertThat(replica().append(owner, hint)).isTrue()
                     assertThat(replica().history()).hasSize(1)

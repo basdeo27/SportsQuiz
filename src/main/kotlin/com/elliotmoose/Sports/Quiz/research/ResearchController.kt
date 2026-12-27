@@ -71,6 +71,12 @@ class ResearchController(
 
     private fun summary(run: ResearchRun) = response(run.summary(), run.format)
 
+    @GetMapping("/budget")
+    fun budget() = jobs.budget().let {
+        mapOf("day" to it.day, "limitMicros" to DAILY_LIMIT, "usedMicros" to it.usedMicros,
+            "holdMicros" to REQUEST_HOLD, "unsettled" to (it.reservation != null))
+    }
+
     @GetMapping("/mode")
     fun mode() = mapOf("live" to productionResearch(environment))
 

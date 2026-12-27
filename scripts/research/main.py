@@ -27,5 +27,5 @@ def candidates(job, live=False):
 
 
 if __name__ == "__main__":
-    for candidate in candidates(json.load(sys.stdin), sys.argv[1:] == ["--production"]):
+    for candidate in candidates(json.loads(sys.stdin.readline()), sys.argv[1:] == ["--production"]):
         print(json.dumps(candidate), flush=True)

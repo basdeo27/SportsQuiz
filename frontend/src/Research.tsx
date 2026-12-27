@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import { apiFetch } from "./api";
 
 type Format = { contentType: string; topic: string; schemaVersion: number };
+type Budget = { limitMicros: number; usedMicros: number; holdMicros: number; unsettled: boolean };
+const usd = (micros: number) => "$" + (micros / 1_000_000).toFixed(2);
 type Counts = { subjectCount: number; candidatesPerSubject: number };
 type Settings = Counts & { enabled: boolean; time: string; zone: string };
 const reviewLabels = { PENDING: "Pending review", IN_PROGRESS: "In progress", REVIEWED: "Reviewed" };
@@ -71,6 +73,7 @@ function Management({ root, format, live }: { root: string; format: Format; live
   const settingsUrl = root + "/settings?" + new URLSearchParams({ ...format, schemaVersion: String(format.schemaVersion) });
   const [settings, setSettings] = useState<Settings>();
   const [pendingOnly, setPendingOnly] = useState(false);
+  const [budget, setBudget] = useState<Budget>();
   const [runs, setRuns] = useState<Run[]>();
   const [revision, refresh] = useState(0);
   const [busy, setBusy] = useState(false);
@@ -93,8 +96,13 @@ function Management({ root, format, live }: { root: string; format: Format; live
     async function load() {
       let delay = 30000;
       try {
-        const history = await request<Run[]>(root + "/runs", { signal: controller.signal });
+        const options = { signal: controller.signal };
+        const [history, balance] = await Promise.all([
+          request<Run[]>(root + "/runs", options),
+          live ? request<Budget>(root + "/budget", options).catch(() => undefined) : undefined
+        ]);
         if (controller.signal.aborted) return;
+        setBudget(balance);
         setRuns(history);
         setPollError("");
         if (history.some(active)) delay = 5000;
@@ -106,7 +114,7 @@ function Management({ root, format, live }: { root: string; format: Format; live
     }
     void load();
     return () => { controller.abort(); clearTimeout(timer); };
-  }, [root, revision]);
+  }, [root, revision, live]);
 
   async function change(url: string, success: string, body?: object, save = false) {
     setBusy(true);
@@ -142,6 +150,16 @@ function Management({ root, format, live }: { root: string; format: Format; live
   }
 
   return <>
+    {live && <section aria-label="Daily research budget">
+      <h2>Daily research budget</h2>
+      {budget ? <>
+        <p><b>{usd(budget.usedMicros)} of {usd(budget.limitMicros)} USD</b> used or reserved across all leagues · Resets at midnight in Toronto</p>
+        <p>Each paid request needs {usd(budget.holdMicros)} available. Unused funds are released when usage is confirmed.</p>
+        {budget.unsettled && <p>Waiting for usage data. Unconfirmed charges stay reserved for today.</p>}
+        {!budget.unsettled && budget.limitMicros - budget.usedMicros < budget.holdMicros &&
+          <p role="status">Insufficient budget for another request today. Retry after midnight.</p>}
+      </> : <p>Budget data unavailable. The server still checks each request.</p>}
+    </section>}
     {hints && <p>All-stars first. Other players unlock once every all-star across all five leagues has five approved hints.
       Batches may be smaller when fewer players qualify.
       {format.topic === "all" && " The athlete count is shared across NHL, NBA, MLB, NFL and EPL."}</p>}
