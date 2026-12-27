@@ -53,4 +53,8 @@ jobs:
           aws-region: ${{ env.AWS_REGION }}
           role-session-name: sports-quiz-rollback-${{ github.run_id }}
       - name: Restore the saved image and frontend release
+        env:
+          # Research credentials are only needed when applying backend settings.
+          QUIZ_RESEARCH_ENABLED: ${{ vars.QUIZ_RESEARCH_ENABLED || 'false' }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python3 scripts/release.py rollback --directory release

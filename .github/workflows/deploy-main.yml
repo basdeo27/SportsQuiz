@@ -152,6 +152,8 @@ jobs:
           MONITORING_API_KEY: ${{ secrets.MONITORING_API_KEY }}
           MAIL_FROM: ${{ vars.MAIL_FROM || 'noreply@funsportsquiz.com' }}
           DAILY_LOGIN_REQUIRED: ${{ vars.DAILY_LOGIN_REQUIRED || 'false' }}
+          QUIZ_RESEARCH_ENABLED: ${{ vars.QUIZ_RESEARCH_ENABLED || 'false' }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python3 scripts/release.py deploy --directory release
       - name: Save release metadata
         if: always()

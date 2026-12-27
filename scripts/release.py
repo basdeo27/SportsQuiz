@@ -221,6 +221,15 @@ def runtime_environment(previous):
         raise ReleaseError("Configure application AWS credentials in Lightsail or the APP_AWS_* GitHub secrets. CI role credentials are never copied into the application.")
     environment.update(SPRING_PROFILES_ACTIVE="prod", QUIZ_STORAGE="dynamo", AWS_REGION=required("AWS_REGION"),
                        FRONTEND_URL=https_root(required("SITE_URL")))
+    # Both deploy and rollback use the current switch, never stale Lightsail credentials.
+    research = os.environ.get("QUIZ_RESEARCH_ENABLED", "").strip().lower() or "false"
+    if research not in ("true", "false"):
+        raise ReleaseError("QUIZ_RESEARCH_ENABLED must be true or false.")
+    environment["QUIZ_RESEARCH_ENABLED"] = research
+    if research == "true":
+        environment["ANTHROPIC_API_KEY"] = required("ANTHROPIC_API_KEY")
+    else:
+        environment.pop("ANTHROPIC_API_KEY", None)
     if "QUIZ_MONITORING_ADMIN_IDS" in os.environ:
         environment.pop("QUIZ_MONITORING_ADMIN_IDS", None)
         if os.environ["QUIZ_MONITORING_ADMIN_IDS"].strip():

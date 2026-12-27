@@ -51,6 +51,7 @@ Create the `production` GitHub Environment. Restrict deployment branches to main
 | FRONTEND_URL | Public HTTPS site root; defaults to https://funsportsquiz.com |
 | BACKEND_URL | Public HTTPS Lightsail backend root, used only for infrastructure setup |
 | MAIL_FROM | Optional verified SES sender; defaults to noreply@funsportsquiz.com |
+| QUIZ_RESEARCH_ENABLED | Defaults to `false`. Set to `true` to enable the production research worker and API. |
 | DAILY_LOGIN_REQUIRED | `false` (default) lets guests play today's challenge unranked; `true` requires login before playing |
 
 Existing AWS_REGION, LIGHTSAIL_SERVICE_NAME, S3_BUCKET, CLOUDFRONT_DISTRIBUTION_ID and VITE_API_BASE_URL secrets are accepted as fallbacks.
@@ -67,6 +68,17 @@ Application **secrets**, as needed:
 | APP_AWS_ACCESS_KEY_ID / APP_AWS_SECRET_ACCESS_KEY | Application DynamoDB/SES credentials, distinct from the temporary CI role |
 | MONITORING_API_KEY | At least 32 characters to enable the private monitoring summary |
 | MISTRAL_API_KEY | Optional AI summaries |
+| ANTHROPIC_API_KEY | Required for live research when `QUIZ_RESEARCH_ENABLED=true` |
+
+Set the research key as a GitHub Actions **secret** and the switch as a
+**variable** in the production environment. Run **Build and deploy** on main
+to apply changes. A frontend-only release leaves the backend unchanged.
+Deployments and rollbacks use the current settings. Enabling research without
+a key fails before backend activation. Setting the switch to `false` or
+removing it and redeploying removes the key from the new container.
+
+Live jobs incur provider charges. Review [research scheduling and spending](daily-research.md)
+before enabling, especially if the table already contains queued runs or enabled schedules.
 
 Existing AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY secrets are accepted as runtime-credential fallbacks for migration. If no APP_AWS_* secrets are supplied, the deployment helper preserves credentials already configured in the active Lightsail container. Other existing runtime settings and sidecar containers are also preserved. CI's temporary AWS credentials are never copied into the application. Provide both runtime credential secrets together when rotating them.
 

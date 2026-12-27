@@ -151,6 +151,34 @@ class ReleaseTests(unittest.TestCase):
         with self.assertRaisesRegex(release.ReleaseError, 'CI role credentials'):
             release.runtime_environment({})
 
+    def test_research_disabled_by_default_and_removes_previous_key(self):
+        old = {'QUIZ_RESEARCH_ENABLED': 'true', 'ANTHROPIC_API_KEY': 'stale'}
+        for flag in (None, '', 'false'):
+            with self.subTest(flag=flag), patch.dict(os.environ, ANTHROPIC_API_KEY='configured'):
+                if flag is not None:
+                    os.environ['QUIZ_RESEARCH_ENABLED'] = flag
+                env = release.runtime_environment(old)
+                self.assertEqual(env['QUIZ_RESEARCH_ENABLED'], 'false')
+                self.assertNotIn('ANTHROPIC_API_KEY', env)
+
+    def test_research_requires_explicit_flag_and_current_key(self):
+        with patch.dict(os.environ, QUIZ_RESEARCH_ENABLED='yes'):
+            with self.assertRaisesRegex(release.ReleaseError, 'QUIZ_RESEARCH_ENABLED'):
+                release.runtime_environment({})
+        with patch.dict(os.environ, QUIZ_RESEARCH_ENABLED='true', ANTHROPIC_API_KEY='  '):
+            with self.assertRaisesRegex(release.ReleaseError, 'ANTHROPIC_API_KEY'):
+                release.runtime_environment({'ANTHROPIC_API_KEY': 'stale'})
+
+    def test_research_key_only_reaches_backend_container(self):
+        manifest = self.manifest()
+        service = self.service()
+        with patch.dict(os.environ, QUIZ_RESEARCH_ENABLED='TRUE', ANTHROPIC_API_KEY='test-research-key'):
+            request = release.backend_request(service, manifest)
+        environment = request['containers']['backend']['environment']
+        self.assertEqual(environment['QUIZ_RESEARCH_ENABLED'], 'true')
+        self.assertEqual(environment.pop('ANTHROPIC_API_KEY'), 'test-research-key')
+        self.assertNotIn('test-research-key', json.dumps([manifest, service, request]))
+
     def test_daily_login_requirement_is_configurable_in_runtime_environment(self):
         for value in ('true', 'false'):
             with self.subTest(value=value), patch.dict(os.environ, {'DAILY_LOGIN_REQUIRED': value}):
