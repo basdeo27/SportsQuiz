@@ -38,6 +38,39 @@ class ResearchCoverageTest {
     }
 
     @Test
+    fun stopFreezesSavedHintsAndKeepsDraftVotes() {
+        val engine = jobs()
+        val reviews = ResearchReviews(LocalResearchRepository(dir, mapper), ResearchProperties())
+        val run = engine.manual(ManualRequest(UUID.randomUUID(), 2, categories = standardDossier))
+        val a = engine.claim()!!
+        org.assertj.core.api.Assertions.assertThatThrownBy { engine.stop(run.id) }.isInstanceOf(ResearchError::class.java)
+        val hint = mapper.readTree("""{"index":0,"athleteId":"1","category":"story","text":"A save","difficulty":"Hard","note":"Final"}""")
+        engine.append(a, hint)
+        reviews.vote(run.id, 0, "admin", Vote.UP)
+        val stopped = engine.stop(run.id)
+        assertThat(stopped.status).isEqualTo(RunStatus.STOPPED)
+        assertThat(engine.stop(run.id)).isEqualTo(stopped)
+        assertThat(engine.append(a, hint)).isFalse()
+        assertThat(engine.finish(a, "Stale worker")).isFalse()
+        assertThat(jobs().claim()).isNull()
+        org.assertj.core.api.Assertions.assertThatThrownBy { engine.retry(run.id) }.isInstanceOf(ResearchError::class.java)
+        assertThat(reviews.submit(run.id, "admin").results.single().approved).isTrue()
+        assertThat(reviews.library()).hasSize(1)
+    }
+
+    @Test
+    fun stoppingBudgetPausedRunKeepsOtherJobsQueued() {
+        val engine = jobs()
+        val run = engine.manual(ManualRequest(UUID.randomUUID(), 1, 2))
+        val a = engine.claim()!!
+        engine.append(a, mapper.readTree("""{"index":0,"athleteId":"1","text":"A save"}"""))
+        engine.pause(a)
+        val next = engine.manual(ManualRequest(UUID.randomUUID(), 1, 2))
+        assertThat(engine.stop(run.id).pausedDay).isNull()
+        assertThat(jobs().claim()!!.run.id).isEqualTo(next.id)
+    }
+
+    @Test
     fun allEmptyBatchCanRetryFromBeginning() {
         val engine = jobs()
         val run = engine.manual(ManualRequest(UUID.randomUUID(), 1, 2))

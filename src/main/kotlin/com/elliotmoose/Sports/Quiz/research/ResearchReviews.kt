@@ -127,8 +127,8 @@ class ResearchReviews(private val repo: ResearchRepository, private val config: 
         }.results[index]
 
     fun submit(id: String, reviewer: String) = update(id, reviewer) { run, sheet ->
-        if (run.status != RunStatus.COMPLETED || run.candidates.isEmpty())
-            throw ResearchError(HttpStatus.CONFLICT, "Only completed batches can be submitted.")
+        if (run.status !in setOf(RunStatus.COMPLETED, RunStatus.STOPPED) || run.candidates.isEmpty())
+            throw ResearchError(HttpStatus.CONFLICT, "Finish or stop the batch before submitting your review.")
         sheet.copy(submitted = true)
     }
 

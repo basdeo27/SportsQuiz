@@ -33,9 +33,14 @@ test("run history displays checkpoint progress and only valid actions", () => {
   for (const state of ["QUEUED", "RUNNING"]) assert.match(row(state), />Cancel</);
   for (const state of ["CANCELLED", "FAILED"]) {
     assert.match(row(state), />Retry</);
-    assert.doesNotMatch(row(state, 3), /button/);
+    assert.doesNotMatch(row(state, 3), />Retry</);
   }
-  assert.doesNotMatch(row("COMPLETED"), /button/);
+  for (const state of ["QUEUED", "RUNNING", "CANCELLED", "FAILED"])
+    assert.match(row(state, 3), />Stop and review</);
+  for (const state of ["STOPPED", "COMPLETED"]) {
+    assert.doesNotMatch(row(state), /button/);
+    assert.match(row(state), /Review hints/);
+  }
 });
 
 test("completed and partial batches link to their saved hints", () => {
@@ -46,7 +51,7 @@ test("completed and partial batches link to their saved hints", () => {
     candidatesGenerated: 0, candidatesExpected: 8, subjectsCompleted: 0, subjectsRequested: 1,
     status: "QUEUED", attempts: 0
   }] }));
-  assert.doesNotMatch(empty, /Review hints/);
+  assert.doesNotMatch(empty, /Review hints|Stop and review/);
 });
 
 test("hints render before votes load and only link to HTTPS sources", () => {

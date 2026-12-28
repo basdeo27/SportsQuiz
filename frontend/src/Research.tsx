@@ -13,7 +13,7 @@ type ReviewStatus = keyof typeof reviewLabels;
 type Run = {
   reviewStatus?: ReviewStatus;
   id: string; createdAt: number; format: Format; attempts: number; error?: string;
-  status: "QUEUED" | "RUNNING" | "COMPLETED" | "CANCELLED" | "FAILED";
+  status: "QUEUED" | "RUNNING" | "COMPLETED" | "CANCELLED" | "FAILED" | "STOPPED";
   candidatesGenerated: number; candidatesExpected: number; subjectsCompleted: number; subjectsRequested: number;
 };
 const formatName = (f: Format) => (f.topic === "all" ? "All leagues" : f.topic.toUpperCase()) + " · " + (f.contentType === "athlete_hint"
@@ -184,7 +184,7 @@ function Management({ root, format, live }: { root: string; format: Format; live
       <label className="review-filter"><input type="checkbox" checked={pendingOnly}
         onChange={e => setPendingOnly(e.target.checked)} /> Awaiting my review</label>
       {pollError && <p role="alert">{pollError}</p>}
-      {runs ? <RunList runs={runs} action={action} busy={busy} pendingOnly={pendingOnly} /> : !pollError && <p>Loading runs…</p>}
+      {runs ? <RunList root={root} runs={runs} action={action} busy={busy} pendingOnly={pendingOnly} /> : !pollError && <p>Loading runs…</p>}
     </section>
   </>;
 }
@@ -257,7 +257,33 @@ export function BatchForm({ settings, hints, busy, schedule = false, submit }: {
   </section>;
 }
 
-export function RunList({ runs, action, busy, pendingOnly }: { pendingOnly?: boolean; runs: Run[]; action: (run: Run) => void; busy: boolean }) {
+const readyForReview = (status: Run["status"]) => status === "COMPLETED" || status === "STOPPED";
+
+function StopAndReview({ root, id, disabled }: { root: string; id: string; disabled: boolean }) {
+  const [pending, setPending] = useState(false);
+  const [error, setError] = useState("");
+  async function stop() {
+    if (pending || !window.confirm("End this run permanently and review all saved hints? Draft votes will be kept. A request already underway may still be billed. Other runs and schedules are unchanged.")) return;
+    setPending(true);
+    setError("");
+    try {
+      await request<Run>(root + "/runs/" + encodeURIComponent(id) + "/stop", { method: "POST" });
+      // Reload the final checkpoint, including any hints saved since the last poll.
+      location.assign("/admin?tab=research&review=" + encodeURIComponent(id));
+    } catch (e) {
+      setError(message(e));
+      setPending(false);
+    }
+  }
+  return <>
+    <button className="research-start" disabled={disabled || pending} onClick={stop}>
+      {pending ? "Stopping…" : "Stop and review"}
+    </button>
+    {error && <p role="alert">{error}</p>}
+  </>;
+}
+
+export function RunList({ root, runs, action, busy, pendingOnly }: { root: string; pendingOnly?: boolean; runs: Run[]; action: (run: Run) => void; busy: boolean }) {
   if (pendingOnly) {
     runs = runs.filter(r => r.format.contentType === "athlete_hint" && r.candidatesGenerated > 0 && r.reviewStatus !== "REVIEWED");
     if (!runs.length) return <p>No batches awaiting your review.</p>;
@@ -281,6 +307,8 @@ export function RunList({ runs, action, busy, pendingOnly }: { pendingOnly?: boo
       <div className="run-actions">
         {run.candidatesGenerated > 0 && run.format.contentType === "athlete_hint" &&
           <a href={`/admin?tab=research&review=${encodeURIComponent(run.id)}`}>{run.reviewStatus === "REVIEWED" ? "View review" : "Review hints"}</a>}
+        {run.format.contentType === "athlete_hint" && run.candidatesGenerated > 0 && !readyForReview(run.status) &&
+          <StopAndReview root={root} id={run.id} disabled={busy} />}
         {(active(run) || retry) && <button disabled={busy} onClick={() => action(run)}>{retry ? "Retry" : "Cancel"}</button>}</div>
     </article>;
   })}</>;
@@ -359,7 +387,7 @@ function ReviewRun({ root, id }: { root: string; id: string }) {
       let selected = id;
       if (id === "latest") {
         const runs = await request<Run[]>(root + "/runs", options);
-        const latest = runs.filter(r => r.status === "COMPLETED" && r.candidatesGenerated > 0 &&
+        const latest = runs.filter(r => readyForReview(r.status) && r.candidatesGenerated > 0 &&
           r.format.contentType === "athlete_hint").sort((a, b) => b.createdAt - a.createdAt)[0];
         if (!latest) throw new Error("No completed hint batches found. Check run history for partial results.");
         selected = latest.id;
@@ -401,7 +429,9 @@ function ReviewRun({ root, id }: { root: string; id: string }) {
     finally { setSaving(false); }
   }
 
-  const players = batch?.subjects ?? [];
+  const players = batch?.status === "STOPPED"
+    ? batch.subjects.filter(p => batch.candidates.some(h => h.athleteId === p.id))
+    : batch?.subjects ?? [];
   const current = players[player];
   const hints = batch?.candidates.filter(h => h.athleteId === current?.id) ?? [];
   const plan = batch?.plans?.[current?.id] ?? {};
@@ -425,6 +455,7 @@ function ReviewRun({ root, id }: { root: string; id: string }) {
           <div><button disabled={!player} onClick={() => setPlayer(player - 1)}>← Previous</button>
             <button disabled={player === players.length - 1} onClick={() => setPlayer(player + 1)}>Next player →</button></div>
         </div>
+        {batch.status === "STOPPED" && <p>Stopped early · Reviewing {batch.candidates.length} saved hints. This run will not resume.</p>}
         <button type="button" onClick={() => downloadResearch(batch)}>Download batch as Markdown</button>
         {batch.shortfalls && Object.keys(batch.shortfalls).length > 0 &&
           <p>Fewer sourced hints than requested for {batch.subjects.filter(p => batch.shortfalls?.[p.id])
@@ -447,11 +478,12 @@ function ReviewRun({ root, id }: { root: string; id: string }) {
       <section className="review-submit">
         <div className="ops-title">
           <h2>Entire batch · {reviewLabels[sheet.status]}</h2>
-          <button className="research-start" disabled={saving || !!saveError || batch.status !== "COMPLETED"}
+          {!readyForReview(batch.status) && <StopAndReview root={root} id={batch.id} disabled={saving} />}
+          <button className="research-start" disabled={saving || !!saveError || !readyForReview(batch.status)}
             onClick={() => save()}>{submitted ? "Reopen review" : "Submit review"}</button>
         </div>
         <p role="status">{saving ? "Saving…" : submitted ? "Review submitted. Nothing has been published." :
-          batch.status !== "COMPLETED" ? "You can save drafts now. Once the run completes, refresh this page to submit." :
+          !readyForReview(batch.status) ? "Votes save as drafts. Stop and review to submit the saved hints now, or refresh after the run finishes." :
           `${sheet.results.length - unanswered} of ${sheet.results.length} hints rated across all players. Submitting rejects the remaining ${unanswered}.`}</p>
         {saveError && <p role="alert">{saveError} <button onClick={() => location.reload()}>Reload</button></p>}
       </section>

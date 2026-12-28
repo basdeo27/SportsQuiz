@@ -132,6 +132,16 @@ class ResearchJobs(
         }
     }
 
+    // Finalize exactly the saved checkpoint and invalidate the worker in the same transaction.
+    fun stop(id: String) = update { c ->
+        val run = get(id)
+        if (run.format.contentType != "athlete_hint" || run.candidates.isEmpty())
+            throw ResearchError(CONFLICT, "No saved athlete hints to review. Cancel this run instead.")
+        if (run.status == RunStatus.STOPPED || run.status == RunStatus.COMPLETED) return@update Change(run)
+        val stopped = run.copy(status = RunStatus.STOPPED, pausedDay = null, error = null)
+        Change(stopped, c.remove(id), stopped)
+    }
+
     fun retry(id: String) = update { c ->
         val run = get(id)
         if (run.status !in setOf(RunStatus.FAILED, RunStatus.CANCELLED) || run.attempts >= 3)

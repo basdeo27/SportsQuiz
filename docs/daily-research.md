@@ -80,13 +80,13 @@ from the session. The client sends only a vote.
 | Method and path under /v0/admin/research | Result |
 |---|---|
 | GET /runs/{id}/review | Current admin’s batch status and per-candidate results |
-| POST /runs/{id}/review/submit | Submit one completed batch for the authenticated admin |
+| POST /runs/{id}/review/submit | Submit one completed or stopped batch for the authenticated admin |
 | POST /runs/{id}/review/reopen | Withdraw this admin’s submission and restore explicit draft choices |
 | GET /runs/{id}/candidates/{index}/review | Counts, current admin’s vote, policy and approval status |
 | PUT /runs/{id}/candidates/{index}/review | Send `{"vote":"UP"}` or `{"vote":"DOWN"}` and receive the updated result |
 
 Indices start at zero. Votes are private drafts until **Submit review**.
-Submitting requires a completed run. Every omitted candidate counts as a
+Submitting requires a completed or stopped run with saved hints. Every omitted candidate counts as a
 downvote from that reviewer. Only submitted reviewers enter the denominator.
 Repeating submission has no effect. Submitted choices are locked until
 **Reopen review**, which withdraws that admin’s votes immediately and restores
@@ -326,6 +326,10 @@ credentials or measure spend. Paid actions prompt for confirmation.
 - **Run history** lists all formats. It refreshes every five seconds during
   active jobs and every 30 seconds otherwise. Cancel keeps saved candidates.
   Retry resumes incomplete work until three attempts have been used.
+- **Stop and review** permanently ends a running, budget-paused, failed or
+  cancelled batch with saved hints. It keeps draft votes and opens the saved
+  hints for submission. A request already authorized may still incur a charge.
+  Other jobs and future scheduled runs are unaffected.
   The control record stores recent summaries alongside job updates. Older
   records without a summary fall back to loading the corresponding run.
 
@@ -336,7 +340,7 @@ and check that history reaches two saved candidates and one completed athlete.
 
 In **Admin → Research → Run history**, select **Review hints** on a batch
 with saved candidates. The shortcut `/admin?tab=research&review=latest`
-opens the newest completed athlete batch in recent history. Links from run
+opens the newest completed or stopped athlete batch in recent history. Links from run
 history keep the specific run ID. Partial batches show the hints saved at
 the time you opened the page. Reload to pick up later results.
 
@@ -376,6 +380,7 @@ curl -fsS -H "$auth" "$base/runs/manual-$request_id"
 | GET /runs | Last 100 enqueued or retried runs with counts |
 | GET /runs/{id} | Settings snapshot, subjects, status, attempts and saved candidates |
 | POST /runs/{id}/cancel | Cancel queued or running work. Finished runs stay unchanged. |
+| POST /runs/{id}/stop | Finalize saved athlete hints for review. This run cannot resume. |
 | POST /runs/{id}/retry | Requeue failed or cancelled work with remaining attempts. |
 
 Example full settings body with the timer enabled:

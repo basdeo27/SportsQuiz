@@ -115,6 +115,9 @@ class ResearchController(
     @PostMapping("/runs/{id}/cancel")
     fun cancel(@PathVariable id: String) = summary(jobs.cancel(id))
 
+    @PostMapping("/runs/{id}/stop")
+    fun stop(@PathVariable id: String) = summary(jobs.stop(id))
+
     @PostMapping("/runs/{id}/retry")
     fun retry(@PathVariable id: String) = summary(jobs.retry(id))
 }

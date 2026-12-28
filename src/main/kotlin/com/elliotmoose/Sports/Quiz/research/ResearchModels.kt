@@ -49,7 +49,7 @@ data class ManualRequest(
     val athleteId: String? = null
 )
 data class ResearchSubject(val id: String, val name: String)
-enum class RunStatus { QUEUED, RUNNING, FAILED, CANCELLED, COMPLETED }
+enum class RunStatus { QUEUED, RUNNING, FAILED, CANCELLED, COMPLETED, STOPPED }
 
 // Defaults also describe records created before the format was persisted.
 data class ResearchFormat(
