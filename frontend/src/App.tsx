@@ -425,6 +425,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
+    if (!import.meta.env.DEV) return;
     apiFetch(`${API_BASE_URL}/daily/dates`)
       .then((r) => r.ok ? r.json() : [])
       .then((dates: string[]) => {
@@ -1224,7 +1225,7 @@ export default function App() {
             )}
             {authNotice && <p className="message success">{authNotice}</p>}
             {error && <p className="message error" role="alert">{error}</p>}
-            {devDailyDates.length > 0 && (
+            {import.meta.env.DEV && devDailyDates.length > 0 && (
               <div className="dev-daily">
                 <span className="dev-daily__label">Practice</span>
                 <select
