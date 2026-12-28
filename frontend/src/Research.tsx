@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState } from "react";
+import { CostReport, type Metrics } from "./features/research/CostReport";
+import { categories, usd } from "./features/research/labels";
 import { apiFetch } from "./api";
 
 type Format = { contentType: string; topic: string; schemaVersion: number };
 type Budget = { limitMicros: number; usedMicros: number; holdMicros: number; unsettled: boolean };
-const usd = (micros: number) => "$" + (micros / 1_000_000).toFixed(2);
-type Counts = { subjectCount: number; candidatesPerSubject: number };
+type Plan = Record<string, number>;
+type Counts = { categories?: Plan; missingOnly?: boolean; athleteId?: string; subjectCount: number; candidatesPerSubject: number };
 type Settings = Counts & { enabled: boolean; time: string; zone: string };
 const reviewLabels = { PENDING: "Pending review", IN_PROGRESS: "In progress", REVIEWED: "Reviewed" };
 type ReviewStatus = keyof typeof reviewLabels;
@@ -64,6 +66,7 @@ function ResearchHome({ root }: { root: string }) {
         </select>
       </div>}
     </div>
+    {config && <ResearchAnalytics root={root} />}
     {config?.formats[index] ? <Management key={index} root={root} format={config.formats[index]} live={config.live} /> :
       <section role="status">{error || (config ? "No formats registered." : "Loading research…")} <a href="/">Back to quiz</a></section>}
   </>;
@@ -133,9 +136,9 @@ function Management({ root, format, live }: { root: string; format: Format; live
     finally { setBusy(false); }
   }
 
-  function start({ subjectCount, candidatesPerSubject }: Counts) {
-    const counts = { subjectCount, candidatesPerSubject };
-    if (live && !window.confirm("Start paid AI research for this batch?")) return;
+  function start({ subjectCount, candidatesPerSubject, categories, missingOnly, athleteId }: Counts) {
+    const counts = { subjectCount, candidatesPerSubject, categories, missingOnly, athleteId };
+    if (live && !window.confirm("Start paid research? The batch can spend from future daily budgets until complete or cancelled.")) return;
     const key = JSON.stringify(counts);
     if (pending.current?.key !== key) pending.current = { key, requestId: crypto.randomUUID() };
     void change(root + "/runs", "Manual run submitted.", { ...counts, format, requestId: pending.current.requestId });
@@ -157,9 +160,11 @@ function Management({ root, format, live }: { root: string; format: Format; live
         <p>Each paid request needs {usd(budget.holdMicros)} available. Unused funds are released when usage is confirmed.</p>
         {budget.unsettled && <p>Waiting for usage data. Unconfirmed charges stay reserved for today.</p>}
         {!budget.unsettled && budget.limitMicros - budget.usedMicros < budget.holdMicros &&
-          <p role="status">Insufficient budget for another request today. Retry after midnight.</p>}
+          <p role="status">Insufficient budget for another request today. Queued work resumes automatically after midnight.</p>}
       </> : <p>Budget data unavailable. The server still checks each request.</p>}
     </section>}
+    {hints && <p>Each dossier can use multiple searches. Work pauses at the daily budget and continues after midnight Toronto time. Review sources and media before use.</p>}
+    {hints && <Library root={root} format={format} start={start} busy={busy} />}
     {hints && <p>All-stars first. Other players unlock once every all-star across all five leagues has five approved hints.
       Batches may be smaller when fewer players qualify.
       {format.topic === "all" && " The athlete count is shared across NHL, NBA, MLB, NFL and EPL."}</p>}
@@ -170,7 +175,7 @@ function Management({ root, format, live }: { root: string; format: Format; live
         if (live && value.enabled && !window.confirm("Enable daily paid research? A run may start immediately if today's time has passed.")) return;
         void change(settingsUrl, "Schedule saved.", value, true);
       }} />
-      <BatchForm key={settings.subjectCount + "-" + settings.candidatesPerSubject} settings={settings}
+      <BatchForm key={JSON.stringify(settings)} settings={settings}
         hints={hints} busy={busy} submit={start} />
     </div> : !failure && <p>Loading settings…</p>}
     <section id="history" className="research-history">
@@ -192,14 +197,21 @@ export function BatchForm({ settings, hints, busy, schedule = false, submit }: {
   const [enabled, setEnabled] = useState(settings.enabled);
   const [time, setTime] = useState(settings.time);
   const [zone, setZone] = useState(settings.zone);
-  const count = Number(subjects) * Number(width);
+  const initial = settings.categories ?? standard;
+  const [preset, setPreset] = useState(planName(initial));
+  const [plan, setPlan] = useState<Plan>(initial);
+  const [missingOnly, setMissingOnly] = useState(settings.missingOnly ?? true);
+  const total = hints ? Object.values(plan).reduce((sum, n) => sum + n, 0) : Number(width);
+  const count = Number(subjects) * total;
+  const limit = hints ? Math.min(50, Math.floor(500 / Math.max(total, 1))) : 50;
   return <section>
     <div className="ops-title"><h2>{schedule ? "Daily schedule" : "Run now"}</h2>
       {schedule && <small>{settings.enabled ? "Enabled" : "Disabled"}</small>}
     </div>
     <form className="research-form" onSubmit={e => {
       e.preventDefault();
-      submit({ enabled, time, zone: zone.trim(), subjectCount: Number(subjects), candidatesPerSubject: Number(width) });
+      submit({ enabled, time, zone: zone.trim(), subjectCount: Number(subjects), candidatesPerSubject: total,
+        ...(hints && { categories: plan, missingOnly }) });
     }}>
       {schedule ? <>
         <label className="research-check"><input type="checkbox" checked={enabled}
@@ -212,14 +224,34 @@ export function BatchForm({ settings, hints, busy, schedule = false, submit }: {
         </div>
       </> : <p>Queue an extra batch using these quantities. Your daily schedule stays unchanged.</p>}
       <div className="research-fields">
-        <label>{hints ? "Athletes" : "Subjects"}<input required type="number" min="1" max="50"
+        <label>{hints ? "Athletes" : "Subjects"}<input required type="number" min="1" max={limit}
           value={subjects} onChange={e => setSubjects(e.target.value)} /></label>
-        <label>{hints ? "Hints per athlete" : "Candidates per subject"}<input required type="number" min="1" max="10"
-          value={width} onChange={e => setWidth(e.target.value)} /></label>
+        {hints ? <label>Research preset<select value={preset} onChange={e => {
+          setPreset(e.target.value);
+          if (e.target.value !== "Custom") setPlan(e.target.value === "Quick" ? quick : standard);
+        }}>
+          <option value="Standard">Standard · 31</option><option value="Quick">Quick · 11</option>
+          <option>Custom</option>
+        </select></label> : <label>Candidates per subject<input required type="number" min="1" max="10"
+          value={width} onChange={e => setWidth(e.target.value)} /></label>}
       </div>
+      {hints && <>
+        {schedule && !settings.categories && settings.enabled &&
+          <p>Active schedule uses {settings.candidatesPerSubject} legacy hints per athlete until you save a preset.</p>}
+        <details className="research-group" key={preset} open={preset === "Custom"}>
+          <summary>{total} options per athlete · Category breakdown</summary>
+          <div className="research-fields">{Object.entries(categories).map(([key, title]) =>
+            <label key={key}>{title}<input type="number" min="0" max="5" required disabled={preset !== "Custom"}
+              value={plan[key] ?? 0} onChange={e => setPlan({ ...plan, [key]: Number(e.target.value) })} /></label>)}</div>
+        </details>
+        <label className="research-check"><input type="checkbox" checked={missingOnly}
+          onChange={e => setMissingOnly(e.target.checked)} />Only fill gaps in approved categories</label>
+        <p>Approved options count toward each target when enabled. Maximum {limit} athletes at these quantities.</p>
+        {(!total || count > 500) && <p role="alert">Choose at least one option and at most 500 per batch.</p>}
+      </>}
       <div className="ops-title">
         <small>{hints && "Up to "}{count} {hints ? "hints" : "candidates"} {schedule ? "per day" : "in this batch"}</small>
-        <button className={schedule ? "" : "research-start"} disabled={busy}>{schedule ? "Save schedule" : "Queue run"}</button>
+        <button className={schedule ? "" : "research-start"} disabled={busy || !total || count > 500}>{schedule ? "Save schedule" : "Queue run"}</button>
       </div>
     </form>
   </section>;
@@ -241,6 +273,8 @@ export function RunList({ runs, action, busy, pendingOnly }: { pendingOnly?: boo
       </div>
       <div><span>{run.candidatesGenerated} / {run.candidatesExpected} candidates</span>
         <progress aria-label="Candidates saved" max={run.candidatesExpected} value={run.candidatesGenerated} />
+        {run.status === "COMPLETED" && run.candidatesGenerated < run.candidatesExpected &&
+          <p>Partial coverage · {run.candidatesExpected - run.candidatesGenerated} unsupported hints omitted</p>}
         <p>{run.subjectsCompleted} / {run.subjectsRequested} {run.format.contentType === "athlete_hint" ? "athletes" : "subjects"} complete</p>
       </div>
       <small data-status={run.status}>{run.status}</small>
@@ -252,11 +286,57 @@ export function RunList({ runs, action, busy, pendingOnly }: { pendingOnly?: boo
   })}</>;
 }
 
-type Hint = { index: number; athleteId: string; text: string; source?: string };
+export const quick: Plan = Object.fromEntries(Object.keys(categories).map(k => [k, 1]));
+export const standard: Plan = { ...quick, quote_about: 5, quote_by: 5, moment: 5, image: 5, story: 5 };
+function planName(plan: Plan) {
+  const matches = (target: Plan) => Object.keys(categories).every(k => plan[k] === target[k]);
+  return matches(standard) ? "Standard" : matches(quick) ? "Quick" : "Custom";
+}
+const media: Record<string, string> = { image: "Image needed", social: "Recreation needed", moment: "Audio needed" };
+type Hint = { difficulty?: string; index: number; athleteId: string; text: string; source?: string; category?: keyof typeof categories; note?: string };
 type Batch = Pick<Run, "id" | "createdAt" | "format" | "status"> & {
   subjects: { id: string; name: string }[];
   candidates: Hint[];
+  plans?: Record<string, Plan>;
+  shortfalls?: Record<string, number>;
 };
+function markdownText(value: string) {
+  return value.replace(/\s+/g, " ").replace(/[\\`*_\[\]<>]/g, "\\$&");
+}
+
+export function researchMarkdown(batch: Batch) {
+  const lines = ["# Athlete quiz hint ideas", "", "Research drafts for editorial review. Check sources and media rights before use.", ""];
+  batch.subjects.forEach((player, i) => {
+    const hints = batch.candidates.filter(h => h.athleteId === player.id);
+    lines.push(`## ${String(i + 1).padStart(2, "0")}. ${markdownText(player.name)} — ${markdownText(player.id)}`, "");
+    const groups = [...Object.entries(categories), ["legacy", "Earlier hints"]];
+    groups.forEach(([key, title], j) => {
+      const options = hints.filter(h => (h.category ?? "legacy") === key);
+      if (!options.length && key === "legacy") return;
+      lines.push(`### ${j + 1}. ${title}`, "");
+      if (!options.length) lines.push("_No sourced option saved._", "");
+      for (const h of options) {
+        lines.push(`- **[Hint: _]** ${markdownText(h.text)}`);
+        if (h.difficulty) lines.push("  - Difficulty · " + h.difficulty);
+        if (h.category && media[h.category]) lines.push("  - Asset · " + media[h.category]);
+        if (h.note) lines.push(`  - **Editor note:** ${markdownText(h.note)}`);
+        if (h.source?.startsWith("https://")) lines.push(`  - [Source](<${h.source.replace(/</g, "%3C").replace(/>/g, "%3E")}>)`);
+        lines.push("");
+      }
+    });
+  });
+  return lines.join("\n");
+}
+
+function downloadResearch(batch: Batch) {
+  const href = URL.createObjectURL(new Blob([researchMarkdown(batch)], { type: "text/markdown;charset=utf-8" }));
+  const link = document.createElement("a");
+  link.href = href;
+  link.download = `athlete-hint-ideas-${batch.id}.md`;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(href), 1000);
+}
+
 type Vote = "UP" | "DOWN";
 type Review = {
   myVote: Vote | null; up: number; down: number; approved: boolean;
@@ -321,9 +401,14 @@ function ReviewRun({ root, id }: { root: string; id: string }) {
     finally { setSaving(false); }
   }
 
-  const players = batch?.subjects.filter(s => batch.candidates.some(h => h.athleteId === s.id)) ?? [];
+  const players = batch?.subjects ?? [];
   const current = players[player];
   const hints = batch?.candidates.filter(h => h.athleteId === current?.id) ?? [];
+  const plan = batch?.plans?.[current?.id] ?? {};
+  const groups = [...Object.entries(categories), ["legacy", "Earlier hints"]].map(([key, title]) => ({
+    key, title, options: hints.filter(h => (h.category ?? "legacy") === key)
+  })).filter(g => g.options.length || plan[g.key]);
+  const reviewed = groups.filter(g => g.options.length && g.options.every(h => sheet?.results[h.index]?.myVote)).length;
   return <>
     <div className="ops-title"><h1>Review hints</h1><a href="/admin?tab=research#history">Back to run history</a></div>
     {error ? <p role="alert">{error}</p> : batch && current && sheet ? <>
@@ -340,6 +425,10 @@ function ReviewRun({ root, id }: { root: string; id: string }) {
           <div><button disabled={!player} onClick={() => setPlayer(player - 1)}>← Previous</button>
             <button disabled={player === players.length - 1} onClick={() => setPlayer(player + 1)}>Next player →</button></div>
         </div>
+        <button type="button" onClick={() => downloadResearch(batch)}>Download batch as Markdown</button>
+        {batch.shortfalls && Object.keys(batch.shortfalls).length > 0 &&
+          <p>Fewer sourced hints than requested for {batch.subjects.filter(p => batch.shortfalls?.[p.id])
+            .map(p => p.name + " (" + batch.shortfalls?.[p.id] + " missing)").join(", ")}.</p>}
         {hints.some(h => h.text.startsWith("Mock candidate ")) &&
           <p className="mock">Mock batch · These placeholders let you test voting. No live research was used for them.</p>}
       </section>
@@ -347,8 +436,13 @@ function ReviewRun({ root, id }: { root: string; id: string }) {
         <h2>{current.name} · {hints.length} {hints.length === 1 ? "hint" : "hints"}</h2>
         <p>{submitted ? "Your submitted votes count toward approval. Reopen the batch to make changes." :
           "Votes save as drafts. Only submitted reviews count toward approval."}</p>
-        {hints.map(hint => <HintReview key={hint.index} hint={hint} review={sheet.results[hint.index]}
-          saving={saving} submitted={submitted} vote={choice => save(hint.index, choice)} />)}
+        <p>{reviewed} / {groups.length} categories reviewed · {hints.length} / {Object.values(plan).reduce((a,b) => a+b,0) || hints.length} options saved</p>
+        {groups.map(({key, title, options}) => <details className="research-group" key={current.id + key}>
+          <summary>{title} · {options.length} / {plan[key] ?? options.length} available · {options.filter(h => sheet.results[h.index]?.approved).length} approved · {options.filter(h => sheet.results[h.index]?.myVote).length} rated</summary>
+          {!options.length && <p>No sourced options saved yet.</p>}
+          {options.map(hint => <HintReview key={hint.index} hint={hint} review={sheet.results[hint.index]}
+            saving={saving} submitted={submitted} vote={choice => save(hint.index, choice)} />)}
+        </details>)}
       </section>
       <section className="review-submit">
         <div className="ops-title">
@@ -369,7 +463,9 @@ export function HintReview({ hint, review, saving, vote, submitted }: {
   hint: Hint; review: Review; saving: boolean; submitted: boolean; vote: (choice: Vote) => void;
 }) {
   return <article className="review-hint">
+    {hint.category && <small>{[categories[hint.category], hint.difficulty, media[hint.category]].filter(Boolean).join(" · ")}</small>}
     <p>{hint.text}</p>
+    {hint.note && <p><b>Editor note</b> · {hint.note}</p>}
     {hint.source?.startsWith("https://") && <a href={hint.source} target="_blank" rel="noopener noreferrer">View source ↗</a>}
     {review && <VoteControls review={review} saving={saving} vote={vote} submitted={submitted} />}
   </article>;
@@ -389,4 +485,124 @@ export function VoteControls({ review, saving, vote, submitted }: { submitted?: 
       {!review.myVote ? " · Awaiting your vote" : !submitted && " · Draft saved"}
     </p>
   </div>;
+}
+
+type Approved = { key: string; name: string; runId: string; hint: Hint };
+const optionId = (item: Approved) => item.runId + "/" + item.hint.index;
+
+function Library({ root, format, start, busy }: {
+  root: string; format: Format; start: (counts: Counts) => void; busy: boolean;
+}) {
+  const [items, setItems] = useState<Approved[]>();
+  const [selected, select] = useState("");
+  const [error, setError] = useState("");
+  const [loading, setLoading] = useState(false);
+  async function load() {
+    setLoading(true);
+    setError("");
+    try {
+      const all = await request<Approved[]>(root + "/library");
+      setItems(all.filter(a => format.topic === "all" || a.key.startsWith(format.topic + ":")));
+    } catch (e) { setError(message(e)); }
+    finally { setLoading(false); }
+  }
+  const players = Array.from(new Map(items?.map(a => [a.key, a.name]))).sort((a,b) => a[1].localeCompare(b[1]));
+  const key = players.find(([k]) => k === selected)?.[0] ?? players[0]?.[0];
+  const options = items?.filter(item => item.key === key) ?? [];
+  return <section className="research-library">
+    <div className="ops-title"><h2>Approved library</h2>
+      <button disabled={loading} onClick={load}>{loading ? "Loading…" : items ? "Refresh library" : "Browse approved hints"}</button>
+    </div>
+    {error && <p role="alert">{error}</p>}
+    {!items ? <p>Build a five-hint draft from approved options across batches.</p> :
+      !options.length ? <p>No approved hints in this selection yet.</p> : <>
+      <label>Athlete <select value={key} onChange={e => select(e.target.value)}>
+        {players.map(([id, name]) => <option value={id} key={id}>{name} · {id.split(":")[0].toUpperCase()}</option>)}
+      </select></label>
+      <Builder key={key} options={options} busy={busy} fill={() => start({
+        athleteId: format.topic === "all" ? key : key.slice(key.indexOf(":") + 1),
+        categories: standard, subjectCount: 1, candidatesPerSubject: 31, missingOnly: true
+      })} />
+    </>}
+  </section>;
+}
+
+export function Builder({ options, busy, fill }: { options: Approved[]; busy: boolean; fill: () => void }) {
+  const [chosen, setChosen] = useState<string[]>([]);
+  const draft = chosen.map(id => options.find(o => optionId(o) === id)).filter((x): x is Approved => !!x);
+  const ids = draft.map(optionId);
+  const missing = Object.entries(standard).reduce((n, [key, count]) =>
+    n + Math.max(0, count - options.filter(o => o.hint.category === key).length), 0);
+  function move(i: number, delta: number) {
+    const next = ids.slice();
+    [next[i], next[i + delta]] = [ids[i + delta], ids[i]];
+    setChosen(next);
+  }
+  function download() {
+    const content = { athlete: options[0].key, name: options[0].name, status: "Editorial draft",
+      selections: draft.map(({ runId, hint }, i) => ({ position: i + 1, runId, hint })) };
+    const href = URL.createObjectURL(new Blob([JSON.stringify(content, null, 2)], { type: "application/json" }));
+    const link = document.createElement("a");
+    link.href = href;
+    link.download = "quiz-draft-" + content.athlete.replace(":", "-") + ".json";
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(href), 1000);
+  }
+  return <>
+    <div className="ops-title"><p>{options.length} approved · {missing} gaps against Standard</p>
+      {missing > 0 && <button disabled={busy} onClick={fill}>Research missing options</button>}</div>
+    <h3>Quiz builder · {draft.length}/5</h3>
+    <p>Order from hardest to easiest. Download before switching athletes or leaving. Drafts include private notes and do not publish a quiz.</p>
+    <ol>{draft.map((item, i) => <li key={optionId(item)}>
+      <p>{item.hint.text}</p>
+      <button disabled={!i} onClick={() => move(i, -1)}>Earlier</button>
+      <button disabled={i === draft.length - 1} onClick={() => move(i, 1)}>Later</button>
+      <button onClick={() => setChosen(ids.filter(id => id !== optionId(item)))}>Remove</button>
+    </li>)}</ol>
+    <button className="research-start" disabled={draft.length !== 5} onClick={download}>Download editorial draft</button>
+    {[...Object.entries(categories), ["legacy", "Earlier hints"]].map(([key, title]) => {
+      const group = options.filter(o => (o.hint.category ?? "legacy") === key);
+      if (!group.length && key === "legacy") return null;
+      return <details className="research-group" key={key}>
+        <summary>{title} · {group.length} approved</summary>
+        {group.map(item => <article className="review-hint" key={optionId(item)}>
+          <small>{[item.hint.difficulty, media[key]].filter(Boolean).join(" · ")}</small>
+          <p>{item.hint.text}</p><p>{item.hint.note}</p>
+          {item.hint.source?.startsWith("https://") && <a href={item.hint.source} target="_blank" rel="noopener noreferrer">Source ↗ </a>}
+          <button disabled={ids.length >= 5 || ids.includes(optionId(item))}
+            onClick={() => setChosen([...ids, optionId(item)])}>{ids.includes(optionId(item)) ? "Selected" : "Add to draft"}</button>
+        </article>)}
+      </details>;
+    })}
+  </>;
+}
+
+function ResearchAnalytics({ root }: { root: string }) {
+  const [days, setDays] = useState("30");
+  const [through, setThrough] = useState("");
+  const [rows, setRows] = useState<Metrics[]>();
+  const [error, setError] = useState("");
+  const [loading, setLoading] = useState(false);
+  async function load() {
+    setLoading(true);
+    setError("");
+    const params = new URLSearchParams({ days });
+    if (through) params.set("through", through);
+    try { setRows(await request<Metrics[]>(root + "/analytics?" + params)); }
+    catch (e) { setRows(undefined); setError(message(e)); }
+    finally { setLoading(false); }
+  }
+  return <section className="research-costs">
+    <div className="ops-title"><h2>Research performance</h2><small>All leagues · Paid runs</small></div>
+    <form className="research-tools" onSubmit={e => { e.preventDefault(); void load(); }}>
+      <label>Period <select value={days} disabled={loading} onChange={e => { setDays(e.target.value); setRows(undefined); }}>
+        {[7, 30, 90].map(n => <option key={n} value={n}>{n} days</option>)}
+      </select></label>
+      <label>Ending <input type="date" disabled={loading} value={through}
+        onChange={e => { setThrough(e.target.value); setRows(undefined); }} /> {through ? "" : "Today"}</label>
+      <button disabled={loading}>{loading ? "Loading…" : rows ? "Refresh report" : "View report"}</button>
+    </form>
+    {error && <p role="alert">{error}</p>}
+    {rows && <CostReport rows={rows} />}
+  </section>;
 }

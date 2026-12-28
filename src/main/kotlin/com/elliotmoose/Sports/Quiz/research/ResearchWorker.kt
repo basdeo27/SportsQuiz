@@ -66,9 +66,9 @@ class ResearchWorker(
                                 when (event.path("budget").asText()) {
                                     "reserve" -> {
                                         check(live && hold == null)
-                                        hold = jobs.reserve(a)
+                                        hold = jobs.reserve(a, event.path("model").asText())
                                         if (hold == null) {
-                                            jobs.finish(a, "Insufficient daily budget for another request. Retry after midnight Toronto time.")
+                                            jobs.pause(a)
                                             return
                                         }
                                         commands.write("approved\n")

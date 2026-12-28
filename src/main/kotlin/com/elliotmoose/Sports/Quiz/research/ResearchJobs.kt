@@ -19,7 +19,7 @@ class ResearchJobs(
     handlers: List<ResearchHandler>,
     private val reviews: ResearchReviews = ResearchReviews(repo, ResearchProperties())
 ) {
-    private data class Change<T>(val result: T, val control: ResearchControl? = null, val run: ResearchRun? = null)
+    private data class Change<T>(val result: T, val control: ResearchControl? = null, val run: ResearchRun? = null, val day: ResearchDay? = null)
 
     private fun <T> update(action: (ResearchControl) -> Change<T>): T {
         repeat(12) {
@@ -29,7 +29,7 @@ class ResearchJobs(
             // Keep history polling to one read even when candidates are large.
             val summaries = if (change.run == null) next.summaries else
                 (next.summaries + (change.run.id to change.run.summary())).filterKeys { it in next.recent }
-            if (repo.commit(next.copy(version = current.version + 1, summaries = summaries), change.run))
+            if (repo.commit(next.copy(version = current.version + 1, summaries = summaries), change.run, change.day))
                 return change.result
             Thread.sleep((5L..40L).random())
         }
@@ -70,14 +70,14 @@ class ResearchJobs(
     }
 
     private fun create(c: ResearchControl, id: String, h: ResearchHandler,
-                       settings: ResearchSettings, date: String? = null): Change<ResearchRun>? {
+                       settings: ResearchSettings, date: String? = null, target: String? = null): Change<ResearchRun>? {
         val schedule = c.schedule(h.scheduleKey)
         h.validateSettings(settings.checked())
         val indexed = reviews.indexed(c)
-        val selection = h.select(settings, schedule.cursor, indexed.approvalCounts)
+        val selection = h.plan(settings, schedule.cursor, indexed, target)
         if (selection.subjects.isEmpty()) return null
         check(selection.subjects.size <= settings.subjectCount)
-        val run = ResearchRun(id, clock.millis(), settings, selection.subjects, format = h.format)
+        val run = ResearchRun(id, clock.millis(), settings, selection.subjects, format = h.format, plans = selection.plans)
         val next = schedule.copy(cursor = selection.nextCursor, scheduledDate = date ?: schedule.scheduledDate)
         return Change(run, indexed.enqueue(run).withSchedule(h.scheduleKey, next), run)
     }
@@ -91,8 +91,10 @@ class ResearchJobs(
             Change(existing)
         } else {
             val defaults = c.schedule(h.scheduleKey).settings
+            val categories = request.categories ?: defaults.categories.takeIf { request.candidatesPerSubject == null }
             create(c, id, h, defaults.copy(subjectCount = request.subjectCount ?: defaults.subjectCount,
-                candidatesPerSubject = request.candidatesPerSubject ?: defaults.candidatesPerSubject))
+                candidatesPerSubject = request.candidatesPerSubject ?: categories?.values?.sum() ?: defaults.candidatesPerSubject,
+                categories = categories, missingOnly = request.missingOnly ?: defaults.missingOnly), target = request.athleteId)
                 ?: throw ResearchError(CONFLICT, h.emptyMessage)
         }
     }
@@ -104,7 +106,10 @@ class ResearchJobs(
             val now = clock.instant().atZone(ZoneId.of(settings.zone))
             val date = now.toLocalDate().toString()
             val id = if (h.scheduleKey == "default") "daily-$date" else "daily-${h.scheduleKey}-$date"
-            if (!settings.enabled || schedule.scheduledDate == date || now.toLocalTime() < LocalTime.parse(settings.time)
+            val outstanding = settings.categories != null && c.queue.any {
+                it.startsWith("daily-") && c.summaries[it]?.format == h.format
+            }
+            if (outstanding || !settings.enabled || schedule.scheduledDate == date || now.toLocalTime() < LocalTime.parse(settings.time)
                 || repo.run(id) != null) Change(Unit)
             else {
                 val indexed = reviews.indexed(c)
@@ -134,7 +139,9 @@ class ResearchJobs(
         val indexed = reviews.indexed(c)
         if (!handler(run.format).eligible(run, indexed.approvalCounts))
             throw ResearchError(CONFLICT, "This batch includes ineligible subjects. Queue a new batch instead.")
-        val queued = run.copy(status = RunStatus.QUEUED, error = null)
+        val queued = run.copy(status = RunStatus.QUEUED, error = null,
+            gaps = if (run.candidates.isEmpty()) emptyMap() else run.gaps,
+            shortfalls = if (run.candidates.isEmpty()) emptyMap() else run.shortfalls)
         Change(queued, indexed.enqueue(queued), queued)
     }
 
@@ -143,6 +150,7 @@ class ResearchJobs(
         val id = c.queue.firstOrNull() ?: return@update Change(null)
         if (c.lease != null && c.lease.until > now && c.lease.deadline > now) return@update Change(null)
         val run = get(id)
+        if (run.pausedDay == ResearchBudget.today(clock, c.budget).day) return@update Change(null)
         if (run.attempts >= 3) return@update Change(null, c.remove(id),
             run.copy(status = RunStatus.FAILED, error = "Lease expired after three attempts"))
         val indexed = reviews.indexed(c)
@@ -150,7 +158,7 @@ class ResearchJobs(
             return@update Change(null, indexed.remove(id), run.copy(status = RunStatus.CANCELLED,
                 error = "Eligibility changed. Queue a new batch."))
         val lease = Lease(UUID.randomUUID().toString(), now + 300_000, now + 3_600_000)
-        val active = run.copy(status = RunStatus.RUNNING, attempts = run.attempts + 1)
+        val active = run.copy(status = RunStatus.RUNNING, pausedDay = null, error = null, attempts = run.attempts + 1)
         Change(Assignment(active, lease.token), indexed.copy(lease = lease), active)
     }
 
@@ -163,45 +171,78 @@ class ResearchJobs(
         val run = get(a.run.id)
         val next = if (now >= lease.deadline) run.copy(status = RunStatus.FAILED, error = "Worker timed out")
             else change(run)
-        if (next.status == RunStatus.RUNNING) Change(true, c.copy(lease = lease.copy(until = now + 300_000)), next)
+        val day = if (next.candidates.size > run.candidates.size && c.budget?.ownerToken == a.token) {
+            check(c.budget.reservation == null)
+            checkNotNull(repo.researchDay(c.budget.day)).record(run.id, run.candidates.size)
+        } else null
+        if (next.status == RunStatus.RUNNING) Change(true, c.copy(lease = lease.copy(until = now + 300_000)), next, day)
+        else if (next.status == RunStatus.QUEUED) Change(false, c.copy(lease = null), next)
         else Change(false, c.remove(run.id), next)
+    }
+
+    fun pause(a: Assignment) = owned(a) { run ->
+        run.copy(status = RunStatus.QUEUED, attempts = run.attempts - 1,
+            pausedDay = ResearchBudget.today(clock, null).day,
+            error = "Waiting for daily budget. Resumes automatically at midnight Toronto time.")
     }
 
     fun heartbeat(a: Assignment) = owned(a) { it }
 
     fun budget() = ResearchBudget.today(clock, repo.control().budget)
 
-    fun reserve(a: Assignment): String? = update { c ->
+    fun analytics(days: Int, through: java.time.LocalDate? = null): List<ResearchMetrics> {
+        val today = java.time.LocalDate.parse(budget().day)
+        val end = through ?: today
+        validate(!end.isAfter(today), "Choose today or earlier")
+        return ResearchAnalytics(repo, reviews).report(end, days)
+    }
+
+    fun reserve(a: Assignment, model: String): String? = update { c ->
+        check(model == SONNET_46 || model == SONNET_56) { "Unpriced research model" }
         val lease = c.lease
         val now = clock.millis()
         check(lease != null && a.token == lease.token && c.queue.firstOrNull() == a.run.id &&
             now < lease.until && now < lease.deadline)
         val next = ResearchBudget.today(clock, c.budget).reserve() ?: return@update Change(null)
-        Change(next.reservation, c.copy(budget = next))
+        val log = repo.researchDay(next.day) ?: ResearchDay(next.day)
+        Change(next.reservation, c.copy(budget = next.copy(ownerToken = a.token, reservedModel = model)),
+            day = log.copy(requests = log.requests + 1, unresolved = log.unresolved + 1))
     }
 
     fun settle(id: String, usage: JsonNode) {
-        val cost = ResearchBudget.cost(usage)
-        update { c ->
+        val counts = ModelUsage.parse(usage)
+        val cost = update { c ->
             val budget = checkNotNull(c.budget)
-            Change(Unit, c.copy(budget = budget.settle(id, cost)))
+            val model = checkNotNull(budget.reservedModel)
+            val cost = counts.costMicros(model)
+            val settled = budget.settle(id, cost)
+            val log = checkNotNull(repo.researchDay(budget.day))
+            check(log.unresolved > 0)
+            Change(cost, c.copy(budget = settled),
+                day = log.copy(costMicros = log.costMicros + cost, unresolved = log.unresolved - 1,
+                    usage = log.usage + (model to ((log.usage[model] ?: ModelUsage()) + counts))))
         }
         check(cost <= REQUEST_HOLD) { "Provider usage exceeded the request allowance" }
     }
 
     fun workerInput(run: ResearchRun) = handler(run.format).workerFields(run) + mapOf(
-        "format" to run.format, "runId" to run.id, "resumeAt" to run.candidates.size
+        "format" to run.format, "runId" to run.id, "resumeAt" to run.progress
     )
 
     fun append(a: Assignment, candidate: JsonNode) = owned(a) { run ->
         val index = candidate.path("index")
-        check(index.isInt && index.intValue() == run.candidates.size && run.candidates.size < run.expected)
+        check(index.isInt && index.intValue() == run.candidates.size && run.progress < run.expected)
+        if (candidate.has("shortfall")) return@owned handler(run.format).recordGap(run, candidate)
         handler(run.format).validateCandidate(run, candidate)
         run.copy(candidates = run.candidates + listOf(candidate))
     }
 
     fun finish(a: Assignment, error: String? = null) = owned(a) { run ->
-        val failure = error ?: if (!handler(run.format).complete(run)) "Incomplete worker output" else null
+        val failure = error ?: when {
+            handler(run.format).complete(run) -> null
+            run.shortfalls.isNotEmpty() && run.candidates.isEmpty() -> "No sourced hints passed validation for any athlete."
+            else -> "Incomplete worker output"
+        }
         run.copy(status = if (failure == null) RunStatus.COMPLETED else RunStatus.FAILED, error = failure)
     }
 }

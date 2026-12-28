@@ -63,7 +63,7 @@ Both Docker builds package all Python modules in this directory.
 Each format owns independent settings, cursor and daily deduplication.
 Formats share one FIFO queue and one lease. Manual request IDs are global.
 Retries keep the original subjects, settings, format and accepted checkpoints.
-Progress assumes an ordered batch with a fixed number of candidates per subject.
+Dossier runs snapshot per-player targets. Saved candidates and recorded gaps advance progress. Votes use consecutive saved indices.
 Completing a generation run does not by itself count as editorial approval.
 
 New records use `subjects` and `candidates`. Old NHL records and requests
@@ -123,7 +123,7 @@ hint counts once toward the player’s five-hint target.
    This keeps database credentials out of the worker and centralizes ownership
    checks. Local files support development. DynamoDB coordinates replicas.
 2. The management dashboard handles defaults, manual overrides, progress,
-   cancellation and retries. Individual athlete requests and presets remain future work.
+   cancellation and retries. The library also supports targeted gap filling.
 3. Harden sourced Python research. Cache profiles,
    validate sources, check answer leaks and detect similar stories.
 4. The review interface distinguishes unanswered candidates from downvotes. Store edits, reason tags and comments.
@@ -155,20 +155,63 @@ infrastructure, taxes and future provider price changes are outside it.
 Before each call the Python process waits for Spring to reserve $3.25 in the
 versioned DynamoDB CONTROL item. This conservatively allows for a short initial
 prompt, one basic web search, a full 1M-token follow-up context and output.
-The worker reports usage before validating hints. Spring accounts in integer
-microdollars using $3 per million input tokens, $15 per million output tokens,
-$0.01 per search, and conservative cache rates. Review ResearchBudget.kt
-and the worker limits together before changing models, searches or prices.
-See [Anthropic pricing](https://platform.claude.com/docs/en/about-claude/pricing).
+The reservation includes the model ID selected by Python. Spring checks
+that it has pricing for the requested model before approving a paid call.
+Deploy both parts together. The worker reports usage before validating hints.
+
+Production retains Sonnet 4.6 and the existing conservative ledger rates of $3 per million input tokens, $15 per million output tokens, $6 per million cache writes and $1 per million cache reads.
+
+Sonnet 5.6 estimates use [Anthropic standard pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+of $2 per million input tokens, $10 per million output tokens, $0.10 per
+million cache reads and $2.50 or $4 per million cache writes (5 minutes or
+1 hour). Unspecified cache lifetimes use the higher rate. Each
+[web search](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool)
+adds $0.01. Round up to a whole microdollar once per request. Existing spend
+records keep the estimates made at settlement.
 
 Unused funds are released on a valid usage report. If a worker dies or billing
 data is missing, its reservation stays counted until midnight. When less than
 $3.25 remains, the next paid request is blocked even if some budget is unused.
-The run fails with a budget message and keeps saved candidates. Retry after
-midnight. Mock research does not consume the allowance. Rolling back to an
+The run stays at the front of the queue and resumes after Toronto midnight
+without using another retry. Cancel to stop future spending. Mock research does not consume the allowance. Rolling back to an
 older worker without these checks removes the cap, so disable research first.
 
+## Research performance
+
+In **Admin → Research → Research performance**, choose 7, 30 or 90 days.
+The optional end date defaults to today in Toronto. Use **View report** to
+load paid activity across leagues and **Download daily CSV** to save a snapshot.
+The admin API accepts `GET /v0/admin/research/analytics?days=30&through=2026-12-27`.
+
+- The budget transaction records reservations and reported costs in a durable
+  `SPEND#YYYY-MM-DD` record keyed by Toronto request day. Generated candidate
+  index ranges are saved atomically with their checkpoints. The report reads
+  these records independently of the recent run list. No pre-tracking backfill.
+- Spend is an estimate from provider usage at the configured rates. It includes
+  retries and paid calls yielding zero usable options. Missing usage is flagged
+  separately. Mock calls and temporary holds contribute no spend.
+- **Model usage** groups reported input, output, cache writes, cache reads
+  and web searches by model across the selected dates. Daily CSV includes
+  these counts across models. Check tracked requests against total requests.
+  Untracked days have blank token fields. Older spend records cannot supply
+  missing token counts.
+- **Hint categories** groups saved options by category using the original
+  run and current submitted reviews. Missing labels appear as Uncategorized.
+  Download category CSV for period totals. A single paid call can produce
+  several categories, so spend is reported for the whole period.
+- Cost per approved hint divides total reported spend by total approved options
+  across the period. Approval rate divides approved by reviewed options. Both
+  show a dash when the divisor is zero. CSV approval rates are fractions.
+- Reviewed means enough submitted responses for the current approval policy.
+  Draft votes do not count. Later reviews and reopenings change results for
+  the original request day. Compare periods with similar review coverage.
+
 ## Choosing the research provider
+
+Set the Anthropic model in [scripts/research/config.py](../scripts/research/config.py).
+Scheduled and manual research use this default. Before enabling a new
+model, add its verified rates to `ResearchBudget.kt`, update the reservation
+check in `ResearchJobs.kt` and review the request allowance. Redeploy together.
 
 Spring selects the mode for every scheduled run, manual run and retry.
 The API cannot override it. The default local profile, mixed profiles and
@@ -184,10 +227,30 @@ Missing credentials fail the run. Both Docker images default to prod, so
 set `SPRING_PROFILES_ACTIVE=local` and `QUIZ_STORAGE=local` for local containers.
 Keep production credentials and tables separate from development.
 
-Each unfinished player gets one Claude Sonnet 4.6 request with up to one
-web search per attempt. Each emitted hint links to a returned search URL.
-Editors must still verify the claim. Insufficient valid results fail the run
-and preserve earlier checkpoints. Retries can incur additional charges.
+## Dossier generation
+
+New dashboard requests default to **Standard** (31 options). **Quick** requests
+one per category (11). **Custom** accepts 0–5 per category. Each run may request
+at most 500 options. Existing schedules retain their quantities until saved.
+The live worker reads the relevant sections and league rules from the bundled
+[research guide](../src/main/resources/research/research-specification.md).
+A full Standard dossier currently takes six provider calls per player, Quick
+takes five, and each call allows one web search. Partial runs skip completed
+categories. A scheduled dossier waits for the previous scheduled run of the
+same format to leave the queue before starting another.
+
+With gap filling enabled, targets are reduced by submitted approvals for the
+same player and category across runs at queue time. Pending options and
+uncategorized legacy hints do not satisfy category targets. The library
+can request a Standard top-up for one athlete without moving the roster cursor.
+Disable gap filling for a fresh batch of alternatives.
+
+Review the clue, attribution and source before use. Media ideas are leads.
+Download the batch as Markdown to see the available options and gaps.
+
+A short or empty result records the missing count and advances to the next
+athlete. If every athlete is empty the batch fails and can retry from the
+start. Interrupted batches resume from the last checkpoint. Provider errors can still stop a batch. Retries can incur additional charges.
 The engine never publishes these hints automatically.
 
 ## Running locally
@@ -209,16 +272,16 @@ origin. Use the existing frontend apiFetch helper or an admin bearer session.
 ### Athlete pools
 
 New batches use the 2026 roster field `isAllStar`. While any all-star in
-any league has fewer than five approved candidates, only unfinished all-stars
-are eligible. Once all have five approvals, the engine selects other unfinished
-players. Each approved candidate counts once across all runs and formats for
+any league has fewer than five approved candidates, general batches select all-stars first. Once all have five approvals,
+the full pool opens. Dossier eligibility uses the requested category targets.
+Legacy batches continue to use the five-approval threshold. Each approved candidate counts once across all runs and formats for
 that league and player ID. Blank reviews and rejected candidates do not count.
 Local mock approvals count in the local research store. Keep development and
 production tables separate.
 
 A league with no eligible players skips its schedule and returns a conflict
 on manual requests. A batch can be smaller than requested. Previously saved
-hints remain reviewable. At claim time an outdated queued batch with ineligible
+hints remain reviewable. At claim time an outdated legacy batch with ineligible
 subjects is cancelled with its checkpoints intact. Retrying it requires all
 remaining subjects to qualify. An already running worker finishes its snapshot.
 
@@ -256,6 +319,10 @@ credentials or measure spend. Paid actions prompt for confirmation.
 - **Run now** queues a separate batch even with the timer off. Changing these
   quantities leaves the schedule alone. If submission fails, retry the same
   quantities in the same tab to reuse the request ID.
+- **Approved library** loads submitted approvals across batches on demand.
+  Choose an athlete, add five options to the builder and order them from
+  hardest to easiest. Download before navigating away. The JSON draft contains
+  editor notes and source links. It is unsuitable for direct publication.
 - **Run history** lists all formats. It refreshes every five seconds during
   active jobs and every 30 seconds otherwise. Cancel keeps saved candidates.
   Retry resumes incomplete work until three attempts have been used.
@@ -305,6 +372,7 @@ curl -fsS -H "$auth" "$base/runs/manual-$request_id"
 | GET /settings | Read defaults. Both settings routes accept query parameters such as `?contentType=athlete_hint&topic=nhl&schemaVersion=1`. |
 | PUT /settings | Replace defaults. Omitted fields revert to initial values. |
 | POST /runs | Required requestId UUID and optional subjectCount, candidatesPerSubject and format object. Returns 202 with a summary. Replaying an ID returns the existing job. |
+| GET /library | Approved athlete options across submitted ballots |
 | GET /runs | Last 100 enqueued or retried runs with counts |
 | GET /runs/{id} | Settings snapshot, subjects, status, attempts and saved candidates |
 | POST /runs/{id}/cancel | Cancel queued or running work. Finished runs stay unchanged. |
@@ -313,14 +381,14 @@ curl -fsS -H "$auth" "$base/runs/manual-$request_id"
 Example full settings body with the timer enabled:
 
 ```json
-{"enabled":true,"time":"06:00","zone":"America/Toronto","subjectCount":10,"candidatesPerSubject":8}
+{"enabled":true,"time":"06:00","zone":"America/Toronto","subjectCount":10,"candidatesPerSubject":6,"categories":{"story":5,"image":1},"missingOnly":true}
 ```
 
 The timer starts disabled. It checks once a minute and catches up after the
 configured time on the same local day, including when first enabled. It does
 not backfill prior days. Changing the time does not retrigger a completed slot.
-Manual runs ignore the timer switch. Each job snapshots 1–50 subjects and 1–10
-candidates each. The pools use the 2026 NHL, NBA, MLB, NFL and EPL face rosters.
+Manual runs ignore the timer switch. Each job snapshots 1–50 subjects. Legacy requests without category
+plans retain the 1–10 range. The pools use the 2026 NHL, NBA, MLB, NFL and EPL face rosters.
 It is temporary and independent of the daily master athlete list. Local runs use synthetic output and incur no AI spend. Production runs can incur charges.
 
 ## Operations and storage

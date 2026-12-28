@@ -13,15 +13,17 @@ interface ResearchRepository {
     fun ballot(key: String): Ballot
     fun ballots(): Sequence<Pair<String, Ballot>>
     fun saveBallot(key: String, next: Ballot, control: ResearchControl): Boolean
+    fun researchDay(day: String): ResearchDay?
     fun control(): ResearchControl
     fun run(id: String): ResearchRun?
     /** Commit the new control version and optional run together, or return false on contention. */
-    fun commit(next: ResearchControl, run: ResearchRun?): Boolean
+    fun commit(next: ResearchControl, run: ResearchRun?, day: ResearchDay? = null): Boolean
 }
 
 class LocalResearchRepository(private val dir: Path, private val mapper: ObjectMapper) : ResearchRepository {
     data class Snapshot(val control: ResearchControl, val runs: Map<String, ResearchRun>,
-                        val ballots: Map<String, Ballot> = emptyMap())
+                        val ballots: Map<String, Ballot> = emptyMap(),
+                        val days: Map<String, ResearchDay> = emptyMap())
     private val file = dir.resolve("jobs.json")
     private companion object { val monitor = Any() }
 
@@ -30,6 +32,7 @@ class LocalResearchRepository(private val dir: Path, private val mapper: ObjectM
     private fun read() = if (Files.exists(file)) mapper.readValue(file.toFile(), Snapshot::class.java)
         else Snapshot(ResearchControl(), emptyMap())
 
+    override fun researchDay(day: String) = read().days[day]
     override fun control() = read().control
     override fun run(id: String) = read().runs[id]
 
@@ -43,9 +46,10 @@ class LocalResearchRepository(private val dir: Path, private val mapper: ObjectM
         else old.copy(control = control, ballots = old.ballots + (key to next))
     }
 
-    override fun commit(next: ResearchControl, run: ResearchRun?) = write { old ->
+    override fun commit(next: ResearchControl, run: ResearchRun?, day: ResearchDay?) = write { old ->
         if (next.version != old.control.version + 1) null
-        else old.copy(control = next, runs = if (run == null) old.runs else old.runs + (run.id to run))
+        else old.copy(control = next, days = if (day == null) old.days else old.days + (day.day to day),
+            runs = if (run == null) old.runs else old.runs + (run.id to run))
     }
 
     private fun write(change: (Snapshot) -> Snapshot?): Boolean = synchronized(monitor) {
@@ -69,6 +73,7 @@ class DynamoResearchRepository(
         it.tableName(table).key(mapOf("id" to str(id))).consistentRead(true)
     }.item()["payload"]?.s()
 
+    override fun researchDay(day: String) = read("SPEND#$day")?.let { mapper.readValue(it, ResearchDay::class.java) }
     override fun control() = read("CONTROL")?.let { mapper.readValue(it, ResearchControl::class.java) }
         ?: ResearchControl()
     override fun run(id: String) = read("RUN#$id")?.let { mapper.readValue(it, ResearchRun::class.java) }
@@ -93,8 +98,9 @@ class DynamoResearchRepository(
     override fun saveBallot(key: String, next: Ballot, control: ResearchControl) =
         transact(control, guarded(key, next, next.version))
 
-    override fun commit(next: ResearchControl, run: ResearchRun?) =
-        transact(next, run?.let { put("RUN#${it.id}", it).build() })
+    override fun commit(next: ResearchControl, run: ResearchRun?, day: ResearchDay?) =
+        transact(next, run?.let { put("RUN#${it.id}", it).build() },
+            day?.let { put("SPEND#${it.day}", it).build() })
 
     private fun guarded(key: String, data: Any, version: Long): Put {
         val guard = put(key, data, version)
@@ -105,8 +111,8 @@ class DynamoResearchRepository(
         return guard.build()
     }
 
-    private fun transact(control: ResearchControl, extra: Put?): Boolean {
-        val writes = listOfNotNull(guarded("CONTROL", control, control.version), extra)
+    private fun transact(control: ResearchControl, extra: Put?, day: Put? = null): Boolean {
+        val writes = listOfNotNull(guarded("CONTROL", control, control.version), extra, day)
             .map { TransactWriteItem.builder().put(it).build() }
         return try {
             client.transactWriteItems { it.transactItems(writes) }

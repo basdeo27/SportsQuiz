@@ -39,7 +39,7 @@ class ResearchReviews(private val repo: ResearchRepository, private val config: 
         return Ballot(sheets = drafts.mapValues { ReviewSheet(it.value) })
     }
 
-    private fun result(ballot: Ballot, index: Int, reviewer: String): ReviewResult {
+    internal fun result(ballot: Ballot, index: Int, reviewer: String): ReviewResult {
         val total = ballot.sheets.values.count { it.submitted }
         val up = ballot.sheets.values.count { it.submitted && it.choice(index) == Vote.UP }
         return ReviewResult(up, total - up, ballot.sheets[reviewer]?.choice(index), config.approvalPercent,
@@ -51,21 +51,28 @@ class ResearchReviews(private val repo: ResearchRepository, private val config: 
         ballot.sheets[reviewer]?.status() ?: ReviewStatus.PENDING,
         run.candidates.indices.map { result(ballot, it, reviewer) })
 
-    private fun adjust(counts: MutableMap<String, Int>, run: ResearchRun, before: Ballot, after: Ballot) {
+    private fun adjust(counts: MutableMap<String, Int>, categories: MutableMap<String, Map<String, Int>>, run: ResearchRun, before: Ballot, after: Ballot) {
         if (run.format.contentType != "athlete_hint") return
         for ((index, candidate) in run.candidates.withIndex()) {
             val approved = result(after, index, "").approved
             if (approved == result(before, index, "").approved) continue
             val player = athleteKey(run.format.topic, candidate.required("athleteId").asText())
+            candidate.get("category")?.textValue()?.let { kind ->
+                val totals = categories[player].orEmpty().toMutableMap()
+                val n = (totals[kind] ?: 0) + if (approved) 1 else -1
+                if (n == 0) totals.remove(kind) else totals[kind] = n
+                if (totals.isEmpty()) categories.remove(player) else categories[player] = totals
+            }
             val count = (counts[player] ?: 0) + if (approved) 1 else -1
             if (count == 0) counts.remove(player) else counts[player] = count
         }
     }
 
     fun indexed(control: ResearchControl): ResearchControl {
-        val policy = "submitted-v1/${config.approvalPercent}/${config.minimumResponses}"
+        val policy = "submitted-v2/${config.approvalPercent}/${config.minimumResponses}"
         if (control.approvalPolicy == policy) return control
         val counts = mutableMapOf<String, Int>()
+        val categories = mutableMapOf<String, Map<String, Int>>()
         val legacy = mutableSetOf<String>()
         val converted = mutableSetOf<String>()
         val statuses = mutableMapOf<String, Map<String, ReviewStatus>>()
@@ -73,16 +80,29 @@ class ResearchReviews(private val repo: ResearchRepository, private val config: 
             val id = record.removePrefix("REVIEW#").substringBeforeLast('#')
             if (record == key(id)) {
                 converted.add(id)
-                adjust(counts, run(id), Ballot(), ballot)
+                adjust(counts, categories, run(id), Ballot(), ballot)
                 statuses[id] = ballot.sheets.mapValues { it.value.status() }
             } else if (id !in converted) {
                 legacy.add(id)
                 statuses[id] = statuses[id].orEmpty() + ballot.votes.mapValues { ReviewStatus.IN_PROGRESS }
             }
         }
-        return control.copy(approvalPolicy = policy, approvalCounts = counts, legacyReviews = legacy - converted,
+        return control.copy(approvalPolicy = policy, approvalCounts = counts, categoryCounts = categories, legacyReviews = legacy - converted,
             reviewStatuses = statuses.filterKeys { it in control.recent })
     }
+
+    // Include older approvals even after their runs leave the recent-history window.
+    fun library() = repo.ballots().flatMap { (record, ballot) ->
+        if (!record.endsWith("#batch") || ballot.sheets.values.none { it.submitted }) return@flatMap emptySequence()
+        val run = run(record.removePrefix("REVIEW#").removeSuffix("#batch"))
+        if (run.format.contentType != "athlete_hint") return@flatMap emptySequence()
+        run.candidates.asSequence().mapIndexedNotNull { index, hint ->
+            if (!result(ballot, index, "").approved) return@mapIndexedNotNull null
+            val id = hint.required("athleteId").asText()
+            mapOf("runId" to run.id, "key" to athleteKey(run.format.topic, id),
+                "name" to run.subjects.first { it.id == id }.name, "hint" to hint)
+        }
+    }.toList()
 
     fun statuses(reviewer: String): Map<String, ReviewStatus> {
         repeat(12) {
@@ -126,10 +146,11 @@ class ResearchReviews(private val repo: ResearchRepository, private val config: 
             val sheet = change(run, old)
             if (old == sheet) return batch(run, current, reviewer)
             val next = Ballot(current.version + 1, sheets = current.sheets + (reviewer to sheet))
+            val categories = control.categoryCounts.toMutableMap()
             val counts = control.approvalCounts.toMutableMap()
-            if (old.submitted != sheet.submitted) adjust(counts, run, current, next)
+            if (old.submitted != sheet.submitted) adjust(counts, categories, run, current, next)
             val statuses = control.reviewStatuses + (id to next.sheets.mapValues { it.value.status() })
-            val revision = control.copy(version = control.version + 1, approvalCounts = counts,
+            val revision = control.copy(version = control.version + 1, approvalCounts = counts, categoryCounts = categories,
                 legacyReviews = control.legacyReviews - id, reviewStatuses = statuses.filterKeys { it in control.recent })
             if (repo.saveBallot(key(id), next, revision)) return batch(run, next, reviewer)
             Thread.sleep((5L..40L).random())

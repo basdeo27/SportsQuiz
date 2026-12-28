@@ -71,6 +71,13 @@ class ResearchController(
 
     private fun summary(run: ResearchRun) = response(run.summary(), run.format)
 
+    @GetMapping("/library")
+    fun library() = reviews.library()
+
+    @GetMapping("/analytics")
+    fun analytics(@RequestParam(defaultValue = "30") days: Int,
+                  @RequestParam(required = false) through: java.time.LocalDate?) = jobs.analytics(days, through)
+
     @GetMapping("/budget")
     fun budget() = jobs.budget().let {
         mapOf("day" to it.day, "limitMicros" to DAILY_LIMIT, "usedMicros" to it.usedMicros,

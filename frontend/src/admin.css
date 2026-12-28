@@ -67,3 +67,16 @@
 .ops .review-submit { position: sticky; bottom: 8px; box-shadow: 0 4px 28px #0006; }
 .review-hint button:disabled { cursor: default; }
 @media (max-height: 580px), (max-width: 480px) { .ops .review-submit { position: static; } }
+
+.research-group { padding: 14px 0; border-top: 1px solid var(--line); }
+.research-group summary { cursor: pointer; font-weight: 600; line-height: 1.6; }
+.research-group[open] > summary { margin-bottom: 12px; color: var(--accent); }
+.research-form select, .research-library select { min-width: 0; max-width: 100%; }
+.research-library li { margin: 12px 0; overflow-wrap: anywhere; }
+.research-costs .research-tools, .research-costs .ops-cards, .research-table { margin: 18px 0; }
+.research-costs .ops-cards > div { background: var(--surface-inset); padding: 14px; border-radius: 10px; font-size: 13px; }
+.research-costs input { padding: 9px; border: 1px solid var(--line); background: var(--surface-raised); color: var(--text); border-radius: 9px; }
+.research-table { overflow-x: auto; }
+.research-table table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.research-table :is(th, td) { padding: 12px 8px; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; font-size: 14px; }
+.research-table th:first-child { text-align: left; }

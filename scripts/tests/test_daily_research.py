@@ -5,6 +5,7 @@ import unittest
 from unittest.mock import patch
 
 from scripts.research import main
+from scripts.research.config import ANTHROPIC_MODEL
 
 
 class DailyResearchTest(unittest.TestCase):
@@ -24,21 +25,20 @@ class DailyResearchTest(unittest.TestCase):
     @patch("sys.stdout", new_callable=io.StringIO)
     def test_only_search_sources_and_preserve_partial_result(self, output, commands, send):
         source = "https://example.org/report"
-        lines = [json.dumps(dict(text="A playoff goal", source=source)),
-                 json.dumps(dict(text="A comeback", source="https://unverified.example"))]
+        lines = [json.dumps(dict(category="moment", note="Game 1", text="A playoff goal", source=source)),
+                 json.dumps(dict(category="image", note="Game 2", text="A comeback", source="https://unverified.example"))]
         blocks = [dict(type="web_search_tool_result", content=[dict(type="web_search_result", url=source)]),
                   dict(type="text", text="\n".join(lines))]
         usage = dict(input_tokens=100, output_tokens=20, server_tool_use=dict(web_search_requests=1))
         send.return_value = io.BytesIO(json.dumps(dict(content=blocks, usage=usage)).encode())
         hints = main.candidates(self.job, live=True)
-        self.assertEqual(next(hints), dict(index=1, athleteId="1", text="A playoff goal", source=source))
-        with self.assertRaises(ValueError):
-            next(hints)
+        self.assertEqual(next(hints), dict(index=1, athleteId="1", category="moment", note="Game 1", text="A playoff goal", source=source))
+        self.assertEqual(list(hints), [dict(index=2, athleteId="1", shortfall=1)])
         send.assert_called_once()
         self.assertEqual([json.loads(line) for line in output.getvalue().splitlines()],
-                         [{"budget": "reserve"}, {"budget": "usage", "usage": usage}])
+                         [{"budget": "reserve", "model": ANTHROPIC_MODEL}, {"budget": "usage", "usage": usage}])
         self.assertEqual(json.loads(send.call_args.args[0].data)["tools"][0]["max_uses"], 1)
-        self.assertEqual(json.loads(send.call_args.args[0].data)["model"], "claude-sonnet-4-6")
+        self.assertEqual(json.loads(send.call_args.args[0].data)["model"], ANTHROPIC_MODEL)
         self.assertEqual(send.call_args.args[0].get_header("X-api-key"), "test")
 
     @patch.dict(os.environ, ANTHROPIC_API_KEY="test")
@@ -76,7 +76,7 @@ class DailyResearchTest(unittest.TestCase):
             job = dict(athletes=players, resumeAt=0, hintsPerAthlete=1,
                        format=dict(contentType="athlete_hint", topic=topic, schemaVersion=1))
             with patch.object(main.provider, "search", return_value=(
-                    json.dumps(dict(text="A memorable moment", source=url)), {url})) as search:
+                    json.dumps(dict(category="moment", note="Game 3", text="A memorable moment", source=url)), {url})) as search:
                 hints = list(main.candidates(job, live=True))
                 self.assertEqual([h["athleteId"] for h in hints], [p["id"] for p in players])
                 for call, league in zip(search.call_args_list, expected):
