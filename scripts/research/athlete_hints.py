@@ -1,5 +1,8 @@
 """Sourced editorial options, with separate player-facing text and review notes."""
+from collections import Counter
 import json
+import sys
+import time
 import re
 import unicodedata
 from urllib.parse import urlsplit
@@ -26,7 +29,7 @@ def words(value):
     return re.findall(r"[^\W_]+", "".join(c for c in plain if not unicodedata.combining(c)))
 
 
-def options(answer):
+def options(answer, counters=None):
     # Providers sometimes wrap JSON in prose, Markdown fences or a single array.
     decoder = json.JSONDecoder()
     cursor = 0
@@ -34,6 +37,8 @@ def options(answer):
         try:
             item, cursor = decoder.raw_decode(answer, start)
         except (ValueError, RecursionError):
+            if counters is not None:
+                counters["invalid_json"] += 1
             cursor = start + 1
             continue
         yield item
@@ -75,38 +80,56 @@ Skip unsupported categories. No other prose."""
             yield found[key]
 
 
-def validated(name, prior, priority, answer, urls, structured=False):
+def validated(name, prior, priority, answer, urls, structured=False, rejected=None):
+    if rejected is None:
+        rejected = Counter()
     seen = {tuple(words(h["text"])) for h in prior}
     name_words = words(name)
     forbidden = {w for w in name_words if len(w) > 1 and w not in {"de", "da", "van", "jr", "sr", "ii", "iii"}}
     if len(name_words) > 1:
         forbidden.add("".join(w[0] for w in name_words))
-    for item in options(answer):
+    for item in options(answer, rejected):
         if not all(isinstance(item.get(k), str) for k in ("category", "text", "source", "note")):
+            rejected["missing_fields"] += 1
             continue
         kind, text, url, note = (item[k].strip() for k in ("category", "text", "source", "note"))
         if any(re.search(r"[\ud800-\udfff]", v) for v in (text, note, url)):
+            rejected["invalid_unicode"] += 1
             continue
-        if kind not in priority or not note or not valid_source(url, urls):
+        if kind not in priority or not note:
+            rejected["category_or_note"] += 1
+            continue
+        if not valid_source(url, urls):
+            rejected["source"] += 1
             continue
         tokens = tuple(words(text))
-        if not tokens or tokens in seen or forbidden.intersection(tokens) or "@" in text:
+        if not tokens or tokens in seen:
+            rejected["empty_or_duplicate"] += 1
+            continue
+        if forbidden.intersection(tokens) or "@" in text:
+            rejected["spoiler"] += 1
             continue
         if kind.startswith("quote_") and not re.search(r'["“].+?["”]', text):
+            rejected["quotation"] += 1
             continue
         if kind in ("season_stats", "game_stats", "jersey", "timeline", "trophies") and not re.search(r"\d", text):
+            rejected["missing_numbers"] += 1
             continue
         if kind in ("season_stats", "game_stats"):
             if not re.search(r"\b(?:19|20)\d{2}\b", text) or len(re.findall(r"\d+", text)) < 3:
+                rejected["stat_line"] += 1
                 continue
         if len(text.encode()) > 400 or len(note.encode()) > 220:
+            rejected["field_size"] += 1
             continue
         clue = dict(category=kind, text=text, source=url, note=note)
         if structured:
             if item.get("difficulty") not in ("Hard", "Medium", "Easy"):
+                rejected["difficulty"] += 1
                 continue
             clue["difficulty"] = item["difficulty"]
         if len(json.dumps(clue, ensure_ascii=False).encode()) > 615:
+            rejected["record_size"] += 1
             continue
         seen.add(tokens)
         yield clue
@@ -152,8 +175,38 @@ Media are leads only. Exclude the athlete from images, even in backgrounds. No t
             yield plan, prompt
 
 
+def inspect_request(run_id, call, position, name, prior, plan, prompt, search):
+    # The parent reserves and settles over stdout. Diagnostics must stay on stderr.
+    started = time.monotonic()
+    rejected = Counter()
+    accepted = Counter()
+    report = dict(event="research_request", run=run_id, call=call, athlete=position + 1, requested=plan)
+    try:
+        response = search(prompt)
+        answer, urls = response
+        report.update(getattr(response, "diagnostics", {}))
+        report.update(source_count=len(urls), response_chars=len(answer))
+        for clue in validated(name, prior, plan, answer, urls, structured=True, rejected=rejected):
+            kind = clue["category"]
+            if accepted[kind] >= plan[kind]:
+                rejected["over_quota"] += 1
+                continue
+            accepted[kind] += 1
+            yield clue
+    except Exception as error:
+        report["error"] = type(error).__name__
+        if isinstance(getattr(error, "code", None), int):
+            report["http_status"] = error.code
+        raise
+    finally:
+        report.update(accepted=dict(accepted), rejected=dict(rejected),
+                      elapsed_ms=int((time.monotonic() - started) * 1000))
+        print(json.dumps(report), file=sys.stderr, flush=True)
+
+
 def dossier(job, search, topic):
     index = job["candidateIndex"]
+    call = 0
     first = job["completedSubjects"]
     for position, player in enumerate(job["athletes"][first:], first):
         pid = player["id"]
@@ -168,8 +221,8 @@ def dossier(job, search, topic):
             needed[kind] -= n
         for plan, prompt in requests_for(job["guide"], league, player["name"], needed):
             if search:
-                answer, urls = search(prompt)
-                clues = validated(player["name"], prior, plan, answer, urls, structured=True)
+                call += 1
+                clues = inspect_request(job.get("runId"), call, position, player["name"], prior, plan, prompt, search)
             else:
                 clues = (dict(category=k, difficulty=("Hard", "Medium", "Easy")[i % 3],
                               text=f"Mock candidate {i + 1} for {k} (test only)", note="Offline preview")

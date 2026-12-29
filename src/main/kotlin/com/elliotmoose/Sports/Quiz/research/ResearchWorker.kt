@@ -59,23 +59,36 @@ class ResearchWorker(
                         commands.newLine()
                         commands.flush()
                         if (!live) commands.close()
+                        var call = 0
                         var hold: String? = null
                         process.inputStream.bufferedReader().useLines { lines ->
                             for (line in lines) {
                                 val event = mapper.readTree(line)
+                                if (live && event.has("failure")) {
+                                    val reason = event.path("failure").asText()
+                                    check(reason.matches(Regex("HTTP [0-9]{3}|timeout|connection|invalid response|missing response field|worker")))
+                                    val billing = if (hold != null) " Usage unconfirmed. Hold retained until Toronto midnight." else ""
+                                    jobs.finish(a, "Research failed ($reason) at request $call.$billing")
+                                    return
+                                }
                                 when (event.path("budget").asText()) {
                                     "reserve" -> {
                                         check(live && hold == null)
+                                        call++
                                         hold = jobs.reserve(a, event.path("model").asText())
                                         if (hold == null) {
+                                            logger.info("Research paused for budget run={} attempt={} call={}", a.run.id, a.run.attempts, call)
                                             jobs.pause(a)
                                             return
                                         }
+                                        logger.info("Research authorized run={} attempt={} call={}", a.run.id, a.run.attempts, call)
                                         commands.write("approved\n")
                                         commands.flush()
                                     }
                                     "usage" -> {
-                                        jobs.settle(checkNotNull(hold), event.path("usage"))
+                                        val cost = jobs.settle(checkNotNull(hold), event.path("usage"))
+                                        logger.info("Research settled run={} attempt={} call={} costMicros={}",
+                                            a.run.id, a.run.attempts, call, cost)
                                         hold = null
                                     }
                                     else -> {
@@ -85,9 +98,13 @@ class ResearchWorker(
                                 }
                             }
                         }
-                        check(hold == null) { "Missing usage report. Reservation retained." }
+                        if (hold != null) {
+                            logger.warn("Missing research usage run={} attempt={} call={}", a.run.id, a.run.attempts, call)
+                            jobs.finish(a, "Provider usage missing for request $call. The budget hold remains until Toronto midnight.")
+                            return
+                        }
                     }
-                    jobs.finish(a, if (process.waitFor() == 0) null else "Worker exited unsuccessfully")
+                    jobs.finish(a, if (process.waitFor() == 0) null else "Worker exited unsuccessfully. Check research request logs.")
                 } finally {
                     watchdog.cancel(false)
                 }

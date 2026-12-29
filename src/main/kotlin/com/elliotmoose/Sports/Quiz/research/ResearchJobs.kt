@@ -219,7 +219,7 @@ class ResearchJobs(
             day = log.copy(requests = log.requests + 1, unresolved = log.unresolved + 1))
     }
 
-    fun settle(id: String, usage: JsonNode) {
+    fun settle(id: String, usage: JsonNode): Long {
         val counts = ModelUsage.parse(usage)
         val cost = update { c ->
             val budget = checkNotNull(c.budget)
@@ -233,6 +233,7 @@ class ResearchJobs(
                     usage = log.usage + (model to ((log.usage[model] ?: ModelUsage()) + counts))))
         }
         check(cost <= REQUEST_HOLD) { "Provider usage exceeded the request allowance" }
+        return cost
     }
 
     fun workerInput(run: ResearchRun) = handler(run.format).workerFields(run) + mapOf(

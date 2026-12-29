@@ -107,3 +107,52 @@ class DossierTests(unittest.TestCase):
                 for part, prompt in chunks:
                     self.assertLessEqual(len(prompt.encode()), 4096)
                     self.assertLessEqual(sum(part.values()), 8)
+
+    def test_diagnostics_explain_rejections_without_exposing_content(self):
+        from contextlib import redirect_stderr
+        from io import StringIO
+        from scripts.research.provider import SearchResponse
+        self.job.update(runId="test-run", plans={"nba:1": {"story": 3}})
+        lines = ["{bad", option("story", "Private fact", "https://unverified.example"),
+                 json.dumps(dict(category="story", text="Second private fact", difficulty="Hard",
+                                 note="Private note", source=URL))]
+        logs = StringIO()
+        with redirect_stderr(logs):
+            rows = list(candidates(self.job, lambda _: SearchResponse(
+                "\n".join(lines), {URL}, dict(input_tokens=12, stop_reason="max_tokens"))))
+        report = json.loads(logs.getvalue())
+        self.assertEqual(report["rejected"], {"invalid_json": 1, "source": 1})
+        self.assertEqual(report["accepted"], {"story": 1})
+        self.assertEqual(report["stop_reason"], "max_tokens")
+        self.assertEqual(report["call"], 1)
+        self.assertEqual(report["input_tokens"], 12)
+        self.assertEqual(rows[-1]["shortfall"], 2)
+        for secret in ("private fact", "Private note", "example.org", "Example Player"):
+            self.assertNotIn(secret, logs.getvalue())
+
+    def test_http_error_reports_status_without_body_or_url(self):
+        from contextlib import redirect_stderr
+        from io import StringIO
+        from urllib.error import HTTPError
+
+        def fail(prompt):
+            raise HTTPError("https://private.example", 429, "sensitive", {}, None)
+
+        logs = StringIO()
+        with redirect_stderr(logs), self.assertRaises(HTTPError):
+            list(candidates(self.job, fail))
+        self.assertEqual(json.loads(logs.getvalue())["http_status"], 429)
+        self.assertNotIn("private.example", logs.getvalue())
+        self.assertNotIn("sensitive", logs.getvalue())
+
+    def test_live_failure_protocol_only_contains_safe_reason(self):
+        import io
+        from unittest.mock import patch
+        from urllib.error import HTTPError
+        from scripts.research import main
+        with patch.dict(self.job["format"], contentType="athlete_hint", schemaVersion=1), patch.object(main.provider, "search", side_effect=HTTPError("secret", 429, "secret", {}, None)), \
+             patch("sys.argv", ["main.py", "--production"]), patch("sys.stdin", io.StringIO(json.dumps(self.job))), \
+             patch("sys.stdout", new_callable=io.StringIO) as out, patch("sys.stderr", new_callable=io.StringIO) as err:
+            self.assertEqual(main.run(), 1)
+            self.assertEqual(json.loads(out.getvalue()), {"failure": "HTTP 429"})
+            self.assertNotIn("secret", err.getvalue())

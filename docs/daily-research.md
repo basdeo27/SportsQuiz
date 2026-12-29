@@ -227,6 +227,21 @@ Missing credentials fail the run. Both Docker images default to prod, so
 set `SPRING_PROFILES_ACTIVE=local` and `QUIZ_STORAGE=local` for local containers.
 Keep production credentials and tables separate from development.
 
+## Diagnosing low research yield
+
+Filter the app logs by run ID. For each worker execution, pair the numbered
+`Research authorized` and `Research settled` entries with `research_request`
+on stderr. Divide costMicros by 1,000,000 for estimated USD. Call numbers restart
+on resume. A budget pause does not authorize a new charge. An authorization with
+no settlement is an unresolved hold, so check provider usage separately.
+
+The request event includes the athlete position, category targets, model usage,
+search errors, stop reason, source count, validation failures and accepted counts.
+Accepted means the Python validator passed the option. Check the run record for
+durably saved counts. Missing options without rejection counts can mean the
+provider supplied fewer options. Raw prompts, responses and links are omitted.
+Capture logs promptly, as these diagnostics are not retained in the daily ledger.
+
 ## Dossier generation
 
 New dashboard requests default to **Standard** (31 options). **Quick** requests
