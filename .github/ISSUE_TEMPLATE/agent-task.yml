@@ -1,0 +1,58 @@
+name: Agent task
+description: Define a change for automated implementation and CI.
+title: "[Agent] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write a short, specific title. Keep secrets and personal data out of tickets.
+        For the configured trusted author, a valid [Agent] task can run and merge automatically on the next dispatcher run. Remove the prefix to save a draft. Other authors need maintainer approval.
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: What should change and why?
+      placeholder: Players should be able to resume an unfinished quiz after a short break.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Which features or files may change? Include anything that must stay untouched.
+      placeholder: Custom quiz frontend and tests only. Leave daily challenges and backend APIs unchanged.
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Allowed files
+      description: Exact repository paths, one per line. No wildcards or directories.
+      placeholder: |
+        frontend/src/Home.tsx
+        frontend/tests/App.test.mjs
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: One observable pass or fail condition per line. Include an edge case.
+      placeholder: |
+        - Returning to an active quiz restores the current question.
+        - An expired quiz offers a new start.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification
+      description: Describe the expected test evidence. The runner selects trusted test commands.
+      placeholder: Automated tests cover active and expired sessions. The frontend builds successfully.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Optional references, existing behavior or design decisions.
