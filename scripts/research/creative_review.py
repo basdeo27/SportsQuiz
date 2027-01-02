@@ -1,4 +1,5 @@
 """Standalone private review for story drafts and visual briefs."""
+import json
 from html import escape
 
 
@@ -41,7 +42,40 @@ def card(row):
     {publisher} · {escape(row['athlete'])} ↗</a></details></article>"""
 
 
+def review_page(batch):
+    from .athlete_hints import DOSSIER_KEYS
+
+    def render(value):
+        return escape(json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True) if not isinstance(value, str) else value)
+
+    sections = []
+    gaps = {gap["category"]: gap for gap in batch["gaps"]}
+    for category in DOSSIER_KEYS:
+        target = batch["targets"][category]
+        rows = [row for row in batch["candidates"] if row["category"] == category]
+        sections.append(f'<h2>{escape(category.replace("_", " ").title())} · {len(rows)}/{target}</h2>')
+        if category in gaps:
+            gap = gaps[category]
+            details = " · ".join([gap["reason"], *gap["details"]])
+            sections.append(f'<aside>{gap["missing"]} missing · {escape(details)}</aside>')
+        for row in rows:
+            notes = {k: v for k, v in row.items()
+                     if k not in ("content", "evidence", "difficulty", "category", "athleteId", "id")}
+            sections.append(f"""<article id="{escape(row['id'])}"><strong>{render(row['difficulty'])}</strong>
+            <pre>{render(row['content'])}</pre><pre>{render(notes)}</pre>
+            <details><summary>Evidence</summary><pre>{render(row['evidence'])}</pre></details></article>""")
+    return f"""<!doctype html><html lang="en"><meta charset="utf-8"><title>Private review</title>
+    <style>body{{font:16px/1.5 system-ui;max-width:850px;margin:auto;padding:1rem}}
+    article{{border-top:1px solid #aaa;padding:1rem}}pre{{white-space:pre-wrap;overflow-wrap:anywhere}}
+    aside{{color:#983600}}summary{{cursor:pointer}}</style>
+    <h1>Private review · {escape(batch['athlete'])}</h1>
+    <p>Difficulty is provisional. Media briefs need asset and rights checks.</p>
+    {''.join(sections)}</html>"""
+
+
 def page(batch):
+    if batch.get("privateReview"):
+        return review_page(batch)
     rows = batch["candidates"]
     flagged = sum(bool(r["flags"]) for r in rows)
     groups = []
