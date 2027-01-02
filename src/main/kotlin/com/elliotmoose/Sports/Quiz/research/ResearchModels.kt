@@ -67,6 +67,7 @@ data class ResearchRun(
     @JsonAlias("hints") val candidates: List<JsonNode> = emptyList(),
     val attempts: Int = 0,
     val error: String? = null,
+    val failureAlertQueued: Boolean = false,
     val format: ResearchFormat = ResearchFormat(),
     val shortfalls: Map<String, Int> = emptyMap(),
     val plans: Map<String, Map<String, Int>> = emptyMap(),
@@ -111,6 +112,7 @@ data class ResearchControl(
     val categoryCounts: Map<String, Map<String, Int>> = emptyMap(),
     val approvalPolicy: String? = null,
     val schedules: Map<String, ResearchSchedule> = emptyMap(),
+    val pendingMail: List<ResearchMail> = emptyList(),
     val budget: ResearchBudget? = null
 ) {
     // Preserve the original default schedule and its daily IDs across upgrades.

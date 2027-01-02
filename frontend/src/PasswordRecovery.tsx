@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { apiFetch } from "./api";
+import { apiFetch, API_BASE_URL } from "./api";
 
 type Props = {
   initialEmail: string;
@@ -25,9 +25,8 @@ export function PasswordRecovery({ initialEmail, token, onLogin }: Props) {
     }
     setBusy(true);
     try {
-      const base = (import.meta.env.VITE_API_BASE_URL ?? "").replace(/\/$/, "");
       const action = reset ? "reset-password" : "forgot-password";
-      const response = await apiFetch(`${base}/v0/account/${action}`, {
+      const response = await apiFetch(`${API_BASE_URL}/account/${action}`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(reset ? { token, password } : { email: email.trim() })

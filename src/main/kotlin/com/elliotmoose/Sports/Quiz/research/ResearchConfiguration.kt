@@ -19,9 +19,11 @@ data class ResearchProperties(
     val python: String = "python3",
     val worker: String = "scripts/research/main.py",
     val approvalPercent: Int = 60,
+    val reminderHours: Int = 0,
     val minimumResponses: Int = 1
 ) {
     init {
+        require(reminderHours in 0..720)
         require(approvalPercent in 1..100 && minimumResponses >= 1) { "Invalid research approval policy" }
     }
 }

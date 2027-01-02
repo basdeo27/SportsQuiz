@@ -2,6 +2,8 @@
 
 The quiz is live at [funsportsquiz.com](https://funsportsquiz.com).
 
+See the [agent ticket dispatcher guide](docs/agent-queue.md) for the offline demo and GitHub setup.
+
 ## Backend (Spring Boot)
 
 From the repo root:
@@ -41,6 +43,21 @@ npm run dev
 ```
 
 Vite runs at `http://localhost:5173` and proxies `/v0` requests to the backend at `http://localhost:8080`.
+
+### Frontend structure
+
+In `frontend/src/`, `App.tsx` connects the header, home page and feature screens.
+Keep the hooks mounted across screen changes so that navigating between setup,
+play and review preserves the current session. `useAppState.ts` holds shared
+navigation, identity, loading and error state.
+
+- `features/quiz/` handles logo and face quizzes. Edit `useQuizSetup.ts` for roster selection and question limits, and `useQuiz.ts` for gameplay and review.
+- `features/daily/` handles availability, timers, ranked session restoration and daily results.
+- `features/account/` handles sign-in, verification, access checks and history.
+- `main.tsx` loads `Admin.tsx` separately for `/admin`. Research controls live in `Research.tsx` and performance reports in `features/research/`.
+
+Run `npm test` in `frontend/` for component and integration checks. The app tests
+use server rendering and mocked API responses.
 
 ### Frontend API base URL
 
@@ -94,21 +111,12 @@ and restart the backend to enable them. The frontend checks `/v0/daily/features`
 on page load. While disabled, `/v0/daily/leaderboard` returns 404. Signed-in
 attempts still save to personal history and can appear in standings if re-enabled.
 
-Daily scores are stored once per participant and challenge date. Member scores
-are saved automatically. Ranked play requires login before starting and permits
-one persisted attempt per account/day. Refreshing or restarting resumes that
-attempt without resetting the timer or hints. By default, guests can also play
-today's challenge without an account, with an unranked result. Anonymous users
-can practise past challenges; unranked scores cannot be submitted to the leaderboard,
-including after signing in. Sign in before starting to enter the rankings.
-Giving up records a completed zero-point result.
-
-Today's challenge always falls back to a date-seeded random pick from the authored
-daily pool when no entry is scheduled. Everyone receives the same pick for that date
-and catalog, and ranked scores are recorded against today. During launch, production's
-Practice picker also permits current/future authored dates, with unranked results.
-Set `DAILY_ALLOW_PRACTICE_DATE_OVERRIDE=false` to restore past-only practice.
-See [daily authoring](docs/daily-hints.md#live-daily-and-launch-previews) for details.
+Production serves one shared random athlete per London calendar day. The home
+card disables play after a correct answer or giving up. Signed-in players use
+account history. Guests use an HTTP-only browser cookie and play unranked.
+Clearing that cookie allows another guest attempt. Sign in before starting to
+join the leaderboard. Local development retains the practice picker.
+See [daily authoring](docs/daily-hints.md#daily-selection) for details.
 
 To require login for today's challenge, set `DAILY_LOGIN_REQUIRED=true`
 (Spring property `quiz.daily.attempts.login-required`). The default is `false`.
@@ -191,8 +199,18 @@ from the public GitHub Actions API and may be unavailable or rate limited.
 Traffic counts app loads outside the admin route. Browser storage holds only
 the last visit date for this metric. The visit endpoint accepts a category,
 so counts are estimates and can be affected by cleared storage or bots.
-API request totals include automated probes, exclude monitoring and OPTIONS,
-and measure server processing time. Traffic and timing counters flush every
+The API performance table separates requests to `/v0/admin/research` and its
+subpaths from other consumer API requests. The latter still include automated
+probes. Monitoring, OPTIONS and outbound AI calls are excluded. Select an API
+metric in Activity to switch the chart between consumer and research traffic.
+
+Mean, P50 (median), P95 and P99 measure server processing time in milliseconds.
+Percentiles use nearest ranks across merged request histograms for the selected
+window. Values are upper bounds, with millisecond precision through 20 ms and
+roughly 12.5% steps up to two minutes, then wider intervals. No samples means
+no timing value. Pre-rollout requests are unclassified and excluded from the
+split. The original combined counts remain available to older API clients.
+Traffic and timing counters flush every
 30 seconds and can be lost on abrupt shutdown or failed writes.
 
 ### Monitoring API

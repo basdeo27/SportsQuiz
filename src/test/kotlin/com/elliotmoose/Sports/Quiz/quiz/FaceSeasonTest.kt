@@ -85,6 +85,18 @@ class FaceSeasonTest {
     }
 
     @Test
+    fun `MLB story hints follow roster IDs with team fallback in both years`() {
+        for (year in listOf(2025, 2026)) {
+            val players = repository.getQuestions(setOf(League.MLB), QuizType.FACE, QuizDifficulty.HARD, year = year)
+            val hints = players.single { it.fullName == "Shohei Ohtani" }.hints
+            assertThat(hints.getValue(QuizDifficulty.EASY).single()).contains("World Baseball Classic")
+            assertThat(hints.getValue(QuizDifficulty.MEDIUM).single()).contains("Detroit")
+            assertThat(hints.getValue(QuizDifficulty.HARD).single()).contains("Oakland")
+            assertThat(players.any { it.hints.getValue(QuizDifficulty.HARD).single().startsWith("Think about") }).isTrue()
+        }
+    }
+
+    @Test
     fun `NHL story hints follow the player in both years with team fallback`() {
         for (year in listOf(2025, 2026)) {
             val players = repository.getQuestions(setOf(League.NHL), QuizType.FACE, QuizDifficulty.HARD, year = year)

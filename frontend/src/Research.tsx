@@ -78,6 +78,14 @@ function Management({ root, format, live }: { root: string; format: Format; live
   const [pendingOnly, setPendingOnly] = useState(false);
   const [budget, setBudget] = useState<Budget>();
   const [runs, setRuns] = useState<Run[]>();
+  const historyLoaded = runs !== undefined;
+  useEffect(() => {
+    if (!historyLoaded) return;
+    const target = location.hash.slice(1);
+    if (target === "history" || target.startsWith("daily-")) {
+      (document.getElementById(target) ?? document.getElementById("history"))?.scrollIntoView({ block: "center" });
+    }
+  }, [historyLoaded]);
   const [revision, refresh] = useState(0);
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState("");
@@ -291,7 +299,7 @@ export function RunList({ root, runs, action, busy, pendingOnly }: { root: strin
   if (!runs.length) return <p>No research runs yet. Queue a batch to get started.</p>;
   return <>{runs.map(run => {
     const retry = ["CANCELLED", "FAILED"].includes(run.status) && run.attempts < 3;
-    return <article className="research-run" key={run.id}>
+    return <article className="research-run" id={run.id} key={run.id}>
       <div><small>{run.id.startsWith("daily-") ? "Scheduled" : "Manual"} · {formatName(run.format)}</small>
         <p>{new Date(run.createdAt).toLocaleString()} · Attempt {run.attempts}/3</p>
         {run.candidatesGenerated > 0 && <p>Your review · {reviewLabels[run.reviewStatus ?? "PENDING"]}</p>}

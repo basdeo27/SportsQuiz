@@ -32,6 +32,10 @@ from pathlib import Path
 
 import anthropic
 
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from scripts.research.config import ANTHROPIC_MODEL
+
 # ---------------------------------------------------------------------------
 # Prompt constants
 # ---------------------------------------------------------------------------
@@ -212,7 +216,7 @@ def research_athlete(client: anthropic.Anthropic, name: str) -> str:
     print(f"  → Researching {name}...")
     response = create_with_retry(
         client,
-        model="claude-sonnet-4-6",
+        model=ANTHROPIC_MODEL,
         max_tokens=2000,
         tools=[{"type": "web_search_20250305", "name": "web_search"}],
         messages=[{"role": "user", "content": RESEARCH_PROMPT.format(name=name)}],
@@ -244,7 +248,7 @@ def generate_hints(
     print(f"  → Generating hint(s) {indices_str}...")
     response = create_with_retry(
         client,
-        model="claude-sonnet-4-6",
+        model=ANTHROPIC_MODEL,
         max_tokens=2000,
         system=SYSTEM_PROMPT,
         messages=[{"role": "user", "content": prompt}],

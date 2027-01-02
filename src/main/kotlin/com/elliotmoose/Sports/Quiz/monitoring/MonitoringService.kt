@@ -41,10 +41,14 @@ class MonitoringService(private val repository: MonitoringRepository, private va
         }
     }
 
-    override fun requestFinished(status: Int, millis: Long) {
-        count("requests" to 1L, "duration" to millis,
-            "serverErrors" to if (status >= 500) 1L else 0L,
-            "clientErrors" to if (status in 400..499) 1L else 0L)
+    override fun requestFinished(status: Int, millis: Long, research: Boolean) {
+        val group = if (research) "research" else "consumer"
+        val serverError = if (status >= 500) 1L else 0L
+        val clientError = if (status in 400..499) 1L else 0L
+        // Keep aggregate counters compatible with older dashboard clients.
+        count("requests" to 1L, "duration" to millis, "serverErrors" to serverError, "clientErrors" to clientError,
+            "${group}_requests" to 1L, "${group}_duration" to millis, "${group}_serverErrors" to serverError,
+            "${group}_clientErrors" to clientError, "${group}_ms_${latencyBin(millis)}" to 1L)
     }
 
     fun visit(kind: VisitKind) = count("views" to 1L, kind.name to 1L)
@@ -74,9 +78,17 @@ class MonitoringService(private val repository: MonitoringRepository, private va
             }
         }
         val data = repository.readBuckets(periods.map { it.first })
-        return Dashboard(properties.zone, periods.map { (key, label) ->
-            PeriodCounts(label, data[key].orEmpty() - "trackingSinceMillis")
-        })
+        // Merge counts before taking ranks. Averaging hourly percentiles would skew quiet hours.
+        val totals = mutableMapOf<String, Long>()
+        val rows = periods.map { (key, label) ->
+            val counts = data[key].orEmpty()
+            counts.forEach { (name, value) -> totals.merge(name, value, Long::plus) }
+            val publicCounts = counts.filterKeys {
+                it != "trackingSinceMillis" && !it.startsWith("consumer_") && !it.startsWith("research_")
+            }
+            PeriodCounts(label, publicCounts, traffic(counts))
+        }
+        return Dashboard(properties.zone, rows, traffic(totals))
     }
 
     fun summary(requestedDate: String?): MonitoringSummary = repository.summary(requestedDate?.let { LocalDate.parse(it).toString() } ?: date(clock.millis()))

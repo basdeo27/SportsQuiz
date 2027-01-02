@@ -68,6 +68,7 @@
 .review-hint button:disabled { cursor: default; }
 @media (max-height: 580px), (max-width: 480px) { .ops .review-submit { position: static; } }
 
+.research-run:target { outline: 2px solid var(--accent); outline-offset: 5px; border-radius: 6px; }
 .research-group { padding: 14px 0; border-top: 1px solid var(--line); }
 .research-group summary { cursor: pointer; font-weight: 600; line-height: 1.6; }
 .research-group[open] > summary { margin-bottom: 12px; color: var(--accent); }
@@ -80,3 +81,12 @@
 .research-table table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
 .research-table :is(th, td) { padding: 12px 8px; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; font-size: 14px; }
 .research-table th:first-child { text-align: left; }
+
+.ops-chart-controls { display: flex; flex-wrap: wrap; gap: 8px; }
+.ops-timings { overflow-x: auto; margin: 12px 0; }
+.ops-timings table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.ops-timings :is(th, td) { text-align: right; padding: 12px 8px; white-space: nowrap; font-size: 14px; }
+.ops-timings thead { color: var(--muted); }
+.ops-timings tbody tr { border-top: 1px solid var(--line); }
+.ops-timings th:first-child { text-align: left; }
+.ops-timings tbody td:nth-child(5) { color: var(--accent); font-weight: 700; }

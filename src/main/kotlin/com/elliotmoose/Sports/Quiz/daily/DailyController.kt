@@ -5,6 +5,9 @@ import com.elliotmoose.Sports.Quiz.common.auth.UserIdentityProvider
 import com.elliotmoose.Sports.Quiz.daily.model.*
 import com.elliotmoose.Sports.Quiz.daily.properties.DailyLeaderboardProperties
 import org.springframework.http.ResponseEntity
+import org.springframework.http.ResponseCookie
+import jakarta.servlet.http.HttpServletResponse
+import com.elliotmoose.Sports.Quiz.account.properties.AuthenticationProperties
 import org.springframework.web.bind.annotation.*
 
 @RestController
@@ -13,10 +16,20 @@ class DailyController(
     private val dailyService: DailyService,
     private val scores: DailyScoreService,
     private val identities: UserIdentityProvider,
+    private val auth: AuthenticationProperties,
     private val leaderboardProperties: DailyLeaderboardProperties
 ) {
     @GetMapping("/features")
-    fun features() = mapOf("leaderboardEnabled" to leaderboardProperties.enabled)
+    fun features(
+        @RequestHeader("Authorization", required = false) authorization: String?,
+        @CookieValue("sports_quiz_daily", required = false) guestId: String?
+    ): Map<String, Any> {
+        val today = scores.today()
+        return mapOf("leaderboardEnabled" to leaderboardProperties.enabled,
+            "singleChallenge" to dailyService.singleChallenge, "date" to today.toString(),
+            "nextResetAt" to scores.nextReset(today),
+            "completed" to dailyService.completed(today, identities.resolve(authorization), guestId))
+    }
 
     @GetMapping("/dates")
     fun availableDates(): List<String> = dailyService.availableDates()
@@ -24,8 +37,19 @@ class DailyController(
     @PostMapping
     fun start(
         @RequestBody request: DailyStartRequest,
+        @CookieValue("sports_quiz_daily", required = false) guestId: String?,
+        response: HttpServletResponse,
         @RequestHeader("Authorization", required = false) authorization: String?
-    ): DailyStartResponse = dailyService.start(request.date?.let(scores::parseDate) ?: scores.today(), identities.resolve(authorization), request.practice)
+    ): DailyStartResponse {
+        val result = dailyService.start(request.date?.let(scores::parseDate) ?: scores.today(),
+            identities.resolve(authorization), request.practice, guestId)
+        if (dailyService.singleChallenge && !result.ranked) {
+            response.addHeader("Set-Cookie", ResponseCookie.from("sports_quiz_daily", result.sessionId)
+                .httpOnly(true).secure(auth.secureCookie).sameSite(auth.sameSite)
+                .path("/v0/daily").maxAge(26 * 3600L).build().toString())
+        }
+        return result
+    }
 
     @GetMapping("/sessions/{sessionId}")
     fun resume(@PathVariable sessionId: String, @RequestHeader("Authorization", required = false) authorization: String?): DailyStartResponse =

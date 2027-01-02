@@ -19,6 +19,9 @@ class DailyScoreService(
 ) {
     fun today(): LocalDate = LocalDate.now(clock.withZone(ZoneId.of(properties.zone)))
 
+    fun nextReset(date: LocalDate): Long =
+        date.plusDays(1).atStartOfDay(ZoneId.of(properties.zone)).toInstant().toEpochMilli()
+
     fun record(session: DailySession, user: UserIdentity): DailyScore {
         if (!session.ranked || session.user?.id != user.id) throw InvalidDailyRequestException("Only your ranked attempt can enter the leaderboard.")
         if (!session.completed || session.finalScore == null || session.completedAtMillis == null) {

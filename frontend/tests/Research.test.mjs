@@ -90,6 +90,10 @@ test("submitted votes lock both actions while drafts remain editable", () => {
   assert.match(render(false), /Draft saved/);
 });
 
+test("failure emails can target a scheduled run with no saved hints", () => {
+  assert.match(row("FAILED"), /id="daily-2026-12-26"/);
+});
+
 test("research dossiers separate attributed notes, missing categories and legacy hints", () => {
   const hint = { index: 0, athleteId: "a", category: "quote_by", text: "“Keep moving.”",
     note: "Interview, 2021", source: "https://example.org/interview" };

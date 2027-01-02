@@ -28,12 +28,18 @@ object AccountEmails {
         "Reset password", "If you didn’t request a reset, ignore this email. Your password will stay the same."
     )
 
-    private fun render(to: String, link: String, minutes: Long, label: String, title: String,
+    fun research(to: String, link: String, title: String, description: String, action: String) = render(
+        to, link, null, "Scheduled research", title, description, action,
+        "You received this email because your account is a research administrator."
+    )
+
+    private fun render(to: String, link: String, minutes: Long?, label: String, title: String,
                        description: String, action: String, note: String): EmailMessage {
         val uri = URI(link)
         require(uri.scheme in setOf("https", "http") && uri.host != null) { "Invalid account link" }
         val subject = "$title · ${theme.name}${theme.suffix}"
-        val expiry = "This link works once and expires in $minutes " + if (minutes == 1L) "minute." else "minutes."
+        val expiry = if (minutes == null) "Sign in with your administrator account to open this batch."
+            else "This link works once and expires in $minutes " + if (minutes == 1L) "minute." else "minutes."
         val text = "$subject\n\n$description\n\n$action\n$link\n\n$expiry\n\n$note"
         val fields = theme.styles + mapOf(
             "name" to theme.name, "suffix" to theme.suffix, "subject" to subject,

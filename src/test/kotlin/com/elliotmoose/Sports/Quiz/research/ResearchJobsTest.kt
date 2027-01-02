@@ -1,5 +1,13 @@
 package com.elliotmoose.Sports.Quiz.research
 
+import com.elliotmoose.Sports.Quiz.account.model.Account
+import com.elliotmoose.Sports.Quiz.account.properties.AuthenticationProperties
+import com.elliotmoose.Sports.Quiz.account.repository.LocalAccountRepository
+import com.elliotmoose.Sports.Quiz.common.mail.EmailMessage
+import com.elliotmoose.Sports.Quiz.common.mail.EmailSender
+import com.elliotmoose.Sports.Quiz.common.mail.LocalEmailSender
+import com.elliotmoose.Sports.Quiz.monitoring.MonitoringProperties
+import org.springframework.mock.env.MockEnvironment
 import com.fasterxml.jackson.module.kotlin.jacksonObjectMapper
 import org.assertj.core.api.Assertions.*
 import org.junit.jupiter.api.Test
@@ -364,5 +372,69 @@ class ResearchJobsTest {
         assertThat(repo.control().approvalCounts).isEmpty()
         reviews.reopen(id, "b")
         assertThat(repo.control().approvalCounts).isEqualTo(mapOf("nhl:1" to 1))
+    }
+    @Test
+    fun scheduledMailIsPerAdminAndDeduplicatedAcrossReplicas() {
+        val repo = LocalResearchRepository(dir, mapper)
+        val accounts = LocalAccountRepository()
+        val admins = MonitoringProperties(adminIds = setOf("a", "b", "missing", "unverified"))
+        for (id in admins.adminIds - "missing")
+            accounts.save(Account(id, id, "hash", id, email = "$id@example.org", emailVerified = id != "unverified"))
+        val messages = java.util.concurrent.CopyOnWriteArrayList<EmailMessage>()
+        val fake = object : EmailSender {
+            override fun send(message: EmailMessage) { messages.add(message) }
+        }
+        val prod = MockEnvironment().withProperty("quiz.storage", "dynamo").apply { setActiveProfiles("prod") }
+        val config = ResearchProperties(reminderHours = 24)
+        fun mail(hours: Long = 0, sender: EmailSender = fake, env: MockEnvironment = prod) =
+            ResearchNotifications(repo, accounts, admins, AuthenticationProperties(), config, sender, env,
+                Clock.fixed(start.plusSeconds(hours * 3600), ZoneOffset.UTC))
+        val jobs = ResearchJobs(repo, Clock.fixed(start, ZoneOffset.UTC), listOf(pool), notifications = mail())
+        jobs.configure(ResearchSettings(enabled = true, subjectCount = 1, candidatesPerSubject = 1))
+        jobs.schedule()
+        val owner = jobs.claim()!!
+        jobs.append(owner, hint(0, "1", "Clue"))
+        jobs.finish(owner)
+        val id = owner.run.id
+        mail(env = MockEnvironment()).dispatch()
+        assertThat(messages).isEmpty()
+        Executors.newFixedThreadPool(2).use { workers ->
+            List(2) { workers.submit { mail().dispatch() } }.forEach { it.get() }
+        }
+        mail().dispatch()
+        assertThat(messages.map { it.to }).containsExactlyInAnyOrder("a@example.org", "b@example.org")
+        assertThat(messages.first().text).contains("/admin?tab=research&review=$id", "Hints: 1")
+            .doesNotContain("expires")
+        assertThat(messages.first().html).contains("research&amp;review=$id")
+        ResearchReviews(repo, config).submit(id, "a")
+        mail(24).dispatch()
+        mail(24).dispatch()
+        assertThat(messages).hasSize(3)
+        assertThat(messages.last().to).isEqualTo("b@example.org")
+        assertThat(messages.last().subject).contains("awaiting your review")
+        assertThat(repo.control().pendingMail).isEmpty()
+        jobs.manual(ManualRequest(UUID.randomUUID()))
+        jobs.finish(jobs.claim()!!, "failure")
+        assertThat(repo.control().pendingMail).isEmpty()
+
+        val local = LocalEmailSender()
+        val tomorrow = ResearchJobs(repo, Clock.fixed(start.plusSeconds(86400), ZoneOffset.UTC), listOf(pool),
+            notifications = mail(24, local, MockEnvironment()))
+        tomorrow.schedule()
+        val failed = tomorrow.claim()!!
+        tomorrow.finish(failed, "private exception detail")
+        mail(24, local, MockEnvironment()).dispatch()
+        val alert = requireNotNull(local.latest("a@example.org"))
+        assertThat(alert.subject).contains("failed")
+        assertThat(alert.text).contains(failed.run.id).doesNotContain("private exception detail")
+        tomorrow.retry(failed.run.id)
+        tomorrow.finish(tomorrow.claim()!!, "failed again")
+        assertThat(repo.control().pendingMail).isEmpty()
+        tomorrow.retry(failed.run.id)
+        val retry = tomorrow.claim()!!
+        tomorrow.append(retry, hint(0, retry.run.subjects.first().id, "Recovered"))
+        tomorrow.finish(retry)
+        mail(24, local, MockEnvironment()).dispatch()
+        assertThat(local.latest("a@example.org")!!.subject).contains("ready")
     }
 }

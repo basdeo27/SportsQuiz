@@ -46,4 +46,28 @@ class DashboardTest {
         assertThat(days).hasSize(7)
         assertThat(days.last().counts).containsEntry("FACE", 1L).containsEntry("views", 1L)
     }
+
+    @Test
+    fun `percentiles use all requests across periods and exclude unclassified history`() {
+        val repo = LocalMonitoringRepository()
+        val stats = MonitoringService(repo, MonitoringProperties(), clock)
+        val prev = hourKey(clock.millis() - 3600000)
+        repo.add(prev, mapOf("requests" to 12L, "consumer_requests" to 1L, "consumer_ms_20" to 1L))
+        repeat(50) { stats.requestFinished(200, 0) }
+        repeat(45) { stats.requestFinished(200, 5) }
+        repeat(4) { stats.requestFinished(404, 12) }
+        stats.requestFinished(503, 300, research = true)
+        stats.flush()
+        val report = stats.dashboard("24h")
+        assertThat(report.traffic.consumer).isEqualTo(ApiTiming(100, 273, 4, 0, 0, 5, 12))
+        assertThat(report.traffic.research).isEqualTo(ApiTiming(1, 300, 0, 1,
+            latencyBin(300), latencyBin(300), latencyBin(300)))
+        assertThat(report.traffic.unclassified).isEqualTo(11)
+        assertThat(report.periods.first().traffic.consumer.p99).isNull()
+        assertThat(report.periods.last().counts).doesNotContainKey("consumer_ms_5")
+        assertThat(stats.dashboard("30d").traffic.consumer.requests).isEqualTo(99)
+        for (ms in 0L..20L) assertThat(latencyBin(ms)).isEqualTo(ms)
+        assertThat(latencyBounds.size).isLessThan(130)
+        assertThat(latencyBin(300)).isBetween(300L, 337L)
+    }
 }

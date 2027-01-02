@@ -2,6 +2,7 @@ package com.elliotmoose.Sports.Quiz.daily.repository
 
 import com.elliotmoose.Sports.Quiz.common.storage.DynamoTables
 import com.elliotmoose.Sports.Quiz.daily.model.DailySession
+import com.elliotmoose.Sports.Quiz.daily.model.DailyEntry
 import com.elliotmoose.Sports.Quiz.daily.properties.DailyAttemptProperties
 import com.fasterxml.jackson.databind.ObjectMapper
 import org.springframework.boot.ApplicationArguments
@@ -20,6 +21,22 @@ class DynamoDailyAttemptRepository(
     private val tables: DynamoTables
 ) : DailyAttemptRepository, ApplicationRunner {
     override fun run(args: ApplicationArguments) { tables.ensureSingleKeyTable(properties.tableName) }
+    // Separate attribute so a pick cannot be resumed or mutated as a player session.
+    override fun pick(date: String): DailyEntry? = client.getItem {
+        it.tableName(properties.tableName).key(mapOf("id" to s("PICK#$date"))).consistentRead(true)
+    }.item()["entry"]?.s()?.let { mapper.readValue(it, DailyEntry::class.java) }
+
+    override fun savePick(entry: DailyEntry, expiresAtSeconds: Long): DailyEntry {
+        val item = mapOf("id" to s("PICK#${entry.date}"), "entry" to s(mapper.writeValueAsString(entry)),
+            "expiresAtSeconds" to n(expiresAtSeconds))
+        return try {
+            client.putItem { it.tableName(properties.tableName).item(item).conditionExpression("attribute_not_exists(id)") }
+            entry
+        } catch (_: ConditionalCheckFailedException) {
+            requireNotNull(pick(entry.date))
+        }
+    }
+
     override fun createIfAbsent(session: DailySession): DailySession {
         try {
             client.putItem(PutItemRequest.builder().tableName(properties.tableName).item(item(session))
@@ -45,7 +62,7 @@ class DynamoDailyAttemptRepository(
     }
     private fun item(session: DailySession): Map<String, AttributeValue> = buildMap {
         put("id", s(session.id)); put("version", n(session.version)); put("payload", s(mapper.writeValueAsString(session)))
-        if (!session.ranked) put("expiresAtSeconds", n(session.startTimeMillis / 1000 + 86400))
+        if (!session.ranked) put("expiresAtSeconds", n(session.startTimeMillis / 1000 + if (properties.singleChallenge) 93600 else 86400))
     }
     private fun s(value: String) = AttributeValue.builder().s(value).build()
     private fun n(value: Long) = AttributeValue.builder().n(value.toString()).build()

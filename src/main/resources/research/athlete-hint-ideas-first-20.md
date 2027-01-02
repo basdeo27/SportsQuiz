@@ -1096,7 +1096,7 @@ Researched **27 October 2026**. These are original **TEXT hint paraphrases**, no
 - **[Hint: _]** “When is parade?” — post-Finals press conference. [Report with recording](https://clutchpoints.com/nba/denver-nuggets/nuggets-news-nikola-jokic-championship-parade).
 - **[Hint: _]** “I need to go home.” — same exchange; alternate excerpt rather than a separate occasion.
 - **[Hint: _]** “Nobody likes his job” — same press conference; a joke, not evidence that he dislikes basketball.
-- **[Hint: _]** “I fucking want to stay on parade.” — change of heart at the celebration; profanity option. [Mediaite](https://www.mediaite.com/media/sports/nikola-jokic-changes-his-tune-after-experiencing-the-denver-nuggets-championship-parade-i-want-to-fcking-stay/).
+- **[Hint: _]** “I fucking want tohm stay on parade.” — change of heart at the celebration; profanity option. [Mediaite](https://www.mediaite.com/media/sports/nikola-jokic-changes-his-tune-after-experiencing-the-denver-nuggets-championship-parade-i-want-to-fcking-stay/).
 
 ### 3. Famous moments to find audio for — five options
 

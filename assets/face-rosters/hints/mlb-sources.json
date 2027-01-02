@@ -1,0 +1,146 @@
+{
+  "39832": {
+    "name": "Shohei Ohtani",
+    "source": "src/main/resources/research/mlb-athlete-hint-ideas-first-20.md"
+  },
+  "30836": {
+    "name": "Mike Trout",
+    "source": "src/main/resources/research/mlb-athlete-hint-ideas-first-20.md"
+  },
+  "33192": {
+    "name": "Aaron Judge",
+    "source": "src/main/resources/research/mlb-athlete-hint-ideas-first-20.md"
+  },
+  "30951": {
+    "name": "Bryce Harper",
+    "source": "src/main/resources/research/mlb-athlete-hint-ideas-first-20.md"
+  },
+  "33039": {
+    "name": "Mookie Betts",
+    "source": "src/main/resources/research/mlb-athlete-hint-ideas-first-20.md"
+  },
+  "36969": {
+    "name": "Juan Soto",
+    "source": "src/main/resources/research/mlb-athlete-hint-ideas-first-20.md"
+  },
+  "28976": {
+    "name": "Max Scherzer",
+    "source": "src/main/resources/research/mlb-athlete-hint-ideas-first-20.md"
+  },
+  "30193": {
+    "name": "Freddie Freeman",
+    "source": "https://www.mlb.com/player/freddie-freeman-518692"
+  },
+  "42404": {
+    "name": "Corbin Carroll",
+    "source": "https://www.mlb.com/player/corbin-carroll-682998"
+  },
+  "31261": {
+    "name": "Nolan Arenado",
+    "source": "https://www.mlb.com/player/nolan-arenado-571448"
+  },
+  "36185": {
+    "name": "Ronald Acuna Jr.",
+    "source": "https://www.mlb.com/player/ronald-acuna-jr-660670"
+  },
+  "42403": {
+    "name": "Bobby Witt Jr.",
+    "source": "https://www.mlb.com/player/bobby-witt-jr-677951"
+  },
+  "4719507": {
+    "name": "Paul Skenes",
+    "source": "https://www.mlb.com/player/paul-skenes-694973"
+  },
+  "41292": {
+    "name": "Cal Raleigh",
+    "source": "https://www.mlb.com/player/cal-raleigh-663728"
+  },
+  "41044": {
+    "name": "Julio Rodriguez",
+    "source": "https://www.mlb.com/player/julio-rodriguez-677594"
+  },
+  "35002": {
+    "name": "Vladimir Guerrero Jr.",
+    "source": "https://www.mlb.com/player/vladimir-guerrero-jr-665489"
+  },
+  "30948": {
+    "name": "Chris Sale",
+    "source": {
+      "EASY": "https://www.mlb.com/redsox/news/chris-sale-closes-out-world-series-for-red-sox-c299892202",
+      "MEDIUM": "https://www.mlb.com/player/chris-sale-519242",
+      "HARD": "https://www.mlb.com/player/chris-sale-519242"
+    }
+  },
+  "37498": {
+    "name": "Pete Alonso",
+    "source": {
+      "EASY": "https://www.mlb.com/news/pete-alonso-rookie-home-run-record",
+      "MEDIUM": "https://www.mlb.com/player/pete-alonso-624413",
+      "HARD": "https://www.mlb.com/player/pete-alonso-624413"
+    }
+  },
+  "31662": {
+    "name": "Jose Altuve",
+    "source": {
+      "EASY": "https://www.mlb.com/news/jose-altuve-walk-off-homer-clinches-al-pennant-for-astros",
+      "MEDIUM": "https://www.mlb.com/player/jose-altuve-514888",
+      "HARD": "https://www.mlb.com/player/jose-altuve-514888"
+    }
+  },
+  "36018": {
+    "name": "Yordan Alvarez",
+    "source": {
+      "EASY": "https://www.mlb.com/video/yordan-s-450-foot-home-run",
+      "MEDIUM": "https://www.mlb.com/player/yordan-alvarez-670541",
+      "HARD": "https://www.mlb.com/player/yordan-alvarez-670541"
+    }
+  },
+  "31283": {
+    "name": "Christian Yelich",
+    "source": {
+      "EASY": "https://www.mlb.com/news/christian-yelich-hits-for-cycle-for-third-time",
+      "MEDIUM": "https://www.mlb.com/player/christian-yelich-592885",
+      "HARD": "https://www.mlb.com/player/christian-yelich-592885"
+    }
+  },
+  "32129": {
+    "name": "Francisco Lindor",
+    "source": {
+      "EASY": "https://www.mlb.com/mets/news/francisco-lindor-hits-grand-slam-nlds-game-4",
+      "MEDIUM": "https://www.mlb.com/player/francisco-lindor-596019",
+      "HARD": "https://www.mlb.com/player/francisco-lindor-596019"
+    }
+  },
+  "33710": {
+    "name": "Trea Turner",
+    "source": {
+      "EASY": "https://www.mlb.com/news/bryce-harper-reacts-to-trea-turner-s-grand-slam-in-classic",
+      "MEDIUM": "https://www.mlb.com/player/trea-turner-607208",
+      "HARD": "https://www.mlb.com/player/trea-turner-607208"
+    }
+  },
+  "36488": {
+    "name": "Randy Arozarena",
+    "source": {
+      "EASY": "https://www.mlb.com/player/randy-arozarena-668227",
+      "MEDIUM": "https://www.mlb.com/news/randy-arozarena-steals-home-in-alds-game-1",
+      "HARD": "https://www.mlb.com/player/randy-arozarena-668227"
+    }
+  },
+  "32691": {
+    "name": "Corey Seager",
+    "source": {
+      "EASY": "https://www.mlb.com/player/corey-seager-608369",
+      "MEDIUM": "https://www.mlb.com/video/corey-seager-s-game-tying-homer",
+      "HARD": "https://www.mlb.com/player/corey-seager-608369"
+    }
+  },
+  "30583": {
+    "name": "Giancarlo Stanton",
+    "source": "https://www.mlb.com/player/giancarlo-stanton-519317"
+  },
+  "31027": {
+    "name": "Paul Goldschmidt",
+    "source": "https://www.mlb.com/player/paul-goldschmidt-502671"
+  }
+}

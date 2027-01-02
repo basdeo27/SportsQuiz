@@ -29,14 +29,16 @@ class LocalQuizRepository(private val objectMapper: ObjectMapper) : QuestionRepo
         }
     }
     // Hints follow player IDs across seasons and survive roster regeneration.
-    private val nhlHints by lazy {
-        ClassPathResource("data/faces/hints/nhl.json").inputStream.use {
-            objectMapper.readValue(it, object : TypeReference<Map<String, Map<QuizDifficulty, List<String>>>>() {})
+    private val playerHints by lazy {
+        listOf(League.NHL, League.MLB).associateWith { league ->
+            ClassPathResource("data/faces/hints/${league.name.lowercase()}.json").inputStream.use {
+                objectMapper.readValue(it, object : TypeReference<Map<String, Map<QuizDifficulty, List<String>>>>() {})
+            }
         }
     }
 
     private fun faceHints(league: League, face: FaceEntry): Map<QuizDifficulty, List<String>> {
-        if (league == League.NHL) nhlHints[face.id]?.let { return it }
+        playerHints[league]?.get(face.id)?.let { return it }
         return HintUtils.buildFaceHints(face.team)
     }
 

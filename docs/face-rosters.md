@@ -250,14 +250,19 @@ without that field remain readable; no Dynamo table/index migration is needed.
 Face roster data continues to load from packaged JSON in production, independently
 of Dynamo persistence for accounts/results.
 
-## NHL story hints
+## NHL and MLB story hints
 
-The quiz looks up player IDs in `src/main/resources/data/faces/hints/nhl.json`.
+The face quiz looks up player IDs within the selected league in
+`src/main/resources/data/faces/hints/nhl.json` or `mlb.json`. These authored
+clues are separate from the daily research review queue and its approval counts.
 Each difficulty gets a standalone clue. Players without a set retain the team
-hint. Sources stay outside the quiz in `assets/face-rosters/hints/nhl-sources.json`.
+hint. Sources stay outside the quiz in `assets/face-rosters/hints/nhl-sources.json`
+and `assets/face-rosters/hints/mlb-sources.json`. Each entry links to a shared
+research file, an MLB player biography or individual sources by difficulty.
 
 For manual authoring, pipe lines in the format `ID|easy|medium|hard|source`
-to `python3 scripts/add_nhl_hints.py`. Use an HTTPS URL or project research file.
+to `python3 scripts/add_nhl_hints.py` for hockey or
+`python3 scripts/add_nhl_hints.py --league mlb` for baseball. Use an HTTPS URL or project research file.
 Pick three distinct stories. Try a memorable play, a surprising connection
 and a detail from early life. Avoid predictable sequences of roster facts.
 
@@ -265,7 +270,9 @@ For optional paid generation, install the Anthropic SDK from
 `scripts/python/requirements.txt` and set `ANTHROPIC_API_KEY` in the shell
 environment. Never put the key in frontend code or commit it.
 Run `python3 scripts/add_nhl_hints.py --generate 3` to attempt three missing
-players. Each attempt uses one model request with up to four web searches.
+All-Stars. Add `--league mlb` for baseball. The standalone paid command
+calls Anthropic directly and does not use the dashboard’s mock mode.
+Each attempt uses one model request with up to four web searches.
 Only one writer should run at a time. Each accepted player is saved immediately.
 Rerun to skip completed IDs. Review facts against the saved sources before
 publishing. A matching search URL alone does not verify a claim.

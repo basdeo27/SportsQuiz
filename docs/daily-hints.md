@@ -1,27 +1,25 @@
 # Authoring daily challenge hints
 
-Daily entries live in `src/main/resources/data/daily/YYYY-MM.json`. The date selects the challenge; the order of the `hints` array is the reveal order. Existing types remain supported: TEXT, STAT_LINE, IMAGE, AUDIO and VIDEO.
+Daily entries live in `src/main/resources/data/daily/YYYY-MM.json`. The date identifies the authored entry. Hints appear in array order.
 
-## Live daily and launch previews
+## Daily selection
 
-Today's live challenge uses the configured daily timezone (Europe/London by default).
-An explicitly authored entry for today takes priority. Otherwise, the backend picks
-from all authored daily entries using a date-seeded random selection and serves that
-content under today's date. The same date and catalog produce the same pick across
-requests, users, instances and restarts. Tomorrow gets a new selection; repeats are
-possible with the small pool. Only completed challenge JSON enters this pool; research
-notes are not playable challenges. An empty pool still returns no challenge.
+Production enables `quiz.daily.attempts.single-challenge`. The first start of
+the London day picks a random athlete from the authored JSON pool, excluding
+yesterday’s athlete when another is available. Only published challenge entries
+qualify. Research notes stay out of the pool. A conditional write to
+`PICK#YYYY-MM-DD` in the attempts table preserves the winning snapshot across
+instances and catalog updates. The pick has a three-day TTL. Scores use the live
+date. Production rejects practice and other dates. Local development still
+supports the date picker, scheduled entries and date-seeded fallback picks.
 
-Ranked attempts, scores and leaderboards use the live date, rather than the reused
-entry's original date. Existing attempts retain their persisted content snapshot.
-Changing the pool can change a fallback pick for new attempts: avoid changing it
-mid-day, or explicitly schedule today's entry before deploying a content update.
-
-During launch, production enables the existing Practice picker for all authored
-dates, including current/future entries. These previews remain unranked and cannot
-be submitted to a leaderboard. Ranked production starts still require today's date.
-Set `DAILY_ALLOW_PRACTICE_DATE_OVERRIDE=false` and restart/redeploy to restore
-past-only practice. This switch does not enable development login or change auth.
+The home card checks `GET /v0/daily/features` for completion and the next reset.
+A correct answer or giving up ends play until midnight in Europe/London.
+Signed-in players use account attempts and scores across devices. Guests resume
+via the HTTP-only `sports_quiz_daily` cookie. Guest attempts and cookies last
+up to 26 hours to cover clock changes, but only work on the same challenge day.
+Clearing the cookie allows a fresh guest start. Signing in switches to account
+history and leaves guest results unranked.
 
 ## Accomplishments (reusable across players and sports)
 

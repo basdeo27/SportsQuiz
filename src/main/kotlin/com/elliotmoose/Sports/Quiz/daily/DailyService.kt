@@ -26,18 +26,43 @@ class DailyService(
     private val monitoring: UsageMonitor,
     private val media: DailyMediaResolver = DailyMediaResolver()
 ) {
-    fun availableDates(): List<String> = repository.findAllDates().filter {
+    val singleChallenge get() = properties.singleChallenge
+
+    private fun guest(id: String?, date: LocalDate): DailySession? =
+        id?.takeIf { it.length == 36 && runCatching { UUID.fromString(it) }.isSuccess }
+            ?.let(attempts::find)?.takeIf { !it.ranked && it.date == date.toString() }
+
+    fun completed(date: LocalDate, user: UserIdentity?, guestId: String?): Boolean {
+        if (!singleChallenge) return false
+        if (user == null) return guest(guestId, date)?.completed == true
+        return scores.scoreForDay(user, date.toString()) != null ||
+            attempts.find("RANKED#${user.id}#$date")?.completed == true
+    }
+
+    private fun livePick(date: LocalDate): DailyEntry? {
+        attempts.pick(date.toString())?.let { return it }
+        val previous = attempts.pick(date.minusDays(1).toString())
+        val entry = repository.randomEntry(date, previous?.answer) ?: return null
+        return attempts.savePick(entry, scores.nextReset(date.plusDays(2)) / 1000)
+    }
+
+    fun availableDates(): List<String> = if (singleChallenge) emptyList() else repository.findAllDates().filter {
         properties.allowDateOverride || properties.allowPracticeDateOverride || it < scores.today().toString()
     }
 
-    fun start(date: LocalDate = scores.today(), user: UserIdentity? = null, practice: Boolean = false): DailyStartResponse {
+    fun start(date: LocalDate = scores.today(), user: UserIdentity? = null, practice: Boolean = false,
+              guestId: String? = null): DailyStartResponse {
         if (!practice && user == null && properties.loginRequired) throw AuthenticationRequiredException()
         val today = scores.today()
+        if (singleChallenge) {
+            if (practice || date != today) throw InvalidDailyRequestException("Only today's challenge is available.")
+            if (user == null) guest(guestId, today)?.let { return response(it) }
+        }
         val allowOverride = properties.allowDateOverride || (practice && properties.allowPracticeDateOverride)
         if (!allowOverride && ((practice && date >= today) || (!practice && date != today))) {
             throw InvalidDailyRequestException(if (practice) "Practice is available for past challenges only." else "Ranked play is available for today's challenge only.")
         }
-        val entry = (if (date == today) repository.findForLiveDate(date) else repository.findByDate(date))
+        val entry = (if (singleChallenge) livePick(today) else if (date == today) repository.findForLiveDate(date) else repository.findByDate(date))
             ?: throw DailyNotFoundException("No daily challenge is available for $date. Check back later!")
         val ranked = !practice && user != null
         val candidate = DailySession(
@@ -129,7 +154,9 @@ class DailyService(
     private fun resolve(id: String, user: UserIdentity?): DailySession {
         val session = attempts.find(id) ?: throw DailySessionNotFoundException("Challenge session not found.")
         if (session.ranked && (user == null || session.user?.id != user.id)) throw AuthenticationRequiredException()
-        if (!session.ranked && clock.millis() - session.startTimeMillis >= 86400000) {
+        if (singleChallenge && session.date != scores.today().toString())
+            throw DailySessionNotFoundException("This daily challenge has ended.")
+        if (!singleChallenge && !session.ranked && clock.millis() - session.startTimeMillis >= 86400000) {
             throw DailySessionNotFoundException("This unranked session has expired.")
         }
         return session

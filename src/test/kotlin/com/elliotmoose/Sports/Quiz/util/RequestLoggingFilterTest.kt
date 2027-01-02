@@ -43,4 +43,23 @@ class RequestLoggingFilterTest {
                 .doesNotContain("do-not-log", "private@example.test", "token=")
         } finally { logger.detachAppender(appender); appender.stop() }
     }
+
+    @Test
+    fun `research requests are separate from consumer traffic and monitoring remains excluded`() {
+        val groups = mutableListOf<Boolean>()
+        val filter = RequestLoggingFilter(jacksonObjectMapper(), object : UsageMonitor {
+            override fun quizCompleted(id: String, type: CompletionType, completedAtMillis: Long) {}
+            override fun endpointError(method: String, route: String, status: Int) {}
+            override fun requestFinished(status: Int, millis: Long, research: Boolean) { groups.add(research) }
+        })
+        fun call(path: String, method: String = "GET") =
+            filter.doFilter(MockHttpServletRequest(method, path), MockHttpServletResponse()) { _, _ -> }
+        call("/v0/admin/research/runs")
+        call("/v0/admin/research", "POST")
+        call("/v0/quiz/leagues")
+        call("/v0/admin/research-extra")
+        call("/v0/monitoring/dashboard")
+        call("/v0/admin/research/runs", "OPTIONS")
+        assertThat(groups).containsExactly(true, true, false, false)
+    }
 }

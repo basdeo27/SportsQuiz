@@ -19,6 +19,12 @@ class DailyRepository(private val objectMapper: ObjectMapper) {
             }.sortedBy { it.date }
     }
 
+    fun randomEntry(date: LocalDate, previous: String?): DailyEntry? {
+        val pool = catalog.distinctBy { it.answer.lowercase() }
+        val choices = pool.filterNot { it.answer.equals(previous, ignoreCase = true) }
+        return choices.ifEmpty { pool }.randomOrNull()?.copy(date = date.toString())
+    }
+
     fun findForLiveDate(date: LocalDate): DailyEntry? {
         findByDate(date)?.let { return it }
         if (catalog.isEmpty()) return null

@@ -20,7 +20,7 @@ quiz:
       base-url: ${DAILY_MEDIA_BASE_URL:/media/daily}
     attempts:
       allow-date-override: false
-      allow-practice-date-override: ${DAILY_ALLOW_PRACTICE_DATE_OVERRIDE:true}
+      single-challenge: true
 
 # Metrics stay off the public API until a private collector is configured.
 management:

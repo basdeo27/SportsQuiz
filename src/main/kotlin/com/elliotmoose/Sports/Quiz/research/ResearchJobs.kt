@@ -17,7 +17,8 @@ class ResearchJobs(
     private val repo: ResearchRepository,
     private val clock: Clock,
     handlers: List<ResearchHandler>,
-    private val reviews: ResearchReviews = ResearchReviews(repo, ResearchProperties())
+    private val reviews: ResearchReviews = ResearchReviews(repo, ResearchProperties()),
+    private val notifications: ResearchNotifications? = null
 ) {
     private data class Change<T>(val result: T, val control: ResearchControl? = null, val run: ResearchRun? = null, val day: ResearchDay? = null)
 
@@ -29,7 +30,12 @@ class ResearchJobs(
             // Keep history polling to one read even when candidates are large.
             val summaries = if (change.run == null) next.summaries else
                 (next.summaries + (change.run.id to change.run.summary())).filterKeys { it in next.recent }
-            if (repo.commit(next.copy(version = current.version + 1, summaries = summaries), change.run, change.day))
+            val mail = change.run?.let { notifications?.pending(it) }.orEmpty()
+            val saved = if (mail.isNotEmpty() && change.run?.status == RunStatus.FAILED)
+                change.run.copy(failureAlertQueued = true) else change.run
+            val revision = next.copy(version = current.version + 1, summaries = summaries,
+                pendingMail = next.pendingMail + mail)
+            if (repo.commit(revision, saved, change.day))
                 return change.result
             Thread.sleep((5L..40L).random())
         }

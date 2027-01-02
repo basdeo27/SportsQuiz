@@ -29,6 +29,30 @@ class HintTests(unittest.TestCase):
                 self.assertNotIn(h.normalize(clue), used)
                 used.add(h.normalize(clue))
 
+    def test_mlb_story_clues(self):
+        hints = json.loads((h.FACES / 'hints/mlb.json').read_text())
+        sources = json.loads(h.SOURCES.with_name('mlb-sources.json').read_text())
+        self.assertEqual(hints.keys(), sources.keys())
+        seen = set()
+        for path in [h.FACES / 'mlb.json', h.FACES / '2026/mlb.json']:
+            for player in json.loads(path.read_text()):
+                key = player['id']
+                if key not in hints:
+                    continue
+                self.assertEqual(sources[key]['name'], player['name'])
+                self.assertEqual(set(hints[key]), {'EASY', 'MEDIUM', 'HARD'})
+                h.validate(player, [group[0] for group in hints[key].values()], set())
+                seen.add(key)
+        self.assertEqual(seen, hints.keys())
+        used = set()
+        for key, entry in hints.items():
+            for level, (text,) in entry.items():
+                source = sources[key]['source']
+                link = source[level] if isinstance(source, dict) else source
+                self.assertTrue(link.startswith('https://') or (h.ROOT / link).is_file())
+                self.assertNotIn(h.normalize(text), used)
+                used.add(h.normalize(text))
+
     def test_interruption_and_resume(self):
         with TemporaryDirectory() as temp, patch.object(h, 'OUTPUT', Path(temp)/'out.json'), \
              patch.object(h, 'SOURCES', Path(temp)/'sources.json'), patch.object(h.sys, 'argv', ['test']):

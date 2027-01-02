@@ -6,8 +6,8 @@ import org.springframework.web.bind.annotation.*
 
 internal fun hourKey(at: Long) = "HOUR#${at / 3_600_000}"
 enum class VisitKind { NEW, RETURNING, REPEAT, UNKNOWN }
-data class PeriodCounts(val label: String, val counts: Map<String, Long>)
-data class Dashboard(val zone: String, val periods: List<PeriodCounts>)
+data class PeriodCounts(val label: String, val counts: Map<String, Long>, val traffic: ApiTraffic)
+data class Dashboard(val zone: String, val periods: List<PeriodCounts>, val traffic: ApiTraffic)
 
 @RestController
 @RequestMapping("/v0/monitoring")

@@ -5,6 +5,6 @@ interface UsageMonitor {
     fun quizCompleted(id: String, type: CompletionType, completedAtMillis: Long)
     fun quizResult(id: String, type: CompletionType, at: Long, dimensions: Map<String, Long>) =
         quizCompleted(id, type, at)
-    fun requestFinished(status: Int, millis: Long) {}
+    fun requestFinished(status: Int, millis: Long, research: Boolean = false) {}
     fun endpointError(method: String, route: String, status: Int)
 }

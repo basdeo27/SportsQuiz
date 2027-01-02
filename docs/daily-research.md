@@ -3,6 +3,243 @@
 Phase 1 is an opt-in job engine for editorial research. It uses synthetic
 candidates in development and sourced hints in production. It never writes to the live daily pool or face quiz hints.
 
+## Local NBA evidence collection
+
+Run from the repository root with Python 3.10+ and an IANA time zone database.
+This command has no model, credentials, scheduler or publishing step. Use ESPN
+NBA IDs, not the benchmark document’s identifiers or NBA.com IDs.
+
+```sh
+python3 -B -m scripts.research.nba --espn-id 1966 --season 2024
+python3 -B -m scripts.research.nba --espn-id 1035 --name "Michael Jordan" --season 1998
+python3 -B -m scripts.research.nba --espn-id 1966 --season 2024 --offline
+```
+
+The season argument is the **ending year**. The first command requests the
+2023–24 game log and regular-season rows through 2023–24. Roster names come
+from the local 2026 NBA face data. For retired players outside the roster,
+supply the expected ESPN name. The collector checks both ID and name before
+requesting statistics. Wikidata must match the same [ESPN identifier](https://www.wikidata.org/wiki/Property:P3685).
+
+- Output lives in `.research/nba/<id>-<year>.json`. Use `--directory` for
+  another location. Look up a record’s source key in `sources` to find its URL,
+  UTC retrieval time and SHA-256 snapshot filename under `cache/`. Cached
+  inputs are reused until `--refresh`. Offline mode never makes requests.
+- An identity error aborts collection. Missing sources or failed comparisons
+  produce a nonzero exit and a separate `.partial.json` with issues. Check the
+  current command’s exit status and printed path. Older snapshots may coexist.
+- Compare regular games played and one-decimal points, rebounds and assists
+  per game against ESPN averages. This checks internal consistency within
+  one provider. The [NBA tournament rules](https://cdn.nba.com/teams/uploads/sites/1610612744/2023/12/2324-gsw-media-guide.pdf#page=8)
+  exclude the championship from regular-season statistics. All-Star games,
+  the play-in and playoffs also stay separate. Dates use Eastern time.
+- The NBA timeline uses season rows with appearances. Separate Wikidata
+  claims may include other sports, duplicate or non-playing memberships,
+  non-basketball honours and undated jerseys. `matchesNbaTeamName` is a
+  normalized label match only. Dated statements use the selected calendar
+  year as an upper bound, not an exact summer cutoff. Verify dates, team
+  associations and award scope before turning these into hints.
+- The ESPN endpoints are unofficial and may change. Use these as local
+  research inputs. Check provider terms and reuse rights before scaling or
+  distributing data. Raw caches and collected records stay out of Git.
+
+Run `python3 -B -m unittest scripts.tests.test_nba_collectors` for offline tests.
+
+### NBA benchmark dossiers
+
+Run `python3 -B -m scripts.research.nba.benchmark` from the repository root.
+Append `--offline` to use only saved responses. The collector reads the twenty
+athlete IDs, names, featured seasons and game dates from the NBA research
+bank. It checks the mapped ESPN ID against each profile. The ending year
+for season rows is 2024. The game log is for the season containing the
+example game, which can differ from the example season.
+
+Open `.research/nba/first-20/report.md` for the comparison and links to
+individual evidence files. The machine-readable summary is `summary.json`.
+The output is local and independent of the live AI queue. Numeric comparisons
+use the benchmark only after extraction. They do not certify narrative text,
+venue, every career award or historical jersey dates. A matching game does
+not guarantee a complete season log.
+
+The [historical season archive](https://github.com/sumitrodatta/bball-reference-datasets)
+supplies Larry Bird’s season averages from a pinned CSV revision. Separate
+manual game records in `scripts/research/nba/historical-games.csv` supply
+four independently sourced games absent from ESPN. These never enter the
+automated counts. Review field-level differences and issues before using
+the records. Zero game rows means the log was unavailable. The batch exits
+nonzero for missing benchmark evidence, numeric mismatches or lookup failures.
+Regular-log completeness warnings are reported separately.
+
+### NHL deterministic benchmark
+
+Run `python3 -B -m scripts.research.nhl` from the repository root. It caches
+public NHL search, landing, game log and box score records and the men's Olympic
+medal table. Add `--offline` to reuse the cache. Run
+`node frontend/scripts/preview-nba.mjs --nhl` with frontend dependencies installed
+and open `.research/nhl/deterministic/preview.html`.
+
+The first 20 names, seasons and game dates come from the
+[NHL reference bank](../src/main/resources/research/nhl-athlete-hint-ideas-first-20.md).
+The benchmark checks numeric stat lines against independent NHL data through
+June 2024. The April–June games in this sample are playoff games. The two
+Olympic examples get clearly labelled NHL alternatives from the corresponding
+regular season, ranked by points, goals and then date. The NHL feed cannot
+verify those Olympic performances. Read `.research/nhl/first-20/report.md`
+for coverage and the adjacent dossiers for evidence and source hashes.
+
+League IDs are NHL player IDs. A jersey number is tied to the selected box
+score. Timelines group regular-season appearances. Honours include selected
+NHL awards and Olympic roster medals from 1992 through the cutoff, matched
+by normalised full name for this cohort. They omit other international
+competitions. Check the underlying records before publication. The shared
+cache, name checks, season formatting, timeline and export modules also serve
+the NBA benchmark. Neither benchmark writes to the production queue.
+
+### NHL story and image pilot
+
+After the NHL benchmark, run `python3 -B -m scripts.research.nhl.creative --collect-only`
+to cache the five linked biographies. Each player's first five rows in
+`scripts/research/nhl/topics.tsv` are story facts and the next five are image
+connections. The summaries and anchors are manually curated. Check the passage
+in context before adding a new topic. Only the summaries go to the models.
+
+Run `python3 -B -m scripts.research.nhl.creative --ollama` for Qwen3 8B.
+For an authorised paid run, use `--cap-cents 25` instead with the Anthropic
+key in the process environment. This uses a separate NHL ledger under
+`.research/nhl/creative/` and the existing paid reservation checks. Keep the ledger
+in place across restarts. Run without arguments to rebuild `comparison.html`
+there from saved replies. The review distinguishes five-word overlap with the
+prompt from overlap with the biography. Flags are screening aids. Confirm facts,
+quantities and spoiler safety manually. Image briefs are unproduced concepts.
+
+### Deterministic NBA drafts
+
+After building the first 20 dossiers, run these commands from the repository root.
+
+```sh
+python3 -B -m scripts.research.nba.honours
+python3 -B -m scripts.research.nba.generate
+```
+
+The first command caches pinned award and selection tables. Add `--offline` for repeat runs.
+It matches player identifiers against the cached Wikidata snapshot and counts award winners,
+All-Star selections and All-NBA selections through 2023–24. The list covers selected individual honours.
+
+Generation runs offline without AI or writes to the production queue. Open
+`.research/nba/deterministic/review.md` for editorial review or inspect the adjacent
+`drafts.json` for evidence, source references and skipped categories. Only the quoted
+clues are player-facing. Difficulty estimates need review.
+
+Run `node frontend/scripts/preview-nba.mjs` with frontend dependencies installed,
+then open `.research/nba/deterministic/preview.html`. The local review uses the
+daily React components and theme. Expand a player and use the notes under each
+card to check its sources. Rebuild the preview after changing the drafts or UI.
+
+The adjacent `daily-hints.json` groups daily hint arrays by benchmark ID. Each
+entry corresponds to a candidate's `dailyHint` in `drafts.json`. Keep the legacy
+`text` field for reproducible AI comparisons. Season averages and game totals use
+`STAT_LINE`. The honours board uses `ACCOMPLISHMENTS`. Jerseys and timelines use
+`TEXT` with numbers, teams and season spans retained separately in the evidence.
+Review the cards before selecting them for a challenge.
+
+Two manually curated files supplement the original award tables for these 20
+players through summer 2024. `historical-finals.csv` records selected recipients
+by ESPN ID from [NBA championships](https://www.nba.com/news/history-nba-champions)
+and [Finals MVPs](https://www.nba.com/news/history-finals-mvp-winners). Championship
+records must match a played team season. A team match alone never awards a title.
+`historical-olympics.csv` records [basketball medallists](https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_basketball)
+by edition and medal colour. Extend these files when expanding coverage. Missing
+records are omitted and do not establish zero titles or medals.
+
+Season averages and single games rank by points + 1.2 × rebounds + 1.5 × assists.
+Team seasons require 40 appearances. Games come from the available sample for one season
+and may include playoffs or play-ins. Limited logs cannot establish career records.
+Timelines group consecutive seasons played. Jersey numbers require a team match, and
+team dates alone cannot establish when a number was worn. Manual game and jersey records
+are labelled separately. Missing evidence or possible spoilers can leave gaps.
+
+Run `python3 -B -m unittest scripts.tests.test_nba_hints` for the offline generator tests.
+
+### AI editing comparison
+
+To rebuild the side-by-side report from the saved Qwen3 8B and Sonnet 4.6
+responses, run `python3 -B -m scripts.research.nba.compare` followed by
+`node frontend/scripts/preview-nba.mjs --compare`. Open
+`.research/nba/refined/sonnet-vs-qwen.html`. These commands work offline and
+require matching response caches. The report shows the original model inputs
+and edits alongside the current cards, which can include newer honours.
+
+After generating deterministic drafts, run `python3 -B -m scripts.research.nba.refine`.
+This writes one prompt per athlete to `.research/nba/refined/requests.json` offline.
+Prompts contain clue IDs and labelled facts without the answer field, reviewer notes or URLs.
+
+- To use Ollama, append `--ollama MODEL:TAG` with the exact installed local tag.
+  The editor calls loopback, records reported token counts and saves each response
+  under a model-specific directory. Repeat the command to resume after a failure.
+- To compare external edits, append `--responses PATH`. Supply a JSON object keyed
+  by the request hashes. Each value has a `templates` object mapping clue IDs to
+  strings such as `"Who wore [C] for the [B] in the [A]?"`. Optional fields are
+  `model`, `inputTokens`, `outputTokens` and `apiCostUsd`. Unknown usage remains null.
+  Each import replaces the comparison in `refined/imported/`. Keep the response file.
+
+Read `review.md` alongside `comparison.json` in the output directory. Every fact
+must appear once. Invalid edits are flagged and the original draft remains available.
+Check for misleading phrasing, invented claims and ambiguous answers before approval.
+No edits enter production. The editor makes no paid calls and imports do not update
+the production spending ledger.
+
+For a separate paid benchmark only, set `ANTHROPIC_API_KEY` in the local process
+and run `python3 -B -m scripts.research.nba.paid --cap-cents 25`. Choose a limit
+from 1 to 25 US cents. This sends the same clue prompts as the local benchmark
+to Sonnet 4.6 without tools. The application estimates spend at $3 per million
+input tokens and $15 per million output tokens. Check pricing before reuse.
+Each request reserves a conservative input allowance plus 400 output tokens.
+This local estimate excludes taxes and runs separately from production's daily limit.
+The ledger in `.research/nba/refined/claude-sonnet-4-6/` preserves the original
+ceiling across restarts. Keep it in place. An unsettled request blocks further
+calls until billing has been reconciled. Review results in the adjacent `review.md`.
+
+### Creative pilot for five NBA athletes
+
+After building the first five benchmark dossiers, run these commands from the project root.
+
+```sh
+python3 -B -m scripts.research.nba.creative --collect-only
+python3 -B -m scripts.research.nba.creative --offline --ollama
+```
+
+The collector follows the English Wikipedia link in each cached Wikidata identity.
+It stores article snapshots locally and extracts passages for ten manually selected
+topics per athlete. A missing, ambiguous or repeated paragraph needs editorial review.
+The second command uses the installed local Qwen3 8B model. It saves each response
+by prompt hash so interrupted runs can resume. Use `--offline` alone to rebuild
+the report from saved responses without contacting Ollama.
+
+Open `.research/nba/creative/review.html` for the stories and image briefs.
+The adjacent `drafts.json` records the evidence, article hashes, usage and flags.
+Optional local `edits.json` suggestions are matched by ID, prompt hash and original
+wording. The automated checks apply to raw drafts. Check the underlying citations,
+clue specificity, intended difficulty and any suggested edits before approval.
+An image brief still needs artwork and a visual spoiler check. No results publish
+to the daily quiz or enter the production review queue.
+
+For an explicitly authorised paid comparison, run
+`python3 -B -m scripts.research.nba.creative_compare --cap-cents 25`
+with the Anthropic key available to the process. This checks the cached Qwen prompt
+hashes before sending ten batches to Sonnet 4.6. The creative pilot uses its own
+local spending ledger and the same reservation rules as the paid editorial benchmark.
+Keep the ledger in place. Omit the cap argument to regenerate the comparison offline.
+Open `.research/nba/creative/claude-sonnet-4-6/comparison.html` for the original
+model responses and flags. Editorial suggestions are excluded from this comparison.
+
+For the second story trial, run `python3 -B -m scripts.research.nba.story_trial --ollama`.
+An authorised `--cap-cents 10` run sends only the story prompts to Claude and
+allows one formatting retry per invalid JSON batch within the same trial ledger.
+Run without arguments to rebuild the cached report at
+`.research/nba/creative/story-trial/comparison.html`. It retains the first
+Claude image briefs. The headline uses the original checks for both rounds.
+Additional flags for length, dollar amounts and hosting roles are review aids.
+
 ## Design for additional quiz formats
 
 Keep **content type** separate from **topic**. An athlete hint and a standalone
@@ -71,6 +308,38 @@ remain readable via aliases. The NHL API returns both naming schemes. Send
 one naming scheme per request. Upgrade all writers together before enabling
 the queue because old binaries cannot read the new storage fields.
 
+## Scheduled research emails
+
+When a scheduled batch completes, each admin in `QUIZ_MONITORING_ADMIN_IDS`
+with a verified account email gets a private message with batch counts and
+a direct link to the saved review. The link still requires admin sign-in.
+Scheduled failures link to the relevant run in history. Only the first failure
+queues an alert. If a retry succeeds, the completed batch gets its own review
+email. Manual batches, cancellations, skipped days and old runs do not trigger
+messages. A failure alert is skipped if the run has already been retried.
+
+The backend uses `quiz.auth.frontend-url` (`FRONTEND_URL` in production)
+and the existing branded email template and SES sender. Production needs
+the same SES sender identity and permissions as account emails. Real delivery
+is restricted to the production research environment. The local profile uses
+the in-memory `LocalEmailSender` inbox. No network email is sent in tests.
+
+Set `quiz.research.reminder-hours` (environment `QUIZ_RESEARCH_REMINDERHOURS`)
+to 1–720 for one follow-up per admin after that many hours. The default of
+zero disables reminders. This setting applies to newly completed batches.
+The dispatcher skips recipients who have already submitted the batch or
+lost admin access. Drafts remain eligible. Reopening does not queue new mail.
+
+The transaction saving a terminal run also records pending mail in the
+existing research control item. Pending entries store admin IDs rather than
+email addresses. Every 30 seconds, each replica checks for due entries.
+The winning conditional write removes an entry immediately before the send.
+Lookup failures before claiming can retry. To prevent duplicate sends after
+an ambiguous result, the application does not automatically resend claimed
+entries. A crash between claiming and delivery can lose a message. Check
+server logs for skipped recipients or unconfirmed delivery. The dashboard
+remains the source of truth for pending reviews.
+
 ## Admin voting
 
 All research formats share the same voting API. Use the authenticated admin
@@ -130,7 +399,7 @@ hint counts once toward the player’s five-hint target.
    A changed vote can put a player back in the eligible pool.
 5. Add YouTube discovery, watch links, timestamp confidence, spoiler and
    rights notes. Keep discovery separate from media acquisition.
-6. Send a daily review digest. Retrieve relevant positives, negatives and
+6. Use the scheduled review emails described below. Retrieve relevant positives, negatives and
    edits for the next prompt. Track originality, acceptance and cost per
    approved hint before considering a custom ranking model.
 7. Export approved hints only through GitHub Actions to research/approved-hints
@@ -158,8 +427,6 @@ prompt, one basic web search, a full 1M-token follow-up context and output.
 The reservation includes the model ID selected by Python. Spring checks
 that it has pricing for the requested model before approving a paid call.
 Deploy both parts together. The worker reports usage before validating hints.
-
-Production retains Sonnet 4.6 and the existing conservative ledger rates of $3 per million input tokens, $15 per million output tokens, $6 per million cache writes and $1 per million cache reads.
 
 Sonnet 5.6 estimates use [Anthropic standard pricing](https://platform.claude.com/docs/en/about-claude/pricing)
 of $2 per million input tokens, $10 per million output tokens, $0.10 per
@@ -209,7 +476,8 @@ The admin API accepts `GET /v0/admin/research/analytics?days=30&through=2026-12-
 ## Choosing the research provider
 
 Set the Anthropic model in [scripts/research/config.py](../scripts/research/config.py).
-Scheduled and manual research use this default. Before enabling a new
+Scheduled and manual research and the standalone hint generators use this default.
+The logo tool still accepts an explicit `--model` override. Before enabling a new
 model, add its verified rates to `ResearchBudget.kt`, update the reservation
 check in `ResearchJobs.kt` and review the request allowance. Redeploy together.
 
@@ -447,7 +715,7 @@ claims and verify cancellation and budget enforcement across workers.
 The current engine uses full-record writes and retains run IDs for deduplication.
 Do not store video, transcripts or long research payloads inline. Split paid
 generation into per-candidate records before scaling up. No retention policy,
-feedback database, email or
+feedback database or
 branch export is active in this phase.
 
 ## Checks

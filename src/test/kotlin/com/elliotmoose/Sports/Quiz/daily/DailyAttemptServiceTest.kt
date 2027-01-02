@@ -159,4 +159,23 @@ class DailyAttemptServiceTest {
         assertThat(service().submitAnswer(DailyAnswerRequest(resumed.sessionId, "Serena"), user).score).isEqualTo(500)
         assertThat(scores.history(user, null, null).scores).containsExactly(previous)
     }
+
+    @Test
+    fun singleChallengeRotatesAtLondonMidnightAndPersistsAcrossServices() {
+        val pool = DailyRepository(jacksonObjectMapper())
+        fun live() = DailyService(pool, QuizAnswerMatcher(), scores, attempts, DailyAttemptProperties(singleChallenge = true),
+            clock, MonitoringService(LocalMonitoringRepository(), MonitoringProperties(), clock))
+        clock.now = Instant.parse("2026-07-01T22:59:59Z")
+        val first = live().start()
+        val original = requireNotNull(attempts.pick(first.date))
+        assertThat(live().start(user = user).hints).isEqualTo(first.hints)
+        assertThat(live().submitAnswer(DailyAnswerRequest(first.sessionId, original.answer)).correct).isTrue()
+        assertThat(live().completed(scores.today(), null, first.sessionId)).isTrue()
+        clock.now = clock.now.plusSeconds(1)
+        val next = live().start(guestId = first.sessionId)
+        assertThat(next.date).isEqualTo("2026-07-02")
+        assertThat(next.completed).isFalse()
+        assertThat(attempts.pick(next.date)!!.answer).isNotEqualTo(original.answer)
+        assertThatThrownBy { live().resume(first.sessionId, null) }.isInstanceOf(DailySessionNotFoundException::class.java)
+    }
 }

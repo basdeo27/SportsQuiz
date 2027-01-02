@@ -11,6 +11,10 @@ import time
 from pathlib import Path
 from typing import Any
 
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from scripts.research.config import ANTHROPIC_MODEL
+
 
 DIFFICULTIES = ("EASY", "MEDIUM", "HARD")
 DEFAULT_TIMEOUT_MS = 300000
@@ -18,7 +22,7 @@ DEFAULT_BATCH_SIZE = 10
 DEFAULT_PROVIDER = "claude"
 MAX_RETRIES = 3
 DEFAULT_MODELS = {
-    "claude": "claude-3-7-sonnet-latest",
+    "claude": ANTHROPIC_MODEL,
     "mistral": "mistral-large-latest",
 }
 

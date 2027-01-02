@@ -1,14 +1,14 @@
 import { useEffect, useState } from "react";
 import { Area, AreaChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
-import { apiFetch } from "./api";
+import { apiFetch, API_BASE_URL, API_ROOT } from "./api";
 import { Research } from "./Research";
 import { SiteBrand } from "./SiteBrand";
 import { accessState, AdminNotice, type AccessState } from "./AdminAccess";
+import { ApiPerformance, chartMetrics, type Audience, type Traffic } from "./features/monitoring/ApiPerformance";
 import "./admin.css";
 
 type Counts = Record<string, number>;
-type Dashboard = { zone: string; periods: { label: string; counts: Counts }[] };
-const base = (import.meta.env.VITE_API_BASE_URL ?? "").replace(/\/$/, "");
+type Dashboard = { zone: string; traffic?: Traffic; periods: { label: string; counts: Counts; traffic?: Traffic }[] };
 const modes = ["LOGO", "FACE", "DAILY_RANKED", "DAILY_PRACTICE"];
 const titles = ["Logo", "Face", "Daily ranked", "Daily practice"];
 const number = (n: number) => n.toLocaleString("en-US", { maximumFractionDigits: 1 });
@@ -29,7 +29,7 @@ export function Admin() {
       controller = new AbortController();
       const { signal } = controller;
       try {
-        const response = await apiFetch(base + "/v0/monitoring/admin-access", { signal });
+        const response = await apiFetch(API_BASE_URL + "/monitoring/admin-access", { signal });
         const info = response.ok ? await response.json() : null;
         if (!signal.aborted) setAccess(accessState(response.status, research, info?.researchEnabled));
       } catch {
@@ -55,7 +55,7 @@ export function Admin() {
       <a href="/admin" aria-current={!research ? "page" : undefined}>Site overview</a>
       <a href="/admin?tab=research" aria-current={research ? "page" : undefined}>Research</a>
     </nav>}
-    {access !== "allowed" ? <AdminNotice state={access} /> : research ? <Research base={base} /> : <Overview />}
+    {access !== "allowed" ? <AdminNotice state={access} /> : research ? <Research base={API_ROOT} /> : <Overview />}
   </main>;
 }
 
@@ -70,7 +70,7 @@ function Overview() {
     const signal = controller.signal;
     setData(undefined);
     setMessage("Loading dashboard…");
-    apiFetch(`${base}/v0/monitoring/dashboard?range=${range}`, { signal })
+    apiFetch(`${API_BASE_URL}/monitoring/dashboard?range=${range}`, { signal })
       .then(async response => {
         if (response.status === 401) return setMessage("Sign in on the quiz homepage, then return here.");
         if (response.status === 403) return setMessage("This account does not have administrator access.");
@@ -102,33 +102,44 @@ function Overview() {
 
 function Report({ data, hourly }: { data: Dashboard; hourly: boolean }) {
   const [metric, select] = useState("Page loads");
+  const [audience, setAudience] = useState<Audience>("consumer");
   const totals: Counts = {};
-  const rows = data.periods.map(({ label, counts: c }) => {
+  const rows = data.periods.map(({ label, counts: c, traffic }) => {
     Object.entries(c).forEach(([k,v]) => { totals[k] = (totals[k] || 0) + v; });
     return {
       label: hourly ? label.slice(11,16) : label.slice(5),
       full: label,
-      "Page loads": c.views || 0, "Completions": completed(c), "API requests": c.requests || 0,
-      "Server errors": c.serverErrors || 0,
-      "Latency (ms)": c.requests ? Math.round(c.duration / c.requests) : null
+      "Page loads": c.views || 0, "Completions": completed(c),
+      ...chartMetrics(traffic, audience)
     };
   });
   const t = (key: string) => totals[key] || 0;
   const cards = [
     ["Page loads", number(t("views")), number(t("UNKNOWN")) + " without storage"],
     ["Quiz completions", number(completed(totals)), number(t("DAILY_RANKED") + t("DAILY_PRACTICE")) + " daily challenges"],
-    ["API requests", number(t("requests")), number(t("clientErrors")) + " client errors (4xx)"],
-    ["Mean response", average(t("duration"), t("requests"), " ms"), average(t("serverErrors") * 100, t("requests"), "% server errors (5xx)")]
+    ...(["consumer", "research"] as const).map(key => {
+      const group = data.traffic?.[key];
+      return [key === "consumer" ? "Consumer requests" : "Research requests",
+        group ? number(group.requests) : "—",
+        group?.p95 != null ? `P95 · ${number(group.p95)} ms` : "No timing data"];
+    })
   ];
   return <>
     <p>{data.zone} · Includes the current partial {hourly ? "hour" : "day"}. Traffic can lag by 30 seconds.</p>
     <div className="ops-cards">{cards.map(([title,value,note]) =>
       <section key={title}><small>{title}</small><strong>{value}</strong><p>{note}</p></section>)}</div>
+    <ApiPerformance traffic={data.traffic} />
     <section>
       <div className="ops-title"><h2>Activity</h2>
-        <select aria-label="Chart metric" value={metric} onChange={e => select(e.target.value)}>
-          {Object.keys(rows[0]).slice(2).map(k => <option key={k}>{k}</option>)}
-        </select>
+        <div className="ops-chart-controls">
+          {metric !== "Page loads" && metric !== "Completions" &&
+            <select aria-label="API traffic" value={audience} onChange={e => setAudience(e.target.value as Audience)}>
+              <option value="consumer">Consumer</option><option value="research">Research</option>
+            </select>}
+          <select aria-label="Chart metric" value={metric} onChange={e => select(e.target.value)}>
+            {Object.keys(rows[0]).slice(2).map(k => <option key={k}>{k}</option>)}
+          </select>
+        </div>
       </div>
       <ResponsiveContainer width="100%" height={245}>
         <AreaChart data={rows} margin={{ top: 12, right: 12, bottom: 0, left: -10 }}>
@@ -143,7 +154,7 @@ function Report({ data, hourly }: { data: Dashboard; hourly: boolean }) {
           <Area dataKey={metric} type="linear" stroke="#ff7b6b" strokeWidth={2.5} fill="url(#activity)" isAnimationActive={false}/>
         </AreaChart>
       </ResponsiveContainer>
-      <p>Missing counts appear as zero. Hourly history and traffic start with dashboard deployment.</p>
+      <p>Missing counts appear as zero. Response times are blank when no requests were recorded.</p>
     </section>
     <div className="ops-grid">
       <Breakdown title="Quiz completions" labels={titles} values={modes.map(t)}/>
