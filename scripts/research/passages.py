@@ -81,16 +81,20 @@ def _supported(text, names):
     return False
 
 
+def article_blocks(page):
+    parser = _Blocks(page)
+    parser.feed(page)
+    parser.close()
+    return parser.rows
+
+
 def extract_passages(page, player, record):
     """Use half-open character offsets in the cache's UTF-8-sig decoded HTML.
 
     excerpt is verbatim markup for replay. text is its readable rendering.
     Neighbours supply review context only.
     """
-    parser = _Blocks(page)
-    parser.feed(page)
-    parser.close()
-    rows = parser.rows
+    rows = article_blocks(page)
     names = (player.canonical_name, *player.aliases)
     return [
         dict(row, stableId=player.stable_id, sourceId=record["sourceId"],
