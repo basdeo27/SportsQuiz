@@ -136,3 +136,8 @@ def reconcile(season_rows, game_rows, year):
         if mean.quantize(Decimal("0.1"), rounding=ROUND_HALF_UP) != Decimal(str(expected)):
             issues.append(f"{field} per game differs from season average")
     return issues
+
+
+def identity_profile(sources, player_id):
+    athlete = sources.get("profile", BASE + player_id)["athlete"]
+    return athlete["id"], athlete["displayName"], (athlete.get("fullName"), athlete.get("shortName"))
