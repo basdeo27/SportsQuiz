@@ -13,6 +13,7 @@ from urllib.parse import urlencode
 from .classify import classify_passages
 from .discovery import discover_sources
 from .identity import resolve_player
+from .moments import rank_moments
 from .nba.wikidata import claims
 from .ranking import rank_classified
 from .snapshots import collect_discovered
@@ -51,7 +52,7 @@ def _entity(inputs, player):
 
 
 def build_dossier(league, name, stable_id, *, root=DEFAULT_ROOT, offline=False,
-                  refresh=(), transport=None):
+                  refresh=(), transport=None, moment_reviews=None):
     """Validate identity before writing. Cache hits survive partial runs."""
     if offline and refresh:
         raise ValueError("Cannot refresh in offline mode")
@@ -87,6 +88,8 @@ def build_dossier(league, name, stable_id, *, root=DEFAULT_ROOT, offline=False,
                    rankedFacts=[dict(item, text=texts[item["evidenceId"]]) for item in ranked],
                    **snapshot, **classified)
     dossier["identity"]["aliases"] = list(player.aliases)
+    if moment_reviews is not None:
+        dossier["moments"] = rank_moments(dossier, moment_reviews)
     if not offline:
         write(root / "dossiers" / f"{player.stable_id}.json", encode(dossier))
     return dossier
