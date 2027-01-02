@@ -4,6 +4,7 @@ from http.client import HTTPException
 from urllib.error import HTTPError
 
 from .discovery import discover_sources
+from .passages import extract_passages
 
 
 class _Publication(HTMLParser):
@@ -30,15 +31,21 @@ def publication_date(page):
 
 def collect(sources, player, entity=None):
     discovery = discover_sources(player, entity)
-    result = dict(stableId=player.stable_id, sources=[], failures=[], gaps=list(discovery.gaps))
+    result = dict(stableId=player.stable_id, sources=[], passages=[], failures=[], gaps=list(discovery.gaps))
     for candidate in discovery.candidates:
         key = candidate.url
         info = dict(url=key, sourceType=candidate.source_type, reason=candidate.reason)
+        passages = []
         try:
-            sources.get(key, key, html=True, check_access=True, publication=publication_date)
+            page = sources.get(key, key, html=True, check_access=True, publication=publication_date)
+            record = sources.records[key]
+            passages = extract_passages(page, player, record)
         except (OSError, HTTPException, ValueError, RecursionError) as error:
             failure = f"HTTP {error.code}" if isinstance(error, HTTPError) else type(error).__name__
             result["failures"].append(dict(info, error=failure))
         else:
-            result["sources"].append(dict(info, **sources.records[key]))
+            result["sources"].append(dict(info, **record))
+            result["passages"].extend(passages)
+        if not passages:
+            result["gaps"].append(f"No supported passages for {player.stable_id} at {key}")
     return result
