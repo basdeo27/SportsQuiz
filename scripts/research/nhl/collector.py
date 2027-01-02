@@ -83,3 +83,16 @@ def game_record(cache, pid, played, stage, international):
     return dict(date=game["gameDate"], team=game["teamAbbrev"], opponent=game["opponentAbbrev"],
                 teamScore=score[side]["score"], opponentScore=score[other]["score"],
                 stage=stage, eventId=score["id"], player=row, sampleSize=len(games))
+
+
+def identity_profile(sources, player_id):
+    data = sources.get("seasons", f"{API}{player_id}/landing")
+    first, last = data["firstName"], data["lastName"]
+    if not normalize(first["default"]) or not normalize(last["default"]):
+        raise KeyError("Incomplete NHL name")
+    canonical = first["default"] + " " + last["default"]
+    aliases = [first[key] + " " + last[key] for key in sorted(first.keys() & last.keys())
+               if key != "default" and first[key] and last[key]]
+    if str(data["playerId"]) == "8471214" and normalize(canonical) == "alexovechkin":
+        aliases.append("Alexander Ovechkin")
+    return data["playerId"], canonical, aliases
