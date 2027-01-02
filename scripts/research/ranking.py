@@ -48,8 +48,8 @@ class _Passage:
         return 2 if self.lead["confidence"] == "high" else 1
 
 
-def _describe(lead, row):
-    text = row["text"]
+def fact_terms(text):
+    """Shared vocabulary for offline passage and draft comparisons."""
     normalized = re.sub(r"\bno\.\s*(?=\d)", "number ", text.casefold())
     normalized = re.sub(r"n['’]t\b", " not", normalized)
     words = re.findall(r"\w+", normalized.replace("grew up", "childhood"))
@@ -57,6 +57,12 @@ def _describe(lead, row):
     terms = {_ALIASES.get(w, w) for w in words if w not in _IGNORE and w not in {"not", "never", "no"}}
     numbers = {w for w in terms if w.isdigit()}
     topics = terms & _TOPICS
+    return terms, numbers, topics, negated
+
+
+def _describe(lead, row):
+    text = row["text"]
+    terms, numbers, topics, negated = fact_terms(text)
     eras = {f"{int(n) // 10 * 10}s" for n in numbers if re.fullmatch(r"(19|20)\d\d", n)}
     if "childhood" in topics:
         eras.add("childhood")

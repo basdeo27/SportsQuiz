@@ -42,8 +42,15 @@ def card(row):
     {publisher} · {escape(row['athlete'])} ↗</a></details></article>"""
 
 
-def review_page(batch):
+def review_page(batch, identity=None):
     from .athlete_hints import DOSSIER_KEYS
+    from .quality import assess_quality
+
+    reports = assess_quality(batch, identity)
+
+    warning = ""
+    if any(not report["aliasesChecked"] for report in reports.values()):
+        warning = "<aside>Aliases unavailable. Check nicknames and alternate spellings manually.</aside>"
 
     def render(value):
         return escape(json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True) if not isinstance(value, str) else value)
@@ -61,6 +68,7 @@ def review_page(batch):
         for row in rows:
             notes = {k: v for k, v in row.items()
                      if k not in ("content", "evidence", "difficulty", "category", "athleteId", "id")}
+            notes["quality"] = reports[row["id"]]
             sections.append(f"""<article id="{escape(row['id'])}"><strong>{render(row['difficulty'])}</strong>
             <pre>{render(row['content'])}</pre><pre>{render(notes)}</pre>
             <details><summary>Evidence</summary><pre>{render(row['evidence'])}</pre></details></article>""")
@@ -70,12 +78,12 @@ def review_page(batch):
     aside{{color:#983600}}summary{{cursor:pointer}}</style>
     <h1>Private review · {escape(batch['athlete'])}</h1>
     <p>Difficulty is provisional. Media briefs need asset and rights checks.</p>
-    {''.join(sections)}</html>"""
+    {warning}{''.join(sections)}</html>"""
 
 
-def page(batch):
+def page(batch, identity=None):
     if batch.get("privateReview"):
-        return review_page(batch)
+        return review_page(batch, identity)
     rows = batch["candidates"]
     flagged = sum(bool(r["flags"]) for r in rows)
     groups = []
