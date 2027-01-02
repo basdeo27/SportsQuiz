@@ -24,14 +24,21 @@ def card(row):
     if "prior" in row:
         prior = ("<details><summary>First run</summary><strong>Qwen</strong><p>" + escape(row["prior"][0])
                  + "</p><strong>Claude</strong><p>" + escape(row["prior"][1]) + "</p></details>")
+    connection = ""
+    publisher = "Wikipedia"
+    if "evidenceIds" in row:
+        publisher = escape(fact["source"]["sourceId"])
+        kind += " · " + escape(row["difficulty"])
+        connection = ("<p>" + escape(row["connection"]) + "</p><small>"
+                      + escape(", ".join(row["evidenceIds"])) + "</small>")
     return f"""<article data-state="{state}" data-kind="{row['category']}">
     <div class="pair"><section class="option"><header>{kind} · {escape(row.get("provider", "Qwen3 8B"))}<span>{escape(flags)}</span></header>
     <p>{escape(row['text'] or 'No draft')}</p></section>{alternative}</div>
-    {prior}<details><summary>Evidence and connection</summary>
+    {prior}<details><summary>Evidence and connection</summary>{connection}
     {("<p>Prompt fact · " + escape(fact["summary"]) + "</p>") if "summary" in fact else ""}
     <blockquote>{escape(fact['excerpt'])}</blockquote>
     <a href="{escape(fact['source']['url'], quote=True)}" target="_blank" rel="noopener">
-    Wikipedia · {escape(row['athlete'])} ↗</a></details></article>"""
+    {publisher} · {escape(row['athlete'])} ↗</a></details></article>"""
 
 
 def page(batch):
@@ -45,6 +52,9 @@ def page(batch):
     summary = f"{len(rows)} drafts · {flagged} flagged · No approvals"
     intro = "Flags apply to the original Qwen drafts. Suggested edits are from Codex and need review."
     css = ".pair { display:block }"
+    if "gaps" in batch:
+        summary += f" · {len(batch['gaps'])} missing or rejected drafts"
+        intro = "Verify each private connection, difficulty and clue against the cited evidence."
     if "paidModel" in batch:
         title = "Qwen3 8B vs Claude Sonnet 4.6"
         other = sum(bool(r["sonnet"]["flags"]) for r in rows)
