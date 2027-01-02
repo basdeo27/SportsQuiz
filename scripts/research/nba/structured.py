@@ -3,7 +3,7 @@ import csv
 from datetime import date
 from pathlib import Path
 
-from .hints import MONTHS, STAGES, extra_stat, season_label
+from .hints import MONTHS, STAGES, extra_stat, generate, season_label
 
 HISTORY = {
     "champions": "https://www.nba.com/news/history-nba-champions",
@@ -127,3 +127,42 @@ def display(hint):
             f'{m["count"]} {m["medal"].lower()}' for m in entry.get("medals", []))
         lines.append(f'{entry["count"]}× {entry["name"]}' + (f" ({detail})" if detail else ""))
     return lines
+
+
+def select(data, cutoff, aliases):
+    """Project collector rows without benchmark game or jersey overrides."""
+    records = dict(data.get("sources", {}))
+    rows = [dict(s, perGame=s.get("perGame") or {}, source="seasons")
+            for s in data.get("seasons", []) if type(s.get("endYear")) is int
+            and s["endYear"] <= cutoff and (s.get("games") or 0) > 0]
+    logs = []
+    for game in data.get("games", []):
+        if not all(game.get(k) for k in ("eventId", "team", "opponent", "stats", "phase")):
+            continue
+        try:
+            date.fromisoformat(game.get("dateET"))
+        except (TypeError, ValueError):
+            continue
+        logs.append(dict(game, source="games"))
+    wiki = data.get("wikidata") or {}
+    memberships = [c for c in wiki.get("memberships", []) if c.get("statement")
+                   and min(c.get("startYears") or [cutoff]) <= cutoff]
+    statements = [c for c in wiki.get("jerseyStatements", []) if c.get("statement")]
+    honours = data.get("honours") or {}
+    if honours.get("cutoff", 0) >= cutoff:
+        honours = dict(honours, cutoff=cutoff)
+    scoped = dict(data, sources=records, seasons=rows, seasonEndYear=cutoff, games=logs,
+                  gameLogEndYear=data.get("gameLogEndYear", cutoff), historicalGame=None, historicalJersey=None)
+    scoped.update(wikidata=dict(wiki, memberships=memberships, jerseyStatements=statements), honours=honours)
+    hints, gaps = generate(scoped, aliases)
+    finals = history() if any(h["category"] == "trophies" for h in hints) else ([], [])
+    records.update({key: dict(url=url, method="manual") for key, url in HISTORY.items()})
+    selected = []
+    for hint in hints:
+        try:
+            card = present(hint, scoped, finals)
+        except ValueError:
+            gaps[hint["category"]] = "Conflicting evidence"
+            continue
+        selected.append(dict(hint, dailyHint=card))
+    return selected, gaps, records

@@ -69,6 +69,12 @@ def game_record(cache, pid, played, stage, international):
         game = max(games, key=lambda x: (x["points"], x["goals"], x["gameDate"]))
     else:
         game, = [g for g in games if g["gameDate"] == played.isoformat()]
+    return verified_game(cache, pid, archive, game)
+
+
+def verified_game(cache, pid, archive, game):
+    stage = archive["gameTypeId"]
+    games = archive["gameLog"]
     score = box(cache, game["gameId"])
     if (score["id"], score["gameDate"], score["gameType"], score["season"]) != (
             game["gameId"], game["gameDate"], stage, archive["seasonId"]):
@@ -96,3 +102,44 @@ def identity_profile(sources, player_id):
     if str(data["playerId"]) == "8471214" and normalize(canonical) == "alexovechkin":
         aliases.append("Alexander Ovechkin")
     return data["playerId"], canonical, aliases
+
+
+def select_game(cache, pid, years, goalie, cutoff):
+    """Try the busiest seasons first, ranking individual performances across stages."""
+    for end in years:
+        season = (end - 1) * 10000 + end
+        candidates = []
+        for stage in (2, 3):
+            key = f"games-{season}-{stage}"
+            try:
+                archive = cache.get(key, f"{API}{pid}/game-log/{season}/{stage}")
+                if archive["seasonId"] != season or archive["gameTypeId"] != stage:
+                    continue
+                games = archive["gameLog"]
+            except (OSError, KeyError, TypeError, ValueError):
+                continue
+            for game in games or []:
+                try:
+                    played = date.fromisoformat(game["gameDate"])
+                    if played.year + (played.month >= 9) != end or game["homeRoadFlag"] not in ("H", "R"):
+                        continue
+                    if type(game["gameId"]) is not int:
+                        continue
+                    value = game["shotsAgainst"] - game["goalsAgainst"] if goalie else game["points"]
+                    if type(value) is not int or value < 0 or (played.year == cutoff and played.month > 6):
+                        continue
+                    candidates.append((value, played, game["gameId"], key, archive, game))
+                except (KeyError, TypeError, ValueError):
+                    continue
+        for _, _, _, key, archive, game in sorted(candidates, key=lambda c: c[:3], reverse=True):
+            try:
+                record = verified_game(cache, pid, archive, game)
+                if not record["team"] or not record["opponent"] or record["team"] == record["opponent"]:
+                    continue
+                if (record["player"]["position"] == "G") != goalie:
+                    continue
+                if any(type(record[k]) is not int or record[k] < 0 for k in ("teamScore", "opponentScore")):
+                    continue
+                yield record, key
+            except (OSError, KeyError, TypeError, ValueError):
+                continue
