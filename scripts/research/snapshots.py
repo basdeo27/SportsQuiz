@@ -31,6 +31,10 @@ def publication_date(page):
 
 def collect(sources, player, entity=None):
     discovery = discover_sources(player, entity)
+    return collect_discovered(sources, player, discovery)
+
+
+def collect_discovered(sources, player, discovery):
     result = dict(stableId=player.stable_id, sources=[], passages=[], failures=[], gaps=list(discovery.gaps))
     for candidate in discovery.candidates:
         key = candidate.url

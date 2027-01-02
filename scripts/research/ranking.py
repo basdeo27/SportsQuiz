@@ -98,7 +98,11 @@ def rank_passages(snapshot, limit=5, local_model=None):
     Only direct or reported representatives compete. Low-confidence copies
     remain traceable but cannot add support. Input and classifier stay unchanged.
     """
-    result = classify_passages(snapshot, local_model)
+    return rank_classified(snapshot, classify_passages(snapshot, local_model), limit)
+
+
+def rank_classified(snapshot, result, limit=5):
+    """Rank an existing classification in snapshot order."""
     disputed = {eid for conflict in result["unresolvedConflicts"] for eid in conflict["evidenceIds"]}
     items = [_describe(lead, row) for lead, row in zip(result["leads"], snapshot["passages"])]
     items.sort(key=lambda p: (-bool(p.relevance and p.specificity), -p.relevance, -p.specificity, p.id))
