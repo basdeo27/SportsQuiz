@@ -90,7 +90,13 @@ def main():
     mode.add_argument("--ollama", action="store_true")
     mode.add_argument("--cap-cents", type=int, choices=range(1, 26))
     mode.add_argument("--collect-only", action="store_true")
+    parser.add_argument("--dossier", help="Review ranked dossier JSON, optionally filling gaps with --ollama")
     args = parser.parse_args()
+    if args.dossier:
+        if args.collect_only or args.cap_cents:
+            parser.error("--dossier supports cached or local drafts only")
+        from ..creative_drafts import run
+        return run(args.dossier, "nhl", OUT, MODEL, args.ollama)
     subjects = collect(offline=not args.collect_only)
     write(OUT / "evidence.json", encode(subjects))
     batches = list(jobs(subjects))

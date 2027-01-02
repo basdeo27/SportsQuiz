@@ -163,7 +163,13 @@ def main():
     parser.add_argument("--offline", action="store_true", help="Use only cached public articles")
     parser.add_argument("--ollama", action="store_true", help="Generate missing replies locally")
     parser.add_argument("--collect-only", action="store_true")
+    parser.add_argument("--dossier", help="Review ranked dossier JSON, optionally filling gaps with --ollama")
     args = parser.parse_args()
+    if args.dossier:
+        if args.collect_only:
+            parser.error("--dossier supports cached or local drafts only")
+        from ..creative_drafts import run
+        return run(args.dossier, "nba", OUT, MODEL, args.ollama)
     subjects = prepare(args.offline, args.ollama and not args.collect_only)
     if args.collect_only:
         return
